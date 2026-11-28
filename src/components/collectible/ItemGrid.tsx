@@ -16,12 +16,8 @@ export default function ItemGrid<T extends CollectibleItem>({
     renderItem,
 }: ItemGridProps<T>) {
     return (
-        <PageTransition
-            page={page}
-            direction={direction}
-            className="grid max-w-200 grid-cols-6 gap-1.5"
-        >
-            <ul>
+        <PageTransition page={page} direction={direction} className="max-w-200">
+            <ul className="grid max-w-200 grid-cols-6 gap-1.5">
                 {items.map((item) => (
                     <li key={item.hash}>
                         {renderItem(item)}
