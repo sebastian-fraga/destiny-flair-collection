@@ -12,6 +12,16 @@ export const tierStyles: Record<
         text: "text-green-400",
         header: "bg-[#567E9D]/80",
     },
+    "Poco común": {
+        border: "border-t-green-400",
+        text: "text-green-400",
+        header: "bg-[#366F42]/80",
+    },
+    Excepcional: {
+        border: "border-t-yellow-400",
+        text: "text-yellow-400",
+        header: "bg-[#B45309]/80",
+    },
 };
 
 export const defaultTier = {
