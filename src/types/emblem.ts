@@ -1,5 +1,5 @@
-import type { CollectibleItem } from "./collectible.ts";
+import type { Sectioned } from "./collectible.ts";
 
-export interface Emblem extends CollectibleItem {
+export interface Emblem extends Sectioned {
     header: string;
 }

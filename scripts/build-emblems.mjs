@@ -3,6 +3,7 @@ import { mkdir, writeFile, readFile } from "node:fs/promises";
 
 const EMBLEM_BUCKET = 4274335291;
 const OUT_DIR = "src/data";
+const OVERRIDES_FILE = `${OUT_DIR}/emblem-overrides.json`;
 
 const RARITY_ORDER = [
     "Excepcional",
@@ -18,10 +19,10 @@ const parse = (row) => JSON.parse(String(row.json));
 let overrides = {};
 try {
     overrides = JSON.parse(
-        await readFile(`${OUT_DIR}/source-overrides.json`, "utf8"),
+        await readFile(OVERRIDES_FILE, "utf8"),
     );
 } catch {
-    console.log("(sin source-overrides.json)");
+    console.log(`(sin ${OVERRIDES_FILE})`);
 }
 
 const items = db
@@ -67,6 +68,14 @@ for (const item of items) {
         icon: item.icon,
         header: item.secondaryIcon,
         tier: item.tierTypeName,
+        section:
+            typeof override?.section === "string"
+                ? override.section.trim()
+                : "",
+        order:
+            typeof override?.order === "number" && Number.isFinite(override.order)
+                ? override.order
+                : null,
     };
 
     if (override) {
@@ -100,6 +109,38 @@ for (const e of emblems)
 const conSources = emblems.filter((e) => e.sources !== undefined).length;
 const conObtainable = emblems.filter((e) => e.obtainable !== undefined).length;
 const conNote = emblems.filter((e) => e.note !== undefined).length;
+const conSection = emblems.filter((e) => e.section !== "").length;
+const conOrder = emblems.filter((e) => e.order !== null).length;
+
+const NUMERALS = [
+    [1000, "M"], [900, "CM"], [500, "D"], [400, "CD"], [100, "C"],
+    [90, "XC"], [50, "L"], [40, "XL"], [10, "X"], [9, "IX"], [5, "V"],
+    [4, "IV"], [1, "I"],
+];
+function toRoman(n) {
+    let result = "";
+    let rest = n;
+    for (const [value, symbol] of NUMERALS) {
+        while (rest >= value) {
+            result += symbol;
+            rest -= value;
+        }
+    }
+    return result;
+}
+const sectionCounts = {};
+for (const e of emblems) {
+    const key = e.section || "Otros";
+    sectionCounts[key] = (sectionCounts[key] ?? 0) + 1;
+}
+const titles = [];
+for (const name of Object.keys(sectionCounts).sort((a, b) => a.localeCompare(b, "es"))) {
+    for (let i = 0; i < sectionCounts[name]; i += 12) {
+        const part = i / 12 + 1;
+        titles.push(part === 1 ? name : `${name} ${toRoman(part)}`);
+    }
+}
+const duplicatedTitles = [...new Set(titles.filter((t, i) => titles.indexOf(t) !== i))];
 
 console.log("Emblemas guardados:", emblems.length);
 console.log("Ocultos por hidden:", ocultos);
@@ -115,6 +156,12 @@ console.log(
     "| note:",
     conNote,
 );
+console.log("Con sección:", conSection, "| con order:", conOrder);
+if (duplicatedTitles.length > 0) {
+    console.warn("Títulos de bloque duplicados:", duplicatedTitles);
+} else {
+    console.log("Títulos de bloque: sin duplicados");
+}
 
 await mkdir(OUT_DIR, { recursive: true });
 await writeFile(`${OUT_DIR}/emblems.json`, JSON.stringify(emblems, null, 2));
