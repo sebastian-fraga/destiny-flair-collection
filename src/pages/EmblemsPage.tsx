@@ -28,7 +28,7 @@ export default function EmblemsPage({ onChangePage }: Props) {
                             ariaLabel="Paginación de emblemas"
                         />
                     </div>
-                    <div className="flex items-end gap-2">
+                    <div className="flex items-end gap-2 flex-wrap">
                         <h1 className="text-3xl uppercase tracking-wide text-white font-medium sm:text-5xl lg:text-6xl">
                             Colección de emblemas de Destiny
                         </h1>

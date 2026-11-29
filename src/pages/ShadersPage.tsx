@@ -30,7 +30,7 @@ export default function ShadersPage({ onChangePage }: Props) {
                             ariaLabel="Paginación de secciones"
                         />
                     </div>
-                    <div className="flex items-end gap-2">
+                    <div className="flex items-end gap-2 flex-wrap">
                         <h1 className="text-3xl uppercase tracking-wide text-white font-medium sm:text-5xl lg:text-6xl">
                             Colección de shaders de Destiny
                         </h1>
