@@ -10,7 +10,11 @@ import { buildSections } from "../utils/groupShaders.ts";
 const shaders = shadersData as unknown as Shader[];
 const sections = buildSections(shaders);
 
-export default function ShadersPage() {
+interface Props {
+    onNavigateHome: () => void;
+}
+
+export default function ShadersPage({ onNavigateHome }: Props) {
     const { page, direction, totalPages, pageItems, goToPage } =
         usePagination(sections, SECTIONS_PER_PAGE);
 
@@ -26,6 +30,13 @@ export default function ShadersPage() {
                             ariaLabel="Paginación de secciones"
                         />
                     </div>
+                    <button
+                        type="button"
+                        onClick={onNavigateHome}
+                        className="-mb-4 self-start text-sm uppercase tracking-wide text-white/70 transition-colors hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                    >
+                        Inicio
+                    </button>
                     <h1 className="text-3xl uppercase tracking-wide text-white font-medium sm:text-5xl lg:text-6xl">
                         Colección de shaders de Destiny
                     </h1>

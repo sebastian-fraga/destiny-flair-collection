@@ -8,7 +8,11 @@ import type { Emblem } from "../types/emblem.ts";
 
 const emblems = emblemsData as unknown as Emblem[];
 
-export default function EmblemsPage() {
+interface Props {
+    onNavigateHome: () => void;
+}
+
+export default function EmblemsPage({ onNavigateHome }: Props) {
     const { page, direction, totalPages, pageItems, goToPage } =
         usePagination(emblems, 60);
 
@@ -24,6 +28,13 @@ export default function EmblemsPage() {
                             ariaLabel="Paginación de emblemas"
                         />
                     </div>
+                    <button
+                        type="button"
+                        onClick={onNavigateHome}
+                        className="-mb-4 self-start text-sm uppercase tracking-wide text-white/70 transition-colors hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                    >
+                        Inicio
+                    </button>
                     <h1 className="text-3xl uppercase tracking-wide text-white font-medium sm:text-5xl lg:text-6xl">
                         Colección de emblemas de Destiny
                     </h1>

@@ -12,6 +12,7 @@ export default function App() {
     };
 
     if (page === "home") return <Home onSelect={changePage} />;
-    if (page === "shaders") return <ShadersPage />;
-    return <EmblemsPage />;
+    if (page === "shaders")
+        return <ShadersPage onNavigateHome={() => changePage("home")} />;
+    return <EmblemsPage onNavigateHome={() => changePage("home")} />;
 }
