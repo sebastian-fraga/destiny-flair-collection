@@ -1,34 +1,22 @@
+import type { ReactNode } from "react";
 import type { CollectibleItem } from "../../types/collectible.ts";
 import { defaultTier, tierStyles } from "../../utils/tierStyles.ts";
-
-const BUNGIE = "https://www.bungie.net";
 
 interface Props {
     item: CollectibleItem;
     typeLabel: string;
-    banner?: string;
+    media?: ReactNode;
 }
 
 export default function ItemTooltipContent({
     item,
     typeLabel,
-    banner,
+    media,
 }: Props) {
     const tier = tierStyles[item.tier] ?? defaultTier;
 
     return (
         <>
-            {banner && (
-                <img
-                    src={`${BUNGIE}${banner}`}
-                    alt=""
-                    loading="lazy"
-                    decoding="async"
-                    draggable={false}
-                    className="block w-full h-auto aspect-[474/96] object-cover"
-                />
-            )}
-
             <div
                 className={`flex flex-col px-3 pt-2.5 pb-0 gap-px ${tier.header}`}
             >
@@ -41,6 +29,8 @@ export default function ItemTooltipContent({
                     <span className="opacity-30">{item.tier}</span>
                 </div>
             </div>
+
+            {media}
 
             {item.obtainable === false && (
                 <div className="bg-red-400/70 px-3">Ya no se puede obtener</div>
