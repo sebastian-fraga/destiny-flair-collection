@@ -26,14 +26,17 @@ export default function ItemSections<T extends Sectioned>({
             direction={direction}
             className="mt-8 grid grid-cols-1 gap-y-8 lg:grid-cols-2 justify-items-start"
         >
-            {sections.map((section) => {
+            {sections.map((section, sectionIndex) => {
                 const padded = [
                     ...section.items,
                     ...Array(maxPerSection - section.items.length).fill(null),
                 ];
 
                 return (
-                    <section key={section.title} className="max-w-200">
+                    <section
+                        key={`${section.title}-${sectionIndex}`}
+                        className="max-w-200"
+                    >
                         <h2 className="text-xl font-medium uppercase tracking-wide text-slate-200/90">
                             {section.title}
                         </h2>
@@ -44,7 +47,7 @@ export default function ItemSections<T extends Sectioned>({
                                     key={
                                         item
                                             ? item.hash
-                                            : `${section.title}-placeholder-${i}`
+                                            : `${section.title}-${sectionIndex}-placeholder-${i}`
                                     }
                                 >
                                     {item ? renderItem(item) : renderPlaceholder()}

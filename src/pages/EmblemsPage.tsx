@@ -1,20 +1,43 @@
 import EmblemCard from "../components/EmblemCard.tsx";
-import ItemGrid from "../components/collectible/ItemGrid.tsx";
+import ItemSections from "../components/ItemSections.tsx";
 import Pagination from "../components/Pagination";
 import emblemsData from "../data/emblems.json";
 import { usePagination } from "../hooks/usePagination.ts";
 import "../styles/App.css";
 import type { Emblem } from "../types/emblem.ts";
+import { compareEmblems, EMBLEM_SECTION_ORDER } from "../utils/emblemSections.ts";
+import { MAX_PER_SECTION } from "../utils/groupShaders.ts";
+import { groupSections } from "../utils/groupSections.ts";
+import { NO_SECTION } from "../utils/sections.ts";
 
 const emblems = emblemsData as unknown as Emblem[];
+const sections = groupSections(emblems, {
+    order: EMBLEM_SECTION_ORDER,
+    noSection: NO_SECTION,
+    maxPerSection: MAX_PER_SECTION,
+    compare: compareEmblems,
+});
 
 interface Props {
     onNavigateHome: () => void;
 }
 
+function EmblemPlaceholder() {
+    return (
+        <div className="relative aspect-square w-full bg-transparent">
+            <div className="absolute top-0 left-0 w-3 h-3 border-t-2 border-l-2 border-white/20" />
+            <div className="absolute top-0 right-0 w-3 h-3 border-t-2 border-r-2 border-white/20" />
+            <div className="absolute bottom-0 left-0 w-3 h-3 border-b-2 border-l-2 border-white/20" />
+            <div className="absolute bottom-0 right-0 w-3 h-3 border-b-2 border-r-2 border-white/20" />
+        </div>
+    );
+}
+
 export default function EmblemsPage({ onNavigateHome }: Props) {
-    const { page, direction, totalPages, pageItems, goToPage } =
-        usePagination(emblems, 60);
+    const { page, direction, totalPages, pageItems, goToPage } = usePagination(
+        sections,
+        5,
+    );
 
     return (
         <div className="relative">
@@ -40,11 +63,13 @@ export default function EmblemsPage({ onNavigateHome }: Props) {
                     </h1>
                 </header>
 
-                <ItemGrid
-                    items={pageItems}
+                <ItemSections
+                    sections={pageItems}
                     page={page}
                     direction={direction}
+                    maxPerSection={MAX_PER_SECTION}
                     renderItem={(emblem) => <EmblemCard emblem={emblem} />}
+                    renderPlaceholder={() => <EmblemPlaceholder />}
                 />
             </main>
         </div>
