@@ -10,11 +10,7 @@ import { buildSections } from "../utils/groupShaders.ts";
 const shaders = shadersData as unknown as Shader[];
 const sections = buildSections(shaders);
 
-export interface Props {
-    onChangePage: (next: "shaders" | "emblems") => void;
-}
-
-export default function ShadersPage({ onChangePage }: Props) {
+export default function ShadersPage() {
     const { page, direction, totalPages, pageItems, goToPage } =
         usePagination(sections, SECTIONS_PER_PAGE);
 
@@ -30,32 +26,9 @@ export default function ShadersPage({ onChangePage }: Props) {
                             ariaLabel="Paginación de secciones"
                         />
                     </div>
-                    <div className="flex items-end gap-2 flex-wrap">
-                        <h1 className="text-3xl uppercase tracking-wide text-white font-medium sm:text-5xl lg:text-6xl">
-                            Colección de shaders de Destiny
-                        </h1>
-                        <button
-                            type="button"
-                            onClick={() => onChangePage("emblems")}
-                            aria-label="Ver emblemas"
-                            className="inline-flex items-center gap-1 text-white transition-colors hover:text-white/80"
-                        >
-                            Emblemas
-                            <svg
-                                aria-hidden="true"
-                                viewBox="0 0 24 24"
-                                fill="none"
-                                stroke="currentColor"
-                                strokeWidth={1.5}
-                                strokeLinecap="round"
-                                strokeLinejoin="round"
-                                className="size-5 shrink-0"
-                            >
-                                <path d="M4 12h16" />
-                                <path d="m14 6 6 6-6 6" />
-                            </svg>
-                        </button>
-                    </div>
+                    <h1 className="text-3xl uppercase tracking-wide text-white font-medium sm:text-5xl lg:text-6xl">
+                        Colección de shaders de Destiny
+                    </h1>
                 </header>
 
                 <ShaderSections
