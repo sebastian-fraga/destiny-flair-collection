@@ -25,11 +25,16 @@ export default function EmblemMedia({ emblem, overlay }: Props) {
                 draggable={false}
                 className="size-full object-cover"
             />
-            {overlay && (
-                <div className="pointer-events-none absolute inset-0 flex items-end bg-gradient-to-t from-black/80 via-black/25 to-transparent p-2 text-[13px]/4 text-white [text-shadow:0_1px_2px_rgba(0,0,0,0.9)]">
-                    {overlay}
-                </div>
-            )}
+            <div
+                data-overlay-slot=""
+                className={`pointer-events-none absolute inset-0 flex items-end p-2 text-[13px]/4 text-white [text-shadow:0_1px_2px_rgba(0,0,0,0.9)] ${
+                    overlay
+                        ? "bg-gradient-to-t from-black/80 via-black/25 to-transparent"
+                        : ""
+                }`}
+            >
+                {overlay}
+            </div>
         </div>
     );
 }
