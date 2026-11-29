@@ -22,8 +22,6 @@ export default function ItemTooltipContent({
                 <img
                     src={`${BUNGIE}${banner}`}
                     alt=""
-                    width={474}
-                    height={96}
                     loading="lazy"
                     decoding="async"
                     draggable={false}
