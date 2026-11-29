@@ -55,45 +55,45 @@
 } */
 
 @font-face {
-    font-family: 'Neue Haas Grotesk Display';
-    src: url('NHaasGroteskDSPro-55Rg.woff2') format('woff2');
-    font-weight: normal;
-    font-style: normal;
+  font-family: 'Neue Haas Grotesk Display';
+  src: url('./NHaasGroteskDSPro-55Rg.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
 }
 
 @font-face {
-    font-family: 'Neue Haas Grotesk Display';
-    src: url('NHaasGroteskDSPro-56It.woff2') format('woff2');
-    font-weight: normal;
-    font-style: italic;
+  font-family: 'Neue Haas Grotesk Display';
+  src: url('./NHaasGroteskDSPro-56It.woff2') format('woff2');
+  font-weight: normal;
+  font-style: italic;
 }
 
 @font-face {
-    font-family: 'Neue Haas Grotesk Display';
-    src: url('NHaasGroteskDSPro-65Md.woff2') format('woff2');
-    font-weight: 500;
-    font-style: normal;
+  font-family: 'Neue Haas Grotesk Display';
+  src: url('./NHaasGroteskDSPro-65Md.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
 }
 
 @font-face {
-    font-family: 'Neue Haas Grotesk Display';
-    src: url('NHaasGroteskDSPro-66MdIt.woff2') format('woff2');
-    font-weight: 500;
-    font-style: italic;
+  font-family: 'Neue Haas Grotesk Display';
+  src: url('./NHaasGroteskDSPro-66MdIt.woff2') format('woff2');
+  font-weight: 500;
+  font-style: italic;
 }
 
 @font-face {
-    font-family: 'Neue Haas Grotesk Display';
-    src: url('NHaasGroteskDSPro-75Bd.woff2') format('woff2');
-    font-weight: bold;
-    font-style: normal;
+  font-family: 'Neue Haas Grotesk Display';
+  src: url('./NHaasGroteskDSPro-75Bd.woff2') format('woff2');
+  font-weight: bold;
+  font-style: normal;
 }
 
 @font-face {
-    font-family: 'Neue Haas Grotesk Display';
-    src: url('NHaasGroteskDSPro-76BdIt.woff2') format('woff2');
-    font-weight: bold;
-    font-style: italic;
+  font-family: 'Neue Haas Grotesk Display';
+  src: url('./NHaasGroteskDSPro-76BdIt.woff2') format('woff2');
+  font-weight: bold;
+  font-style: italic;
 }
 
 /* @font-face {
@@ -111,43 +111,43 @@
 } */
 
 @font-face {
-    font-family: 'Neue Haas Grotesk Text';
-    src: url('NHaasGroteskTXPro-55Rg.woff2') format('woff2');
-    font-weight: normal;
-    font-style: normal;
+  font-family: 'Neue Haas Grotesk Text';
+  src: url('./NHaasGroteskTXPro-55Rg.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
 }
 
 @font-face {
-    font-family: 'Neue Haas Grotesk Text';
-    src: url('NHaasGroteskTXPro-56It.woff2') format('woff2');
-    font-weight: normal;
-    font-style: italic;
+  font-family: 'Neue Haas Grotesk Text';
+  src: url('./NHaasGroteskTXPro-56It.woff2') format('woff2');
+  font-weight: normal;
+  font-style: italic;
 }
 
 @font-face {
-    font-family: 'Neue Haas Grotesk Text';
-    src: url('NHaasGroteskTXPro-65Md.woff2') format('woff2');
-    font-weight: 500;
-    font-style: normal;
+  font-family: 'Neue Haas Grotesk Text';
+  src: url('./NHaasGroteskTXPro-65Md.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
 }
 
 @font-face {
-    font-family: 'Neue Haas Grotesk Text';
-    src: url('NHaasGroteskTXPro-66MdIt.woff2') format('woff2');
-    font-weight: 500;
-    font-style: italic;
+  font-family: 'Neue Haas Grotesk Text';
+  src: url('./NHaasGroteskTXPro-66MdIt.woff2') format('woff2');
+  font-weight: 500;
+  font-style: italic;
 }
 
 @font-face {
-    font-family: 'Neue Haas Grotesk Text';
-    src: url('NHaasGroteskTXPro-75Bd.woff2') format('woff2');
-    font-weight: bold;
-    font-style: normal;
+  font-family: 'Neue Haas Grotesk Text';
+  src: url('./NHaasGroteskTXPro-75Bd.woff2') format('woff2');
+  font-weight: bold;
+  font-style: normal;
 }
 
 @font-face {
-    font-family: 'Neue Haas Grotesk Text';
-    src: url('NHaasGroteskTXPro-76BdIt.woff2') format('woff2');
-    font-weight: bold;
-    font-style: italic;
+  font-family: 'Neue Haas Grotesk Text';
+  src: url('./NHaasGroteskTXPro-76BdIt.woff2') format('woff2');
+  font-weight: bold;
+  font-style: italic;
 }
