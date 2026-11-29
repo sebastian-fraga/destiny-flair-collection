@@ -1,6 +1,6 @@
 import type { ShaderSection } from "../utils/groupShaders.ts";
 import { MAX_PER_SECTION } from "../utils/groupShaders.ts";
-import PageTransition from "./collectible/PageTransition.tsx";
+import ItemSections from "./ItemSections.tsx";
 import ShaderCard from "./ShaderCard";
 
 export const SECTIONS_PER_PAGE = 5;
@@ -24,45 +24,16 @@ function ShaderPlaceholder() {
 
 export default function ShaderSections({ sections, page, direction }: Props) {
     return (
-        <PageTransition
+        <ItemSections
+            sections={sections.map(({ title, shaders }) => ({
+                title,
+                items: shaders,
+            }))}
             page={page}
             direction={direction}
-            className="mt-8 grid grid-cols-1 gap-y-8 lg:grid-cols-2 justify-items-start"
-        >
-            {sections.map((section) => {
-                const padded = [
-                    ...section.shaders,
-                    ...Array(MAX_PER_SECTION - section.shaders.length).fill(
-                        null,
-                    ),
-                ];
-
-                return (
-                    <section key={section.title} className="max-w-200">
-                        <h2 className="text-xl font-medium uppercase tracking-wide text-slate-200/90">
-                            {section.title}
-                        </h2>
-                        <div className="w-full bg-slate-200 h-px mb-2"></div>
-                        <ul className="grid max-w-200 grid-cols-6 gap-1.5">
-                            {padded.map((shader, i) => (
-                                <li
-                                    key={
-                                        shader
-                                            ? shader.hash
-                                            : `${section.title}-placeholder-${i}`
-                                    }
-                                >
-                                    {shader ? (
-                                        <ShaderCard shader={shader} />
-                                    ) : (
-                                        <ShaderPlaceholder />
-                                    )}
-                                </li>
-                            ))}
-                        </ul>
-                    </section>
-                );
-            })}
-        </PageTransition>
+            maxPerSection={MAX_PER_SECTION}
+            renderItem={(shader) => <ShaderCard shader={shader} />}
+            renderPlaceholder={() => <ShaderPlaceholder />}
+        />
     );
 }
