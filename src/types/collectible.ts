@@ -11,3 +11,8 @@ export interface CollectibleItem {
 export interface TooltipContext {
     hasBeenShown: boolean;
 }
+
+export interface Sectioned extends CollectibleItem {
+    section: string;
+    order: number | null;
+}
