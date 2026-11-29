@@ -2,7 +2,6 @@ import { useId, useState } from "react";
 import type { ReactNode } from "react";
 import { useCanHover } from "../../hooks/useMediaQuery.ts";
 import type { CollectibleItem, TooltipContext } from "../../types/collectible.ts";
-import { defaultTier, tierStyles } from "../../utils/tierStyles.ts";
 import ItemIcon from "./ItemIcon.tsx";
 import Tooltip from "./Tooltip.tsx";
 
@@ -16,7 +15,6 @@ export default function ItemCard<T extends CollectibleItem>({
     renderTooltip,
 }: Props<T>) {
     const tooltipId = useId();
-    const tier = tierStyles[item.tier] ?? defaultTier;
     const canHover = useCanHover();
 
     const [isHovered, setIsHovered] = useState(false);
@@ -33,7 +31,7 @@ export default function ItemCard<T extends CollectibleItem>({
 
     return (
         <span
-            className={`group relative flex flex-col justify-center ${tier.border}`}
+            className="group relative flex flex-col justify-center"
         >
             <button
                 type="button"
