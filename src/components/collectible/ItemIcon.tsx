@@ -31,7 +31,7 @@ export default function ItemIcon<T extends CollectibleItem>({
                 onError={() => setIsLoaded(true)}
             />
             {import.meta.env.DEV && (
-                <span>
+                <span className="text-white/80">
                     {
                         (item as CollectibleItem & { order?: number | null })
                             .order
