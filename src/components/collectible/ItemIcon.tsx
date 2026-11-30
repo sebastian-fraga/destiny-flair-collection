@@ -30,6 +30,14 @@ export default function ItemIcon<T extends CollectibleItem>({
                 onLoad={() => setIsLoaded(true)}
                 onError={() => setIsLoaded(true)}
             />
+            {import.meta.env.DEV && (
+                <span>
+                    {
+                        (item as CollectibleItem & { order?: number | null })
+                            .order
+                    }
+                </span>
+            )}
             {!isLoaded && (
                 <div className="absolute inset-0 flex items-center justify-center bg-transparent animate-pulse">
                     <div className="spin-slow w-8 h-8 border-3 border-white/40 border-t-current rounded-full" />
