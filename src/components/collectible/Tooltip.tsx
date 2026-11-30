@@ -1,6 +1,6 @@
+import type { ReactNode } from "react";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
-import type { ReactNode } from "react";
 
 interface Props {
     id: string;
@@ -81,7 +81,7 @@ export default function Tooltip({
                         dialogRef.current?.close();
                     }
                 }}
-                className="fixed inset-0 m-auto w-[calc(100%-2rem)] max-w-82 flex-col bg-black/90 p-0 text-left text-white backdrop:bg-black/70"
+                className="fixed inset-0 m-auto w-[calc(100%-2rem)] max-w-120 flex-col bg-black/90 p-0 text-left text-white backdrop:bg-black/70"
             >
                 <div className="flex items-center justify-end px-2 pt-2">
                     <button
@@ -101,7 +101,7 @@ export default function Tooltip({
                 ref={tipRef}
                 id={id}
                 role="tooltip"
-                className="pointer-events-none fixed z-10 flex w-82 flex-col bg-black/80 text-left transition-opacity duration-150"
+                className="pointer-events-none fixed z-10 flex w-95 flex-col bg-black/80 text-left transition-opacity duration-150"
                 style={{ ...style, opacity: visible ? 1 : 0 }}
             >
                 {children}

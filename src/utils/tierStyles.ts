@@ -1,26 +1,27 @@
-export const tierStyles: Record<
-    string,
-    { text: string; header: string }
-> = {
+export const tierStyles: Record<string, { text: string; header: string }> = {
+    Excepcional: {
+        text: "text-[#FFFDF0]",
+        header: "bg-[#C7B244]/80",
+    },
     Leyenda: {
-        text: "text-purple-400",
+        text: "text-[#FDF8FF]",
         header: "bg-[#4F3663]/80",
     },
     Peculiar: {
-        text: "text-green-400",
+        text: "text-[#F2FFF5]",
         header: "bg-[#567E9D]/80",
     },
     "Poco común": {
-        text: "text-green-400",
+        text: "text-[#F2FFF5]",
         header: "bg-[#366F42]/80",
     },
-    Excepcional: {
-        text: "text-yellow-400",
-        header: "bg-[#B45309]/80",
+    Común: {
+        text: "text-black",
+        header: "bg-[#C0BEB7]/90",
     },
 };
 
 export const defaultTier = {
-    text: "text-zinc-400",
-    header: "bg-zinc-700",
+    text: "",
+    header: "bg-[#C0BEB7]/90",
 };

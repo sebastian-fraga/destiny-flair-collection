@@ -1,13 +1,17 @@
 import EmblemCard from "../components/EmblemCard.tsx";
+import DestinyEmblemIcon from "../components/icons/DestinyEmblemIcon.tsx";
 import ItemSections from "../components/ItemSections.tsx";
 import Pagination from "../components/Pagination";
 import emblemsData from "../data/emblems.json";
 import { usePagination } from "../hooks/usePagination.ts";
 import "../styles/App.css";
 import type { Emblem } from "../types/emblem.ts";
-import { compareEmblems, EMBLEM_SECTION_ORDER } from "../utils/emblemSections.ts";
-import { MAX_PER_SECTION } from "../utils/groupShaders.ts";
+import {
+    compareEmblems,
+    EMBLEM_SECTION_ORDER,
+} from "../utils/emblemSections.ts";
 import { groupSections } from "../utils/groupSections.ts";
+import { MAX_PER_SECTION } from "../utils/groupShaders.ts";
 import { NO_SECTION } from "../utils/sections.ts";
 
 const emblems = emblemsData as unknown as Emblem[];
@@ -72,6 +76,15 @@ export default function EmblemsPage({ onNavigateHome }: Props) {
                     renderPlaceholder={() => <EmblemPlaceholder />}
                 />
             </main>
+
+            <div
+                aria-hidden="true"
+                className="pointer-events-none fixed inset-0 -z-10 overflow-clip"
+            >
+                <div className="absolute left-0 top-25 size-60 opacity-2">
+                    <DestinyEmblemIcon />
+                </div>
+            </div>
         </div>
     );
 }

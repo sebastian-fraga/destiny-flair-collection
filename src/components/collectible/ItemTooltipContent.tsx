@@ -8,24 +8,24 @@ interface Props {
     media?: ReactNode;
 }
 
-export default function ItemTooltipContent({
-    item,
-    typeLabel,
-    media,
-}: Props) {
+export default function ItemTooltipContent({ item, typeLabel, media }: Props) {
     const tier = tierStyles[item.tier] ?? defaultTier;
 
     return (
         <>
             <div
-                className={`flex flex-col px-3 pt-2.5 pb-0 gap-px ${tier.header}`}
+                className={`flex flex-col px-3.5 pt-3 pb-0 gap-px ${tier.header} ${tier.text}`}
             >
-                <strong className="text-[18px]/5 text-slate-50 font-medium uppercase tracking-wide">
+                <strong className="text-[22px]/5 font-medium uppercase tracking-wide">
                     {item.name}
                 </strong>
 
-                <div className="flex justify-between tracking-wide text-[14px] pb-1">
-                    <span className="opacity-80 tracking-wide">{typeLabel}</span>
+                <div
+                    className={`flex justify-between tracking-wide text-[16px] pb-1`}
+                >
+                    <span className="opacity-80 tracking-wide">
+                        {typeLabel}
+                    </span>
                     <span className="opacity-30">{item.tier}</span>
                 </div>
             </div>

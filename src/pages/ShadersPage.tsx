@@ -1,6 +1,8 @@
-import DestinyShaderIcon from "../components/DestinyShaderIcon.tsx";
+import DestinyShaderIcon from "../components/icons/DestinyShaderIcon.tsx";
 import Pagination from "../components/Pagination";
-import ShaderSections, { SECTIONS_PER_PAGE } from "../components/ShaderSections";
+import ShaderSections, {
+    SECTIONS_PER_PAGE,
+} from "../components/ShaderSections";
 import shadersData from "../data/shaders.json";
 import { usePagination } from "../hooks/usePagination.ts";
 import "../styles/App.css";
@@ -15,8 +17,10 @@ interface Props {
 }
 
 export default function ShadersPage({ onNavigateHome }: Props) {
-    const { page, direction, totalPages, pageItems, goToPage } =
-        usePagination(sections, SECTIONS_PER_PAGE);
+    const { page, direction, totalPages, pageItems, goToPage } = usePagination(
+        sections,
+        SECTIONS_PER_PAGE,
+    );
 
     return (
         <div className="relative">

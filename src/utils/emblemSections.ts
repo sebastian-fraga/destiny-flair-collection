@@ -1,7 +1,6 @@
 import type { Emblem } from "../types/emblem.ts";
 import { SECTION_ORDER } from "./sections.ts";
 
-// Copia editable: añade aquí los nombres de sección que decidas para emblemas.
 export const EMBLEM_SECTION_ORDER = [...SECTION_ORDER];
 
 const RARITY_ORDER = [
