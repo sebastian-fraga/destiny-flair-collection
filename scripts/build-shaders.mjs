@@ -1,5 +1,5 @@
+import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { DatabaseSync } from "node:sqlite";
-import { mkdir, writeFile, readFile } from "node:fs/promises";
 
 const SHADER_BUCKET = 2973005342;
 const OUT_DIR = "src/data";
@@ -12,10 +12,10 @@ const parse = (row) => JSON.parse(String(row.json));
 let overrides = {};
 try {
     overrides = JSON.parse(
-        await readFile(`${OUT_DIR}/source-overrides.json`, "utf8"),
+        await readFile(`${OUT_DIR}/shader-overrides.json`, "utf8"),
     );
 } catch {
-    console.log("(sin source-overrides.json)");
+    console.log("(sin shader-overrides.json)");
 }
 
 const sourceByHash = new Map(

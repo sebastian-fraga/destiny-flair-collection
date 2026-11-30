@@ -1,9 +1,9 @@
+import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { DatabaseSync } from "node:sqlite";
-import { readFile, writeFile, mkdir } from "node:fs/promises";
 
 const SHADER_BUCKET = 2973005342;
 const OUT_DIR = "src/data";
-const FILE = `${OUT_DIR}/source-overrides.json`;
+const FILE = `${OUT_DIR}/shader-overrides.json`;
 
 const db = new DatabaseSync(".cache/world-es.sqlite", { readOnly: true });
 const items = db
@@ -15,7 +15,7 @@ let overrides = {};
 try {
     overrides = JSON.parse(await readFile(FILE, "utf8"));
 } catch {
-    console.log("(no existía source-overrides.json, lo creo)");
+    console.log("(no existía shader-overrides.json, lo creo)");
 }
 
 const EMPTY_FIELDS = {
