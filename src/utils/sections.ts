@@ -7,13 +7,21 @@ export const SECTION_ORDER = [
     "La Profunda Oscuridad",
     "Facciones",
     "Actividades",
+    "Crisol",
+    "Las Pruebas de Osiris",
     "SRL",
     "Incursiones",
+    "Incursiones II",
+    "Inicio de clase",
+    "Clase",
     "Comerciante",
     "Comerciante II",
+    "Comerciante V",
+    "Comunidad",
     "Promocional",
     "Evento",
     "Eververso",
+    "Desconocido",
 ];
 
 export const NO_SECTION = "Otros";
