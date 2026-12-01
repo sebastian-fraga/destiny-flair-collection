@@ -1,8 +1,10 @@
 import DestinyShaderIcon from "../components/icons/DestinyShaderIcon.tsx";
 import Footer from "../components/layout/Footer.tsx";
-import ShaderSections, {
-    SECTIONS_PER_PAGE,
-} from "../components/shader/ShaderSections.tsx";
+import ItemCard from "../components/collectible/ItemCard.tsx";
+import ItemPlaceholder from "../components/collectible/ItemPlaceholder.tsx";
+import ItemTooltipContent from "../components/collectible/ItemTooltipContent.tsx";
+import ItemSections from "../components/layout/ItemSections.tsx";
+import { MAX_PER_SECTION } from "../utils/groupShaders.ts";
 import Pagination from "../components/ui/Pagination.tsx";
 import SectionFadeIn from "../components/ui/SectionFadeIn.tsx";
 import shadersData from "../data/shaders.json";
@@ -21,7 +23,7 @@ interface Props {
 export default function ShadersPage({ onNavigateHome }: Props) {
     const { page, direction, totalPages, pageItems, goToPage } = usePagination(
         sections,
-        SECTIONS_PER_PAGE,
+        5,
     );
 
     return (
@@ -49,10 +51,26 @@ export default function ShadersPage({ onNavigateHome }: Props) {
                     </h1>
                 </header>
 
-                <ShaderSections
-                    sections={pageItems}
+                <ItemSections
+                    sections={pageItems.map(({ title, shaders }) => ({
+                        title,
+                        items: shaders,
+                    }))}
                     page={page}
                     direction={direction}
+                    maxPerSection={MAX_PER_SECTION}
+                    renderItem={(shader) => (
+                        <ItemCard
+                            item={shader}
+                            renderTooltip={(item) => (
+                                <ItemTooltipContent
+                                    item={item}
+                                    typeLabel="Shader"
+                                />
+                            )}
+                        />
+                    )}
+                    renderPlaceholder={() => <ItemPlaceholder />}
                 />
             </main>
             <Footer onNavigateHome={onNavigateHome} />
