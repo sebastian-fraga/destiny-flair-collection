@@ -30,11 +30,11 @@ export default function ItemTooltipContent({ item, typeLabel, media }: Props) {
                 </div>
             </div>
 
-            {media}
-
             {item.obtainable === false && (
                 <div className="bg-red-400/70 px-3">Ya no se puede obtener</div>
             )}
+
+            {media}
 
             {item.note && (
                 <p className="text-[13px]/5 italic text-zinc-300/90 pt-1 pb-2 px-3">
