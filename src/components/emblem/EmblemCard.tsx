@@ -1,8 +1,8 @@
+import type { TooltipContext } from "../../types/collectible.ts";
+import type { Emblem } from "../../types/emblem.ts";
+import ItemCard from "../collectible/ItemCard.tsx";
+import ItemTooltipContent from "../collectible/ItemTooltipContent.tsx";
 import EmblemMedia from "./EmblemMedia.tsx";
-import ItemCard from "./collectible/ItemCard.tsx";
-import ItemTooltipContent from "./collectible/ItemTooltipContent.tsx";
-import type { TooltipContext } from "../types/collectible.ts";
-import type { Emblem } from "../types/emblem.ts";
 
 interface Props {
     emblem: Emblem;
@@ -19,7 +19,5 @@ function renderEmblemTooltip(item: Emblem, context: TooltipContext) {
 }
 
 export default function EmblemCard({ emblem }: Props) {
-    return (
-        <ItemCard item={emblem} renderTooltip={renderEmblemTooltip} />
-    );
+    return <ItemCard item={emblem} renderTooltip={renderEmblemTooltip} />;
 }

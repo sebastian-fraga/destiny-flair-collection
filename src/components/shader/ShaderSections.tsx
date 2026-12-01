@@ -1,7 +1,7 @@
-import type { ShaderSection } from "../utils/groupShaders.ts";
-import { MAX_PER_SECTION } from "../utils/groupShaders.ts";
-import ItemPlaceholder from "./collectible/ItemPlaceholder.tsx";
-import ItemSections from "./ItemSections.tsx";
+import type { ShaderSection } from "../../utils/groupShaders.ts";
+import { MAX_PER_SECTION } from "../../utils/groupShaders.ts";
+import ItemPlaceholder from "../collectible/ItemPlaceholder.tsx";
+import ItemSections from "../layout/ItemSections.tsx";
 import ShaderCard from "./ShaderCard";
 
 export const SECTIONS_PER_PAGE = 5;

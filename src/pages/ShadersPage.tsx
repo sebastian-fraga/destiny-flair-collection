@@ -1,10 +1,10 @@
 import DestinyShaderIcon from "../components/icons/DestinyShaderIcon.tsx";
 import Footer from "../components/layout/Footer.tsx";
-import Pagination from "../components/Pagination";
-import SectionFadeIn from "../components/SectionFadeIn.tsx";
 import ShaderSections, {
     SECTIONS_PER_PAGE,
-} from "../components/ShaderSections";
+} from "../components/shader/ShaderSections.tsx";
+import Pagination from "../components/ui/Pagination.tsx";
+import SectionFadeIn from "../components/ui/SectionFadeIn.tsx";
 import shadersData from "../data/shaders.json";
 import { usePagination } from "../hooks/usePagination.ts";
 import "../styles/App.css";

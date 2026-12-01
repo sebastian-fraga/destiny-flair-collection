@@ -1,4 +1,4 @@
-import Key from "./ui/Key";
+import Key from "./Key";
 
 interface Props {
     page: number;

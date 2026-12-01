@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
-import type { Sectioned } from "../types/collectible.ts";
-import type { Section } from "../utils/groupSections.ts";
-import PageTransition from "./collectible/PageTransition.tsx";
+import type { Sectioned } from "../../types/collectible.ts";
+import type { Section } from "../../utils/groupSections.ts";
+import PageTransition from "../collectible/PageTransition.tsx";
 
 interface Props<T extends Sectioned> {
     sections: Section<T>[];

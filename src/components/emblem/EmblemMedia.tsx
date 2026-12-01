@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
-import type { Emblem } from "../types/emblem.ts";
-import DestinyLightIcon from "./icons/DestinyLightIcon.tsx";
+import type { Emblem } from "../../types/emblem.ts";
+import DestinyLightIcon from "../icons/DestinyLightIcon.tsx";
 
 const BUNGIE = "https://www.bungie.net";
 

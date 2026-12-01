@@ -1,10 +1,10 @@
 import ItemPlaceholder from "../components/collectible/ItemPlaceholder.tsx";
-import EmblemCard from "../components/EmblemCard.tsx";
+import EmblemCard from "../components/emblem/EmblemCard.tsx";
 import DestinyEmblemIcon from "../components/icons/DestinyEmblemIcon.tsx";
-import ItemSections from "../components/ItemSections.tsx";
 import Footer from "../components/layout/Footer.tsx";
-import Pagination from "../components/Pagination";
-import SectionFadeIn from "../components/SectionFadeIn.tsx";
+import ItemSections from "../components/layout/ItemSections.tsx";
+import Pagination from "../components/ui/Pagination.tsx";
+import SectionFadeIn from "../components/ui/SectionFadeIn.tsx";
 import emblemsData from "../data/emblems.json";
 import { usePagination } from "../hooks/usePagination.ts";
 import "../styles/App.css";
