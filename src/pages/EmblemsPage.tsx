@@ -16,7 +16,7 @@ import type { Emblem } from "../types/emblem.ts";
 import {
     compareEmblems,
     EMBLEM_SECTION_ORDER,
-} from "../utils/emblemSections.ts";
+} from "../utils/sortEmblems.ts";
 import { groupSections } from "../utils/groupSections.ts";
 import { NO_SECTION } from "../utils/sections.ts";
 
