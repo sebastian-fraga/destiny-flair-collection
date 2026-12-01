@@ -7,6 +7,7 @@ import Footer from "../components/layout/Footer.tsx";
 import ItemSections from "../components/layout/ItemSections.tsx";
 import Pagination from "../components/ui/Pagination.tsx";
 import SectionFadeIn from "../components/ui/SectionFadeIn.tsx";
+import { MAX_PER_SECTION, SECTIONS_PER_PAGE } from "../constants/sections.ts";
 import emblemsData from "../data/emblems.json";
 import { usePagination } from "../hooks/usePagination.ts";
 import "../styles/App.css";
@@ -17,7 +18,6 @@ import {
     EMBLEM_SECTION_ORDER,
 } from "../utils/emblemSections.ts";
 import { groupSections } from "../utils/groupSections.ts";
-import { MAX_PER_SECTION } from "../utils/groupShaders.ts";
 import { NO_SECTION } from "../utils/sections.ts";
 
 const emblems = emblemsData as unknown as Emblem[];
@@ -35,7 +35,7 @@ interface Props {
 export default function EmblemsPage({ onNavigateHome }: Props) {
     const { page, direction, totalPages, pageItems, goToPage } = usePagination(
         sections,
-        5,
+        SECTIONS_PER_PAGE,
     );
 
     return (

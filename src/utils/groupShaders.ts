@@ -1,9 +1,8 @@
 import type { Shader } from "../types/shader.ts";
+import { MAX_PER_SECTION } from "../constants/sections.ts";
 import { SECTION_ORDER, NO_SECTION } from "./sections.ts";
 import { compareShaders } from "./sortShaders.ts";
 import { groupSections } from "./groupSections.ts";
-
-export const MAX_PER_SECTION = 12;
 
 export interface ShaderSection {
     title: string;

@@ -1,10 +1,9 @@
-import DestinyShaderIcon from "../components/icons/DestinyShaderIcon.tsx";
-import Footer from "../components/layout/Footer.tsx";
 import ItemCard from "../components/collectible/ItemCard.tsx";
 import ItemPlaceholder from "../components/collectible/ItemPlaceholder.tsx";
 import ItemTooltipContent from "../components/collectible/ItemTooltipContent.tsx";
+import DestinyShaderIcon from "../components/icons/DestinyShaderIcon.tsx";
+import Footer from "../components/layout/Footer.tsx";
 import ItemSections from "../components/layout/ItemSections.tsx";
-import { MAX_PER_SECTION } from "../utils/groupShaders.ts";
 import Pagination from "../components/ui/Pagination.tsx";
 import SectionFadeIn from "../components/ui/SectionFadeIn.tsx";
 import shadersData from "../data/shaders.json";
@@ -12,6 +11,7 @@ import { usePagination } from "../hooks/usePagination.ts";
 import "../styles/App.css";
 import type { Shader } from "../types/shader.ts";
 import { buildSections } from "../utils/groupShaders.ts";
+import { MAX_PER_SECTION, SECTIONS_PER_PAGE } from "../constants/sections.ts";
 
 const shaders = shadersData as unknown as Shader[];
 const sections = buildSections(shaders);
@@ -23,7 +23,7 @@ interface Props {
 export default function ShadersPage({ onNavigateHome }: Props) {
     const { page, direction, totalPages, pageItems, goToPage } = usePagination(
         sections,
-        5,
+        SECTIONS_PER_PAGE,
     );
 
     return (
