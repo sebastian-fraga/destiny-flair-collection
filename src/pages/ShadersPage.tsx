@@ -6,15 +6,22 @@ import Footer from "../components/layout/Footer.tsx";
 import ItemSections from "../components/layout/ItemSections.tsx";
 import Pagination from "../components/ui/Pagination.tsx";
 import SectionFadeIn from "../components/ui/SectionFadeIn.tsx";
+import { MAX_PER_SECTION, SECTIONS_PER_PAGE } from "../constants/sections.ts";
 import shadersData from "../data/shaders.json";
 import { usePagination } from "../hooks/usePagination.ts";
 import "../styles/App.css";
 import type { Shader } from "../types/shader.ts";
-import { buildSections } from "../utils/groupShaders.ts";
-import { MAX_PER_SECTION, SECTIONS_PER_PAGE } from "../constants/sections.ts";
+import { groupSections } from "../utils/groupSections.ts";
+import { NO_SECTION, SECTION_ORDER } from "../utils/sections.ts";
+import { compareShaders } from "../utils/sortShaders.ts";
 
 const shaders = shadersData as unknown as Shader[];
-const sections = buildSections(shaders);
+const sections = groupSections(shaders, {
+    order: SECTION_ORDER,
+    noSection: NO_SECTION,
+    maxPerSection: MAX_PER_SECTION,
+    compare: compareShaders,
+});
 
 interface Props {
     onNavigateHome: () => void;
@@ -52,10 +59,7 @@ export default function ShadersPage({ onNavigateHome }: Props) {
                 </header>
 
                 <ItemSections
-                    sections={pageItems.map(({ title, shaders }) => ({
-                        title,
-                        items: shaders,
-                    }))}
+                    sections={pageItems}
                     page={page}
                     direction={direction}
                     maxPerSection={MAX_PER_SECTION}
