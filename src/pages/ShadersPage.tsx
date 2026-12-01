@@ -1,5 +1,7 @@
 import DestinyShaderIcon from "../components/icons/DestinyShaderIcon.tsx";
+import Footer from "../components/layout/Footer.tsx";
 import Pagination from "../components/Pagination";
+import SectionFadeIn from "../components/SectionFadeIn.tsx";
 import ShaderSections, {
     SECTIONS_PER_PAGE,
 } from "../components/ShaderSections";
@@ -24,6 +26,7 @@ export default function ShadersPage({ onNavigateHome }: Props) {
 
     return (
         <div className="relative">
+            <SectionFadeIn />
             <main className="relative flex flex-col">
                 <header className="flex flex-col items-start gap-6 sm:gap-12 mb-2 -mt-2 relative">
                     <div className="mx-auto w-full">
@@ -52,13 +55,13 @@ export default function ShadersPage({ onNavigateHome }: Props) {
                     direction={direction}
                 />
             </main>
-
+            <Footer onNavigateHome={onNavigateHome} />
             <div
                 aria-hidden="true"
-                className="pointer-events-none fixed inset-0 -z-10 overflow-clip"
+                className="pointer-events-none fixed inset-0 -z-10 overflow-clip w-full"
             >
-                <div className="absolute left-0 top-25 size-60 opacity-2">
-                    <DestinyShaderIcon />
+                <div className="absolute left-0 bottom-90 size-full opacity-4">
+                    <DestinyShaderIcon className="size-350" />
                 </div>
             </div>
         </div>
