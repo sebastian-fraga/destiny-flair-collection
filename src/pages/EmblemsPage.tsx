@@ -1,7 +1,10 @@
+import ItemPlaceholder from "../components/collectible/ItemPlaceholder.tsx";
 import EmblemCard from "../components/EmblemCard.tsx";
 import DestinyEmblemIcon from "../components/icons/DestinyEmblemIcon.tsx";
 import ItemSections from "../components/ItemSections.tsx";
+import Footer from "../components/layout/Footer.tsx";
 import Pagination from "../components/Pagination";
+import SectionFadeIn from "../components/SectionFadeIn.tsx";
 import emblemsData from "../data/emblems.json";
 import { usePagination } from "../hooks/usePagination.ts";
 import "../styles/App.css";
@@ -26,17 +29,6 @@ interface Props {
     onNavigateHome: () => void;
 }
 
-function EmblemPlaceholder() {
-    return (
-        <div className="relative aspect-square w-full bg-transparent">
-            <div className="absolute top-0 left-0 w-3 h-3 border-t-2 border-l-2 border-white/20" />
-            <div className="absolute top-0 right-0 w-3 h-3 border-t-2 border-r-2 border-white/20" />
-            <div className="absolute bottom-0 left-0 w-3 h-3 border-b-2 border-l-2 border-white/20" />
-            <div className="absolute bottom-0 right-0 w-3 h-3 border-b-2 border-r-2 border-white/20" />
-        </div>
-    );
-}
-
 export default function EmblemsPage({ onNavigateHome }: Props) {
     const { page, direction, totalPages, pageItems, goToPage } = usePagination(
         sections,
@@ -45,6 +37,7 @@ export default function EmblemsPage({ onNavigateHome }: Props) {
 
     return (
         <div className="relative">
+            <SectionFadeIn />
             <main className="relative flex flex-col">
                 <header className="flex flex-col items-start gap-6 sm:gap-12 mb-2 -mt-2 relative">
                     <div className="mx-auto w-full">
@@ -73,16 +66,17 @@ export default function EmblemsPage({ onNavigateHome }: Props) {
                     direction={direction}
                     maxPerSection={MAX_PER_SECTION}
                     renderItem={(emblem) => <EmblemCard emblem={emblem} />}
-                    renderPlaceholder={() => <EmblemPlaceholder />}
+                    renderPlaceholder={() => <ItemPlaceholder />}
                 />
             </main>
 
+            <Footer onNavigateHome={onNavigateHome} />
             <div
                 aria-hidden="true"
-                className="pointer-events-none fixed inset-0 -z-10 overflow-clip"
+                className="pointer-events-none fixed inset-0 -z-10 overflow-clip w-full"
             >
-                <div className="absolute left-0 top-25 size-60 opacity-2">
-                    <DestinyEmblemIcon />
+                <div className="absolute left-0 bottom-90 size-full opacity-4">
+                    <DestinyEmblemIcon className="size-350" />
                 </div>
             </div>
         </div>
