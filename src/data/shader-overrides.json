@@ -2,7 +2,7 @@
     "139252900": {
         "name": "Caelestis",
         "obtainable": false,
-        "note": "Era obtenido al completar el nivel 2 del cuaderno de Momentos de Triunfo del Año 2",
+        "note": "Era obtenido al alcanzar el nivel 2 del cuaderno de Momentos de Triunfo del Año 2",
         "section": "El Rey de los Poseídos",
         "sources": [],
         "order": 15
@@ -10,7 +10,7 @@
     "139252901": {
         "name": "Invocauroras",
         "obtainable": false,
-        "note": "Era obtenido al completar el nivel 4 del cuaderno de Momentos de Triunfo del Año 2",
+        "note": "Era obtenido al alcanzar el nivel 4 del cuaderno de Momentos de Triunfo del Año 2",
         "section": "El Rey de los Poseídos",
         "sources": [],
         "order": 16
@@ -121,7 +121,7 @@
     },
     "407626698": {
         "name": "Blanco cháchara",
-        "note": "Obtenido de forma aleatoria al derrotar a Atheon en la Cámara de Cristal",
+        "note": "Obtenido de forma aleatoria al derrotar a Atheon en la incursión \"Cámara de Cristal\"",
         "section": "Incursiones",
         "sources": [],
         "obtainable": null,
@@ -273,7 +273,7 @@
     },
     "1050291911": {
         "name": "Baile de huesos",
-        "note": "Obtenido de forma aleatoria al completar encuentros de la incursión \"El Fin de Crota\" en su versión de 390 de luz",
+        "note": "Obtenido de forma aleatoria al completar encuentros de la incursión \"El fin de Crota\" en su versión de 390 de luz",
         "section": "Incursiones",
         "sources": [],
         "obtainable": null,
@@ -402,7 +402,7 @@
     },
     "1814540602": {
         "name": "Regreso de la Aurora",
-        "note": "Obtenido al completar el nivel 10 del cuaderno de hazañas \"Espíritu competitivo\"",
+        "note": "Obtenido al alcanzar el nivel 10 del cuaderno de hazañas \"Espíritu competitivo\"",
         "section": "Evento",
         "sources": [],
         "obtainable": null,
@@ -410,7 +410,7 @@
     },
     "1814540603": {
         "name": "Escarcha",
-        "note": "Obtenido al completar el nivel 4 del cuaderno de hazañas \"Espíritu competitivo\"",
+        "note": "Obtenido al alcanzar el nivel 4 del cuaderno de hazañas \"Espíritu competitivo\"",
         "section": "Evento",
         "sources": [],
         "obtainable": null,
@@ -450,7 +450,7 @@
     },
     "1906496742": {
         "name": "Resplandor",
-        "note": "Obtenido al derrotar a Crota en El fin de Crota (modo difícil)",
+        "note": "Obtenido al derrotar a Crota en la incursión \"El fin de Crota\" (modo difícil)",
         "section": "Incursiones",
         "sources": [],
         "obtainable": null,
@@ -458,7 +458,7 @@
     },
     "1906496743": {
         "name": "Criptógrafo",
-        "note": "Obtenido de forma aleatoria al derrotar a Crota en El fin de Crota",
+        "note": "Obtenido de forma aleatoria al derrotar a Crota en la incursión \"El fin de Crota\"",
         "section": "Incursiones",
         "sources": [],
         "obtainable": null,
@@ -674,18 +674,18 @@
     },
     "3367786034": {
         "name": "Espiral de oro",
-        "note": "Era obtenido al alcanzar el nivel 5 con Lord Saladino durante el Estandarte de Hierro",
+        "note": "Vendido por Lord Saladino",
         "section": "Actividades",
         "sources": [],
-        "obtainable": false,
+        "obtainable": null,
         "order": 14
     },
     "3367786035": {
         "name": "Millón de millón",
-        "note": "Era obtenido al alcanzar el nivel 2 con Lord Saladino durante el Estandarte de Hierro",
+        "note": "Vendido por Lord Saladino",
         "section": "Actividades",
         "sources": [],
-        "obtainable": false,
+        "obtainable": null,
         "order": 13
     },
     "3390448402": {
@@ -1051,7 +1051,7 @@
     },
     "4197595974": {
         "name": "Estandarte inquebrantable",
-        "note": "Obtenido al completar el nivel 18 del cuaderno de hazañas de Los Señores de Hierro",
+        "note": "Obtenido al alcanzar el nivel 18 del cuaderno de hazañas de Los Señores de Hierro",
         "section": "Los Señores de Hierro",
         "sources": [],
         "obtainable": null,

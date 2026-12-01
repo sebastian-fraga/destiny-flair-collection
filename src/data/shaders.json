@@ -229,7 +229,7 @@
     "sources": [],
     "sourceOrigin": "pendiente",
     "obtainable": null,
-    "note": "Obtenido de forma aleatoria al completar encuentros de la incursión \"El Fin de Crota\" en su versión de 390 de luz",
+    "note": "Obtenido de forma aleatoria al completar encuentros de la incursión \"El fin de Crota\" en su versión de 390 de luz",
     "section": "Incursiones",
     "order": 10
   },
@@ -281,7 +281,7 @@
     "sources": [],
     "sourceOrigin": "pendiente",
     "obtainable": null,
-    "note": "Obtenido de forma aleatoria al derrotar a Atheon en la Cámara de Cristal",
+    "note": "Obtenido de forma aleatoria al derrotar a Atheon en la incursión \"Cámara de Cristal\"",
     "section": "Incursiones",
     "order": 1
   },
@@ -346,7 +346,7 @@
     "sources": [],
     "sourceOrigin": "pendiente",
     "obtainable": false,
-    "note": "Era obtenido al completar el nivel 2 del cuaderno de Momentos de Triunfo del Año 2",
+    "note": "Era obtenido al alcanzar el nivel 2 del cuaderno de Momentos de Triunfo del Año 2",
     "section": "El Rey de los Poseídos",
     "order": 15
   },
@@ -502,7 +502,7 @@
     "sources": [],
     "sourceOrigin": "pendiente",
     "obtainable": null,
-    "note": "Obtenido de forma aleatoria al derrotar a Crota en El fin de Crota",
+    "note": "Obtenido de forma aleatoria al derrotar a Crota en la incursión \"El fin de Crota\"",
     "section": "Incursiones",
     "order": 2
   },
@@ -684,7 +684,7 @@
     "sources": [],
     "sourceOrigin": "pendiente",
     "obtainable": null,
-    "note": "Obtenido al completar el nivel 4 del cuaderno de hazañas \"Espíritu competitivo\"",
+    "note": "Obtenido al alcanzar el nivel 4 del cuaderno de hazañas \"Espíritu competitivo\"",
     "section": "Evento",
     "order": 7
   },
@@ -735,8 +735,8 @@
     "tier": "Leyenda",
     "sources": [],
     "sourceOrigin": "pendiente",
-    "obtainable": false,
-    "note": "Era obtenido al alcanzar el nivel 5 con Lord Saladino durante el Estandarte de Hierro",
+    "obtainable": null,
+    "note": "Vendido por Lord Saladino",
     "section": "Actividades",
     "order": 14
   },
@@ -762,7 +762,7 @@
     "sources": [],
     "sourceOrigin": "pendiente",
     "obtainable": null,
-    "note": "Obtenido al completar el nivel 18 del cuaderno de hazañas de Los Señores de Hierro",
+    "note": "Obtenido al alcanzar el nivel 18 del cuaderno de hazañas de Los Señores de Hierro",
     "section": "Los Señores de Hierro",
     "order": 4
   },
@@ -892,7 +892,7 @@
     "sources": [],
     "sourceOrigin": "pendiente",
     "obtainable": false,
-    "note": "Era obtenido al completar el nivel 4 del cuaderno de Momentos de Triunfo del Año 2",
+    "note": "Era obtenido al alcanzar el nivel 4 del cuaderno de Momentos de Triunfo del Año 2",
     "section": "El Rey de los Poseídos",
     "order": 16
   },
@@ -1177,8 +1177,8 @@
     "tier": "Leyenda",
     "sources": [],
     "sourceOrigin": "pendiente",
-    "obtainable": false,
-    "note": "Era obtenido al alcanzar el nivel 2 con Lord Saladino durante el Estandarte de Hierro",
+    "obtainable": null,
+    "note": "Vendido por Lord Saladino",
     "section": "Actividades",
     "order": 13
   },
@@ -1464,7 +1464,7 @@
     "sources": [],
     "sourceOrigin": "pendiente",
     "obtainable": null,
-    "note": "Obtenido al completar el nivel 10 del cuaderno de hazañas \"Espíritu competitivo\"",
+    "note": "Obtenido al alcanzar el nivel 10 del cuaderno de hazañas \"Espíritu competitivo\"",
     "section": "Evento",
     "order": 8
   },
@@ -1503,7 +1503,7 @@
     "sources": [],
     "sourceOrigin": "pendiente",
     "obtainable": null,
-    "note": "Obtenido al derrotar a Crota en El fin de Crota (modo difícil)",
+    "note": "Obtenido al derrotar a Crota en la incursión \"El fin de Crota\" (modo difícil)",
     "section": "Incursiones",
     "order": 3
   },
