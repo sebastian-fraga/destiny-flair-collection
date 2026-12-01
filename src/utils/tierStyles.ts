@@ -1,7 +1,7 @@
 export const tierStyles: Record<string, { text: string; header: string }> = {
     Excepcional: {
         text: "text-[#FFFDF0]",
-        header: "bg-[#C7B244]/80",
+        header: "bg-[#f5dd62]/80",
     },
     Leyenda: {
         text: "text-[#FDF8FF]",
