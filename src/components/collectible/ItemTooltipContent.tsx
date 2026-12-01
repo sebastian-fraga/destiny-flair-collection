@@ -26,7 +26,9 @@ export default function ItemTooltipContent({ item, typeLabel, media }: Props) {
                     <span className="opacity-80 tracking-wide">
                         {typeLabel}
                     </span>
-                    <span className="opacity-30">{item.tier}</span>
+                    {item.tier !== "Común" && (
+                        <span className="opacity-30">{item.tier}</span>
+                    )}
                 </div>
             </div>
 
