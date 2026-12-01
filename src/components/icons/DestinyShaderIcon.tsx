@@ -1,10 +1,17 @@
-export default function DestinyShaderIcon() {
+type DestinyShaderIconProps = {
+    className?: string;
+};
+
+export default function DestinyShaderIcon({
+    className,
+}: DestinyShaderIconProps) {
     return (
         <svg
             xmlns="http://www.w3.org/2000/svg"
             viewBox="0 0 1160 1160"
             width="1160"
             height="1160"
+            className={className}
         >
             <path
                 fill="#fff"

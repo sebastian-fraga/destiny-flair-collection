@@ -1,10 +1,17 @@
-export default function DestinyEmblemIcon() {
+type DestinyEmblemIconProps = {
+    className?: string;
+};
+
+export default function DestinyEmblemIcon({
+    className,
+}: DestinyEmblemIconProps) {
     return (
         <svg
             xmlns="http://www.w3.org/2000/svg"
             viewBox="0 0 1160 1160"
             width="1160"
             height="1160"
+            className={className}
         >
             <path
                 fill="#fff"
