@@ -24,14 +24,14 @@ export default function ItemIcon<T extends CollectibleItem>({
                 loading="lazy"
                 decoding="async"
                 draggable={false}
-                className={`aspect-square w-full border-3 transition-[opacity,scale] duration-100 hover:scale-105 sm:w-23 sm:h-23 ${
+                className={`aspect-square w-full border-3 transition-[opacity,scale] duration-100 hover:scale-105 sm:w-23 sm:h-23 relative ${
                     isUnavailable ? "border-white/50 brightness-50" : ""
                 } ${!isLoaded ? "opacity-0" : "opacity-100"}`}
                 onLoad={() => setIsLoaded(true)}
                 onError={() => setIsLoaded(true)}
             />
             {import.meta.env.DEV && (
-                <span className="text-white/80">
+                <span className="absolute text-white/80 top-1 left-2 text-xs">
                     {
                         (item as CollectibleItem & { order?: number | null })
                             .order
