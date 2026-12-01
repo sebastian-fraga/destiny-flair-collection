@@ -35,12 +35,12 @@ export default function ItemSections<T extends Sectioned>({
                 return (
                     <section
                         key={`${section.title}-${sectionIndex}`}
-                        className="max-w-200"
+                        className="max-w-200 group"
                     >
-                        <h2 className="text-xl font-medium uppercase tracking-wide text-slate-200/90">
+                        <h2 className="text-xl font-medium uppercase tracking-wide text-slate-200/90 group-hover:text-white/90 transition-colors duration-300">
                             {section.title}
                         </h2>
-                        <div className="w-full bg-slate-200 h-px mb-2"></div>
+                        <div className="w-full bg-slate-200 h-0.5 mb-2 group-hover:bg-white/90 transition-colors duration-300"></div>
                         <ul className="grid max-w-200 grid-cols-6 gap-1.5">
                             {padded.map((item, i) => (
                                 <li
@@ -50,7 +50,9 @@ export default function ItemSections<T extends Sectioned>({
                                             : `${section.title}-${sectionIndex}-placeholder-${i}`
                                     }
                                 >
-                                    {item ? renderItem(item) : renderPlaceholder()}
+                                    {item
+                                        ? renderItem(item)
+                                        : renderPlaceholder()}
                                 </li>
                             ))}
                         </ul>
