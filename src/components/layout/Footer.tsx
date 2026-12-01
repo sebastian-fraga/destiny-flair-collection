@@ -1,4 +1,4 @@
-import Key from "./ui/Key";
+import Key from "../ui/Key";
 
 interface Props {
     onNavigateHome: () => void;
