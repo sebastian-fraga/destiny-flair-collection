@@ -1,5 +1,7 @@
+import ItemCard from "../components/collectible/ItemCard.tsx";
 import ItemPlaceholder from "../components/collectible/ItemPlaceholder.tsx";
-import EmblemCard from "../components/emblem/EmblemCard.tsx";
+import ItemTooltipContent from "../components/collectible/ItemTooltipContent.tsx";
+import EmblemMedia from "../components/emblem/EmblemMedia.tsx";
 import DestinyEmblemIcon from "../components/icons/DestinyEmblemIcon.tsx";
 import Footer from "../components/layout/Footer.tsx";
 import ItemSections from "../components/layout/ItemSections.tsx";
@@ -8,6 +10,7 @@ import SectionFadeIn from "../components/ui/SectionFadeIn.tsx";
 import emblemsData from "../data/emblems.json";
 import { usePagination } from "../hooks/usePagination.ts";
 import "../styles/App.css";
+import type { TooltipContext } from "../types/collectible.ts";
 import type { Emblem } from "../types/emblem.ts";
 import {
     compareEmblems,
@@ -65,7 +68,22 @@ export default function EmblemsPage({ onNavigateHome }: Props) {
                     page={page}
                     direction={direction}
                     maxPerSection={MAX_PER_SECTION}
-                    renderItem={(emblem) => <EmblemCard emblem={emblem} />}
+                    renderItem={(emblem) => (
+                        <ItemCard
+                            item={emblem}
+                            renderTooltip={(item, context: TooltipContext) => (
+                                <ItemTooltipContent
+                                    item={item}
+                                    typeLabel="Emblema"
+                                    media={
+                                        context.hasBeenShown ? (
+                                            <EmblemMedia emblem={item} />
+                                        ) : null
+                                    }
+                                />
+                            )}
+                        />
+                    )}
                     renderPlaceholder={() => <ItemPlaceholder />}
                 />
             </main>

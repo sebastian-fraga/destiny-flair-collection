@@ -1,8 +1,9 @@
 import type { ShaderSection } from "../../utils/groupShaders.ts";
 import { MAX_PER_SECTION } from "../../utils/groupShaders.ts";
+import ItemCard from "../collectible/ItemCard.tsx";
 import ItemPlaceholder from "../collectible/ItemPlaceholder.tsx";
+import ItemTooltipContent from "../collectible/ItemTooltipContent.tsx";
 import ItemSections from "../layout/ItemSections.tsx";
-import ShaderCard from "./ShaderCard";
 
 export const SECTIONS_PER_PAGE = 5;
 
@@ -22,7 +23,14 @@ export default function ShaderSections({ sections, page, direction }: Props) {
             page={page}
             direction={direction}
             maxPerSection={MAX_PER_SECTION}
-            renderItem={(shader) => <ShaderCard shader={shader} />}
+            renderItem={(shader) => (
+                <ItemCard
+                    item={shader}
+                    renderTooltip={(item) => (
+                        <ItemTooltipContent item={item} typeLabel="Shader" />
+                    )}
+                />
+            )}
             renderPlaceholder={() => <ItemPlaceholder />}
         />
     );
