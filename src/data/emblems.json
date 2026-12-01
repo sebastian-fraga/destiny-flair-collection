@@ -8,8 +8,8 @@
     "section": "Las Pruebas de Osiris",
     "order": 7,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era obtenido al abrir el cofre del Faro tras completar un pase impecable durante el Año 1"
   },
   {
     "hash": 1325965972,
@@ -18,10 +18,10 @@
     "header": "/common/destiny_content/icons/995709b6fd7d625367c52e1dd48c4500.jpg",
     "tier": "Leyenda",
     "section": "Promocional",
-    "order": 15,
+    "order": 22,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era otorgado como recompensa por realizar una compra en la Bungie Store entre el 7 y el 13 de julio de 2016"
   },
   {
     "hash": 1845137795,
@@ -33,7 +33,7 @@
     "order": 5,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al alcanzar el nivel 6 del cuaderno de hazañas de La Era de Triunfo"
   },
   {
     "hash": 1845137794,
@@ -44,8 +44,8 @@
     "section": "Era de Triunfo",
     "order": 6,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era obtenido al jugar entre el lanzamiento de Destiny y La Profunda Oscuridad"
   },
   {
     "hash": 2792559726,
@@ -57,7 +57,7 @@
     "order": 22,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al completar todas las hazañas de vagabundo del cuaderno de la Era del Triunfo"
   },
   {
     "hash": 1527273559,
@@ -69,7 +69,7 @@
     "order": 4,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al completar la aventura \"Atraído por el vacío\""
   },
   {
     "hash": 2792559724,
@@ -80,8 +80,8 @@
     "section": "Era de Triunfo",
     "order": 24,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era obtenido al completar todas las hazañas de las Pruebas de Osiris del cuaderno de la Era del Triunfo"
   },
   {
     "hash": 1527273563,
@@ -93,7 +93,7 @@
     "order": 8,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al completar la aventura \"Una canción por el sol\""
   },
   {
     "hash": 2727182629,
@@ -105,7 +105,7 @@
     "order": 4,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al completar el desafío de Crota en la incursión \"El Fin de Crota\" en su versión de 390 de luz"
   },
   {
     "hash": 1325965971,
@@ -114,10 +114,10 @@
     "header": "/common/destiny_content/icons/23c693a4a13a463d8e186522ccc419cb.jpg",
     "tier": "Leyenda",
     "section": "Promocional",
-    "order": 19,
+    "order": 23,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era otorgado como recompensa por comprar el pin \"Tricornio\" en la Bungie Store"
   },
   {
     "hash": 1845137807,
@@ -128,8 +128,8 @@
     "section": "Era de Triunfo",
     "order": 12,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era obtenido al jugar durante los Momentos de Triunfo del Año 1"
   },
   {
     "hash": 2792559720,
@@ -141,7 +141,7 @@
     "order": 27,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Reclamable desde el cuaderno de hazañas de La Era de Triunfo al alcanzar el nivel 25 con la Órbita Muerta"
   },
   {
     "hash": 1581640796,
@@ -152,8 +152,8 @@
     "section": "Crisol",
     "order": 5,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era obtenido de forma aleatoria al completar partidas del Estandarte de Hierro durante el Año 3"
   },
   {
     "hash": 2267965729,
@@ -165,7 +165,7 @@
     "order": 18,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido de forma aleatoria al abrir paquetes de subida de rango de la Órbita Muerta"
   },
   {
     "hash": 2267965728,
@@ -177,7 +177,7 @@
     "order": 17,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido de forma aleatoria al abrir paquetes de subida de rango de la Órbita Muerta"
   },
   {
     "hash": 2372257458,
@@ -189,7 +189,7 @@
     "order": 3,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al derrotar a Oryx en la incursión \"La Caída del Rey\""
   },
   {
     "hash": 1845137798,
@@ -201,7 +201,7 @@
     "order": 2,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al alcanzar el nivel 3 del cuaderno de hazañas de La Era de Triunfo"
   },
   {
     "hash": 1777175505,
@@ -213,7 +213,7 @@
     "order": 4,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido aleatoriamente al abrir Tesoros de las Eras o comprándolo por polvo de plata"
   },
   {
     "hash": 1722936866,
@@ -225,7 +225,7 @@
     "order": 2,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 1722936875,
@@ -237,7 +237,7 @@
     "order": 9,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 1722936870,
@@ -249,7 +249,7 @@
     "order": 6,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 3424247735,
@@ -261,7 +261,7 @@
     "order": 12,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 1722936871,
@@ -273,7 +273,7 @@
     "order": 5,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 3424247734,
@@ -285,7 +285,7 @@
     "order": 11,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 1722936864,
@@ -297,7 +297,7 @@
     "order": 4,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 1722936865,
@@ -309,7 +309,7 @@
     "order": 3,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 1722936874,
@@ -321,7 +321,7 @@
     "order": 10,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 1722936868,
@@ -333,7 +333,7 @@
     "order": 8,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 1722936867,
@@ -345,7 +345,7 @@
     "order": 1,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 1722936869,
@@ -357,7 +357,7 @@
     "order": 7,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 638473393,
@@ -368,7 +368,7 @@
     "section": "DESCONOCIDO",
     "order": null,
     "sources": [],
-    "obtainable": null,
+    "obtainable": false,
     "note": ""
   },
   {
@@ -381,7 +381,7 @@
     "order": 1,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Desbloqueado al alcanzar el nivel 1 de comerciante con Petra Venj"
   },
   {
     "hash": 1825970523,
@@ -393,7 +393,7 @@
     "order": 5,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al completar la aventura \"El ladrón de sombras\""
   },
   {
     "hash": 407373286,
@@ -404,8 +404,8 @@
     "section": "Evento",
     "order": 1,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era obtenido al completar la aventura \"Parejas Escarlata\""
   },
   {
     "hash": 3347001815,
@@ -416,8 +416,8 @@
     "section": "Evento",
     "order": 3,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era obtenido al ganar 5 partidas en un pase de las Pruebas de Osiris durante la Fiesta de Almas Perdidas del Año 3"
   },
   {
     "hash": 1681782009,
@@ -428,7 +428,7 @@
     "section": "DESCONOCIDO",
     "order": null,
     "sources": [],
-    "obtainable": null,
+    "obtainable": false,
     "note": ""
   },
   {
@@ -441,7 +441,7 @@
     "order": 9,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido de forma aleatoria al abrir paquetes de subida de rango de La Casa del Juicio"
   },
   {
     "hash": 1459499349,
@@ -452,8 +452,8 @@
     "section": "La Casa de los Lobos",
     "order": 9,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era obtenido al completar los 6 contratos de buscados previo al lanzamiento de La Casa de los Lobos"
   },
   {
     "hash": 2809337284,
@@ -465,7 +465,7 @@
     "order": 17,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al completar todas las hazañas del Crisol del cuaderno de la Era del Triunfo"
   },
   {
     "hash": 2326927635,
@@ -477,7 +477,7 @@
     "order": 2,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido por Lord Saladino"
   },
   {
     "hash": 1777175508,
@@ -488,8 +488,8 @@
     "section": "SRL",
     "order": 2,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era obtenido al completar la aventura \"Carreras de colibríes\""
   },
   {
     "hash": 638473399,
@@ -500,7 +500,7 @@
     "section": "DESCONOCIDO",
     "order": null,
     "sources": [],
-    "obtainable": null,
+    "obtainable": false,
     "note": ""
   },
   {
@@ -512,8 +512,8 @@
     "section": "Era de Triunfo",
     "order": 9,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era obtenido al jugar entre el lanzamiento de El Rey de los Poseídos y Los Señores de Hierro"
   },
   {
     "hash": 17215187,
@@ -525,7 +525,7 @@
     "order": 1,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al completar el desafío del Templario en la incursión \"Cámara de Cristal\" en su versión de 390 de luz"
   },
   {
     "hash": 952225323,
@@ -536,8 +536,8 @@
     "section": "Las Pruebas de Osiris",
     "order": 10,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era obtenido al abrir el cofre del Faro tras completar un pase impecable durante el Año 3"
   },
   {
     "hash": 1845137796,
@@ -549,7 +549,7 @@
     "order": 4,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al alcanzar el nivel 5 del cuaderno de hazañas de La Era de Triunfo"
   },
   {
     "hash": 2792559725,
@@ -561,7 +561,7 @@
     "order": 23,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al completar todas las hazañas de lealtad del cuaderno de la Era del Triunfo"
   },
   {
     "hash": 664737061,
@@ -573,7 +573,7 @@
     "order": 6,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido de forma aleatoria al completar contratos semanales de Lord Shaxx"
   },
   {
     "hash": 1325965973,
@@ -582,10 +582,10 @@
     "header": "/common/destiny_content/icons/2501a19d1817885d05ed9b5b4f193bd3.jpg",
     "tier": "Leyenda",
     "section": "Promocional",
-    "order": 20,
+    "order": 24,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era otorgado como recompensa por comprar el pin \"Bungie Foundation\" en la Bungie Store"
   },
   {
     "hash": 1845137797,
@@ -597,7 +597,7 @@
     "order": 3,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al alcanzar el nivel 4 del cuaderno de hazañas de La Era de Triunfo"
   },
   {
     "hash": 2259618124,
@@ -609,7 +609,7 @@
     "order": 12,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido de forma aleatoria al abrir paquetes de subida de rango de la Nueva Monarquía"
   },
   {
     "hash": 3300361770,
@@ -621,7 +621,7 @@
     "order": 2,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Desbloqueado al alcanzar el nivel 1 de comerciante con Petra Venj"
   },
   {
     "hash": 2372257463,
@@ -633,7 +633,7 @@
     "order": 6,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al completar el desafío de Oryx en la incursión \"La Caída del Rey\""
   },
   {
     "hash": 3656150982,
@@ -645,7 +645,7 @@
     "order": 6,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al completar el paso 18 de la aventura \"La Casa de los Lobos\""
   },
   {
     "hash": 185564348,
@@ -657,7 +657,7 @@
     "order": 8,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al derrotar a Aksis en la incursión \"La Furia de las Máquinas\" (modo difícil)"
   },
   {
     "hash": 2372257459,
@@ -669,7 +669,7 @@
     "order": 2,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al completar el desafío de Golgoroth en la incursión \"La Caída del Rey\""
   },
   {
     "hash": 952225322,
@@ -681,7 +681,7 @@
     "order": 9,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido de forma aleatoria al completar contratos semanales de Lord Shaxx"
   },
   {
     "hash": 1845137799,
@@ -693,7 +693,7 @@
     "order": 1,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al alcanzar el nivel 2 del cuaderno de hazañas de La Era de Triunfo"
   },
   {
     "hash": 1527273552,
@@ -705,7 +705,7 @@
     "order": 3,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al completar la aventura \"Relámpago enfundado\""
   },
   {
     "hash": 165221411,
@@ -717,7 +717,7 @@
     "order": 4,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido por Lord Saladino"
   },
   {
     "hash": 2372257457,
@@ -729,7 +729,7 @@
     "order": 4,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al derrotar a Oryx en la incursión \"La Caída del Rey\" (modo difícil)"
   },
   {
     "hash": 1342743555,
@@ -738,10 +738,10 @@
     "header": "/common/destiny_content/icons/52b7af749ecd774119f333ddd9ee74a5.jpg",
     "tier": "Leyenda",
     "section": "Promocional",
-    "order": 21,
+    "order": 37,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era otorgado como recompensa por comprar las ediciones Limitada o Espectro de Destiny"
   },
   {
     "hash": 1527273553,
@@ -753,7 +753,7 @@
     "order": 2,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al completar la aventura \"Solo un puñado de balas\""
   },
   {
     "hash": 3269301481,
@@ -765,7 +765,7 @@
     "order": 1,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al derrotar a Crota en la incursión \"El fin de Crota\""
   },
   {
     "hash": 1527273557,
@@ -777,7 +777,7 @@
     "order": 6,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al completar la aventura \"Puño asaltante\""
   },
   {
     "hash": 1527273555,
@@ -789,7 +789,7 @@
     "order": 1,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al completar la aventura \"Hambre que duele\""
   },
   {
     "hash": 2809337286,
@@ -801,7 +801,7 @@
     "order": 15,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al completar todas las hazañas para cazadores del cuaderno de la Era del Triunfo"
   },
   {
     "hash": 2596665931,
@@ -812,8 +812,8 @@
     "section": "El Rey de los Poseídos II",
     "order": 12,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era obtenido al alcanzar el nivel 5 del cuaderno de Momentos de Triunfo del Año 2"
   },
   {
     "hash": 509454271,
@@ -824,8 +824,8 @@
     "section": "Los Señores de Hierro",
     "order": 3,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era obtenido al completar el cuaderno de hazañas de Los Señores de Hierro"
   },
   {
     "hash": 1825970520,
@@ -837,7 +837,7 @@
     "order": 4,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al alcanzar el nivel 3 de comerciante con Petra Venj"
   },
   {
     "hash": 2596665930,
@@ -848,8 +848,8 @@
     "section": "El Rey de los Poseídos II",
     "order": 11,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era obtenido al alcanzar el nivel 3 del cuaderno de Momentos de Triunfo del Año 2"
   },
   {
     "hash": 1592588006,
@@ -858,10 +858,10 @@
     "header": "/common/destiny_content/icons/72bc19c2fe0d185063f854a78a4636ff.jpg",
     "tier": "Leyenda",
     "section": "Comunidad",
-    "order": 2,
+    "order": 4,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era obtenido al alcanzar el rango Mítico en los foros de Bungie"
   },
   {
     "hash": 2979651851,
@@ -872,8 +872,8 @@
     "section": "Evento",
     "order": 5,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era obtenido de forma aleatoria al finalizar partidas del Crisol durante la Aurora"
   },
   {
     "hash": 1342743554,
@@ -884,7 +884,7 @@
     "section": "DESCONOCIDO",
     "order": null,
     "sources": [],
-    "obtainable": null,
+    "obtainable": false,
     "note": ""
   },
   {
@@ -894,10 +894,10 @@
     "header": "/common/destiny_content/icons/7fdc2fea2ddb0e5326d6efef1fc88c69.jpg",
     "tier": "Leyenda",
     "section": "Comunidad",
-    "order": 3,
+    "order": 6,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era otorgado a los Ninjas de los foros de Bungie"
   },
   {
     "hash": 638473397,
@@ -908,7 +908,7 @@
     "section": "DESCONOCIDO",
     "order": null,
     "sources": [],
-    "obtainable": null,
+    "obtainable": false,
     "note": ""
   },
   {
@@ -921,7 +921,7 @@
     "order": 19,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al completar todas las hazañas de Asaltos del cuaderno de la Era del Triunfo"
   },
   {
     "hash": 1325965975,
@@ -932,7 +932,7 @@
     "section": "DESCONOCIDO",
     "order": null,
     "sources": [],
-    "obtainable": null,
+    "obtainable": false,
     "note": ""
   },
   {
@@ -945,7 +945,7 @@
     "order": 8,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido de forma aleatoria al abrir paquetes de subida de rango del Criptarca"
   },
   {
     "hash": 3253299356,
@@ -954,10 +954,10 @@
     "header": "/common/destiny_content/icons/0acaac726cdf7d3a1bd2fe57b294b985.jpg",
     "tier": "Leyenda",
     "section": "Promocional",
-    "order": 3,
+    "order": 12,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al abrir el Paquete especial SUROS en la Administración de la Torre"
   },
   {
     "hash": 2809337281,
@@ -969,7 +969,7 @@
     "order": 14,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al completar todas las hazañas para titanes del cuaderno de la Era del Triunfo"
   },
   {
     "hash": 1527273558,
@@ -981,7 +981,7 @@
     "order": 5,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al completar la aventura \"Forjado por la llama\""
   },
   {
     "hash": 2979651848,
@@ -992,7 +992,7 @@
     "section": "DESCONOCIDO",
     "order": null,
     "sources": [],
-    "obtainable": null,
+    "obtainable": false,
     "note": ""
   },
   {
@@ -1004,7 +1004,7 @@
     "section": "DESCONOCIDO",
     "order": null,
     "sources": [],
-    "obtainable": null,
+    "obtainable": false,
     "note": ""
   },
   {
@@ -1016,7 +1016,7 @@
     "section": "DESCONOCIDO",
     "order": null,
     "sources": [],
-    "obtainable": null,
+    "obtainable": false,
     "note": ""
   },
   {
@@ -1028,8 +1028,8 @@
     "section": "Las Pruebas de Osiris",
     "order": 5,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era obtenido al abrir el cofre del Faro tras completar un pase impecable durante la primera mitad del Año 2"
   },
   {
     "hash": 2809337291,
@@ -1041,7 +1041,7 @@
     "order": 20,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al completar todas las hazañas de Historia del cuaderno de la Era del Triunfo"
   },
   {
     "hash": 3347001814,
@@ -1052,8 +1052,8 @@
     "section": "Evento",
     "order": 2,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era obtenido al completar la aventura \"Lobo viejo, trucos nuevos\""
   },
   {
     "hash": 2686650662,
@@ -1065,7 +1065,7 @@
     "order": 10,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al completar la aventura \"Maestro del vacío\""
   },
   {
     "hash": 1893886835,
@@ -1077,7 +1077,7 @@
     "order": 6,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido aleatoriamente al abrir Tesoros de las Eras o comprándolo por polvo de plata"
   },
   {
     "hash": 2809337280,
@@ -1088,8 +1088,8 @@
     "section": "Era de Triunfo",
     "order": 13,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era obtenido al jugar durante los Momentos de Triunfo del Año 2"
   },
   {
     "hash": 1825970522,
@@ -1101,7 +1101,7 @@
     "order": 3,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al completar el paso 6 de la aventura \"La Casa de los Lobos\""
   },
   {
     "hash": 1443409308,
@@ -1110,10 +1110,10 @@
     "header": "/common/destiny_content/icons/7d15778165c16cf32dd40cb868b40638.jpg",
     "tier": "Leyenda",
     "section": "Promocional",
-    "order": 17,
+    "order": 29,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era otorgado como recompensa por comprar la banda sonora digital del R ey de los Poseídos en la Bungie Store"
   },
   {
     "hash": 3656150983,
@@ -1125,7 +1125,7 @@
     "order": 7,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al completar el paso 14 de la aventura \"La Casa de los Lobos\""
   },
   {
     "hash": 1527273556,
@@ -1137,7 +1137,7 @@
     "order": 7,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al completar la aventura \"Vacío blindado\""
   },
   {
     "hash": 185564345,
@@ -1149,7 +1149,7 @@
     "order": 11,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al completar el puzzle de los monitores en la incursión \"La Furia de las Máquinas\""
   },
   {
     "hash": 3983828201,
@@ -1158,10 +1158,10 @@
     "header": "/common/destiny_content/icons/04b16f9c6d918996b8d9e461c7aa6f89.jpg",
     "tier": "Leyenda",
     "section": "Promocional",
-    "order": 23,
+    "order": 19,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era otorgado como recompensa por retransmitir Destiny 1 en Twitch durante un total de 77 horas"
   },
   {
     "hash": 2686650663,
@@ -1170,10 +1170,10 @@
     "header": "/common/destiny_content/icons/5cd0732340b84771146d8ae86173fd3c.jpg",
     "tier": "Leyenda",
     "section": "Promocional",
-    "order": 24,
+    "order": 30,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era obtenido al completar los 10 triunfos de los Momentos de Triunfo del Año 1"
   },
   {
     "hash": 2979651850,
@@ -1185,7 +1185,7 @@
     "order": 4,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al completar el cuaderno de hazañas \"Espíritu competitivo\""
   },
   {
     "hash": 4136763190,
@@ -1197,7 +1197,7 @@
     "order": 3,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido de forma aleatoria al completar contratos semanales de Lord Shaxx"
   },
   {
     "hash": 1845137792,
@@ -1208,8 +1208,8 @@
     "section": "Era de Triunfo",
     "order": 8,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era obtenido al jugar entre el lanzamiento de La Casa de los Lobos y El Rey de los Poseídos"
   },
   {
     "hash": 185564349,
@@ -1221,7 +1221,7 @@
     "order": 7,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al derrotar a Aksis en la incursión \"La Furia de las Máquinas\""
   },
   {
     "hash": 185564350,
@@ -1233,7 +1233,7 @@
     "order": 10,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al completar el desafío de Aksis en la incursión \"La Furia de las Máquinas\" (modo difícil)"
   },
   {
     "hash": 2259618125,
@@ -1245,7 +1245,7 @@
     "order": 11,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido de forma aleatoria al abrir paquetes de subida de rango de la Nueva Monarquía"
   },
   {
     "hash": 638473398,
@@ -1256,7 +1256,7 @@
     "section": "DESCONOCIDO",
     "order": null,
     "sources": [],
-    "obtainable": null,
+    "obtainable": false,
     "note": ""
   },
   {
@@ -1269,7 +1269,7 @@
     "order": 3,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido aleatoriamente al abrir Tesoros de las Eras o comprándolo por polvo de plata"
   },
   {
     "hash": 2809337283,
@@ -1280,8 +1280,8 @@
     "section": "Era de Triunfo",
     "order": 11,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era obtenido al jugar entre el lanzamiento de Los Señores de Hierro y Era de Triunfo"
   },
   {
     "hash": 1581640797,
@@ -1292,8 +1292,8 @@
     "section": "Crisol",
     "order": 6,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era obtenido de forma aleatoria al completar partidas del Estandarte de Hierro durante el Año 3"
   },
   {
     "hash": 1325965974,
@@ -1302,10 +1302,10 @@
     "header": "/common/destiny_content/icons/d3359e1c49df7c0dbfdcaf57bd23de96.jpg",
     "tier": "Leyenda",
     "section": "Promocional",
-    "order": 16,
+    "order": 18,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era otorgado como recompensa por realizar una compra en la Bungie Store entre el 25 y el 28 de noviembre de 2016"
   },
   {
     "hash": 1527273562,
@@ -1317,7 +1317,7 @@
     "order": 9,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al completar la aventura \"Fulminador\""
   },
   {
     "hash": 165221410,
@@ -1329,7 +1329,7 @@
     "order": 3,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido por Lord Saladino"
   },
   {
     "hash": 70035233,
@@ -1338,10 +1338,10 @@
     "header": "/common/destiny_content/icons/d4fc9a0bf1c2c031be1cd16207b19dc2.jpg",
     "tier": "Leyenda",
     "section": "Promocional",
-    "order": 25,
+    "order": 33,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era obtenido como recompensa tras comprar una camiseta de caridad en apoyo a las víctimas del terremoto de Nepal en 2015"
   },
   {
     "hash": 638473396,
@@ -1352,7 +1352,7 @@
     "section": "DESCONOCIDO",
     "order": null,
     "sources": [],
-    "obtainable": null,
+    "obtainable": false,
     "note": ""
   },
   {
@@ -1365,7 +1365,7 @@
     "order": 5,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido aleatoriamente al abrir Tesoros de las Eras o comprándolo por polvo de plata"
   },
   {
     "hash": 1429062183,
@@ -1377,7 +1377,7 @@
     "order": 10,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al completar la aventura \"Vuelve al Presidio\""
   },
   {
     "hash": 1429062180,
@@ -1389,7 +1389,7 @@
     "order": 11,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al completar el Presidio de los Ancianos (nivel 41)"
   },
   {
     "hash": 509454270,
@@ -1401,7 +1401,7 @@
     "order": 2,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al alcanzar el nivel 12 del cuaderno de hazañas de Los Señores de Hierro"
   },
   {
     "hash": 1342743553,
@@ -1410,10 +1410,10 @@
     "header": "/common/destiny_content/icons/0b70bd9fb9314881404c6095135100b7.jpg",
     "tier": "Leyenda",
     "section": "Promocional",
-    "order": 25,
+    "order": 20,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era otorgado como recompensa por comprar un artículo de la Fiesta de las Almas Perdidas de 2016 en la Bungie Store"
   },
   {
     "hash": 2809337287,
@@ -1425,7 +1425,7 @@
     "order": 16,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al completar todas las hazañas para hechiceros del cuaderno de la Era del Triunfo"
   },
   {
     "hash": 2792559718,
@@ -1437,7 +1437,7 @@
     "order": 29,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Reclamable desde el cuaderno de hazañas de La Era de Triunfo al alcanzar el nivel 25 con la Nueva Monarquía"
   },
   {
     "hash": 3253299357,
@@ -1446,10 +1446,10 @@
     "header": "/common/destiny_content/icons/f3bb964ec7db3417d02f245b55d6bc8f.jpg",
     "tier": "Leyenda",
     "section": "Promocional",
-    "order": 4,
+    "order": 31,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era obtenido al alcanzar el nivel 30 o al poseer La Profunda Oscuridad y La Casa de los Lobos durante el Año 1"
   },
   {
     "hash": 2792559719,
@@ -1461,7 +1461,7 @@
     "order": 28,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Reclamable desde el cuaderno de hazañas de La Era de Triunfo al alcanzar el nivel 25 con la Secta Guerra Futura"
   },
   {
     "hash": 4136763189,
@@ -1473,7 +1473,7 @@
     "order": 2,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido de forma aleatoria al completar contratos semanales de Lord Shaxx"
   },
   {
     "hash": 3983828200,
@@ -1485,7 +1485,7 @@
     "order": 1,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al conseguir los 8 artefactos de Los Señores de Hierro"
   },
   {
     "hash": 2765416092,
@@ -1497,7 +1497,7 @@
     "order": 6,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido de forma aleatoria al abrir paquetes de subida de rango de la Secta Guerra Futura"
   },
   {
     "hash": 2765416093,
@@ -1509,7 +1509,7 @@
     "order": 1,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido de forma aleatoria al abrir paquetes de subida de rango de la Secta Guerra Futura"
   },
   {
     "hash": 2792559722,
@@ -1521,7 +1521,7 @@
     "order": 25,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Reclamable desde el cuaderno de hazañas de La Era de Triunfo al alcanzar el nivel 25 con la Vanguardia"
   },
   {
     "hash": 1777175506,
@@ -1533,7 +1533,7 @@
     "order": 7,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al alcanzar el nivel 2 del cuaderno de hazañas \"Espíritu competitivo\""
   },
   {
     "hash": 2326927634,
@@ -1545,7 +1545,7 @@
     "order": 1,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido por Lord Saladino"
   },
   {
     "hash": 2792559721,
@@ -1557,7 +1557,7 @@
     "order": 26,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Reclamable desde el cuaderno de hazañas de La Era de Triunfo al alcanzar el nivel 25 con el Crisol"
   },
   {
     "hash": 1777175507,
@@ -1568,8 +1568,8 @@
     "section": "SRL",
     "order": 1,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era obtenido al completar el cuaderno de hazañas de la SRL"
   },
   {
     "hash": 3580794342,
@@ -1578,10 +1578,10 @@
     "header": "/common/destiny_content/icons/83267356f5cc4201cc8347c2bd82669c.jpg",
     "tier": "Leyenda",
     "section": "Promocional",
-    "order": 18,
+    "order": 27,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era obtenido al completar el paso 3 de la aventura \"Historia de dos guardianes\" de la promoción \"Trae un amigo\""
   },
   {
     "hash": 1325965968,
@@ -1590,10 +1590,10 @@
     "header": "/common/destiny_content/icons/cb4bd05a00266920711810621ffe2d70.jpg",
     "tier": "Leyenda",
     "section": "Promocional",
-    "order": 27,
+    "order": 17,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era otorgado como recompensa por realizar una compra en la Bungie Store entre el 28 de marzo y el 4 de abril de 2017"
   },
   {
     "hash": 2727182628,
@@ -1605,7 +1605,7 @@
     "order": 3,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al completar el desafío de Ir Yût, Cantora de Muerte en la incursión \"El Fin de Crota\" en su versión de 390 de luz"
   },
   {
     "hash": 2372257456,
@@ -1617,7 +1617,7 @@
     "order": 5,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al completar el desafío del Sacerdote de guerra en la incursión \"La Caída del Rey\""
   },
   {
     "hash": 4136763191,
@@ -1629,7 +1629,7 @@
     "order": 4,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido de forma aleatoria al completar contratos semanales de Lord Shaxx"
   },
   {
     "hash": 1429062181,
@@ -1640,8 +1640,8 @@
     "section": "Las Pruebas de Osiris",
     "order": 8,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era obtenido al abrir el cofre del Faro tras completar un pase impecable durante la segunda mitad del Año 2"
   },
   {
     "hash": 1845137793,
@@ -1652,8 +1652,8 @@
     "section": "Era de Triunfo",
     "order": 7,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era obtenido al jugar entre el lanzamiento de La Profunda Oscuridad y La Casa de los Lobos"
   },
   {
     "hash": 566936481,
@@ -1665,7 +1665,7 @@
     "order": 7,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido de forma aleatoria al abrir paquetes de subida de rango del Criptarca"
   },
   {
     "hash": 1325965977,
@@ -1674,10 +1674,10 @@
     "header": "/common/destiny_content/icons/bb0a671eb57dcda097e3f55ec75f0724.jpg",
     "tier": "Leyenda",
     "section": "Promocional",
-    "order": 28,
+    "order": 36,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era otorgado como recompensa por comprar la banda sonora digital de Destiny en la Bungie Store"
   },
   {
     "hash": 17215186,
@@ -1689,7 +1689,7 @@
     "order": 2,
     "sources": [],
     "obtainable": null,
-    "note": "Test"
+    "note": "Obtenido al completar el desafío de Atheon en la incursión \"Cámara de Cristal\" en su versión de 390 de luz"
   },
   {
     "hash": 2792559727,
@@ -1701,7 +1701,7 @@
     "order": 21,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al completar todas las hazañas de colecciones del cuaderno de la Era del Triunfo"
   },
   {
     "hash": 3656150980,
@@ -1713,7 +1713,7 @@
     "order": 8,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido como recompensa por completar la actividad \"La venganza de Skolas\" en El Presidio de los Ancianos"
   },
   {
     "hash": 2809337282,
@@ -1724,8 +1724,8 @@
     "section": "Era de Triunfo",
     "order": 10,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era obtenido al jugar durante la actualización de abril"
   },
   {
     "hash": 1325965969,
@@ -1734,10 +1734,10 @@
     "header": "/common/destiny_content/icons/cd2de8eaf0ba965dee94d4f462e802c4.jpg",
     "tier": "Leyenda",
     "section": "Promocional",
-    "order": 29,
+    "order": 41,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era otorgado mediante un código por haber asistido a la E3 de 2014"
   },
   {
     "hash": 2809337285,
@@ -1761,7 +1761,7 @@
     "order": 9,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al completar el desafío de Vosik en la incursión \"La Furia de las Máquinas\" (modo difícil)"
   },
   {
     "hash": 3659569693,
@@ -1772,8 +1772,8 @@
     "section": "Los Señores de Hierro",
     "order": 4,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era obtenido al participar del evento Contagio previo al lanzamiento de Los Señores de Hierro"
   },
   {
     "hash": 1202047003,
@@ -1784,7 +1784,7 @@
     "section": "DESCONOCIDO",
     "order": null,
     "sources": [],
-    "obtainable": null,
+    "obtainable": false,
     "note": ""
   },
   {
@@ -1797,7 +1797,7 @@
     "order": 41,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 2267965734,
@@ -1809,7 +1809,7 @@
     "order": 15,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido de forma aleatoria al abrir paquetes de subida de rango de la Órbita Muerta"
   },
   {
     "hash": 2267965735,
@@ -1821,7 +1821,7 @@
     "order": 16,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido de forma aleatoria al abrir paquetes de subida de rango de la Órbita Muerta"
   },
   {
     "hash": 1230443377,
@@ -1833,7 +1833,7 @@
     "order": 42,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 1409854023,
@@ -1842,10 +1842,10 @@
     "header": "/common/destiny_content/icons/eb888229d99bfcc79269dc7a11f86964.jpg",
     "tier": "Peculiar",
     "section": "Promocional",
-    "order": 30,
+    "order": 42,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era otorgado como recompensa por haber participado en el ARG de Alpha Lupi realizado previo a la revelación de Destiny"
   },
   {
     "hash": 2211817408,
@@ -1857,7 +1857,7 @@
     "order": 27,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 1409854028,
@@ -1868,7 +1868,7 @@
     "section": "DESCONOCIDO",
     "order": null,
     "sources": [],
-    "obtainable": null,
+    "obtainable": false,
     "note": ""
   },
   {
@@ -1881,7 +1881,7 @@
     "order": 45,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 2840347249,
@@ -1893,7 +1893,7 @@
     "order": 3,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al completar el paso 3 de la aventura \"Leyenda del cazador\""
   },
   {
     "hash": 2840347248,
@@ -1905,7 +1905,7 @@
     "order": 4,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al completar el paso 7 de la aventura \"Leyenda del cazador\""
   },
   {
     "hash": 3441383072,
@@ -1917,7 +1917,7 @@
     "order": 4,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al alcanzar el nivel 4 de comerciante con Eris Morn"
   },
   {
     "hash": 1592588005,
@@ -1926,10 +1926,10 @@
     "header": "/common/destiny_content/icons/860c26a8a5d9063b71307f9730a49a38.jpg",
     "tier": "Peculiar",
     "section": "Comunidad",
-    "order": 4,
+    "order": 3,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era obtenido al alcanzar el rango Legendario en los foros de Bungie"
   },
   {
     "hash": 1600609907,
@@ -1941,7 +1941,7 @@
     "order": 2,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al completar el paso 7 de la aventura \"Leyenda del titán\""
   },
   {
     "hash": 1600609906,
@@ -1953,7 +1953,7 @@
     "order": 1,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al completar el paso 3 de la aventura \"Leyenda del titán\""
   },
   {
     "hash": 1202047000,
@@ -1965,7 +1965,7 @@
     "order": 4,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al derrotar al Ultracaballero en el Acorazado"
   },
   {
     "hash": 2211817416,
@@ -1977,7 +1977,7 @@
     "order": 40,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 1230443378,
@@ -1989,7 +1989,7 @@
     "order": 43,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 2211817412,
@@ -2001,7 +2001,7 @@
     "order": 31,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante u obtenido al abrir cofres dorados en la Luna"
   },
   {
     "hash": 1592588007,
@@ -2012,7 +2012,7 @@
     "section": "DESCONOCIDO",
     "order": null,
     "sources": [],
-    "obtainable": null,
+    "obtainable": false,
     "note": ""
   },
   {
@@ -2024,8 +2024,8 @@
     "section": "Comunidad",
     "order": 5,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era otorgado a los Mentores de los foros de Bungie"
   },
   {
     "hash": 2259618123,
@@ -2037,7 +2037,7 @@
     "order": 9,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido de forma aleatoria al abrir paquetes de subida de rango de la Nueva Monarquía"
   },
   {
     "hash": 2259618122,
@@ -2049,7 +2049,7 @@
     "order": 10,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido de forma aleatoria al abrir paquetes de subida de rango de la Nueva Monarquía"
   },
   {
     "hash": 1409854030,
@@ -2058,10 +2058,10 @@
     "header": "/common/destiny_content/icons/9f804e408beced24f581c3906c5a00ce.jpg",
     "tier": "Peculiar",
     "section": "Promocional",
-    "order": 31,
+    "order": 38,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era otorgado como recompensa por haber jugado al menos cuatro títulos de Bungie antes del lanzamiento de Destiny"
   },
   {
     "hash": 1409854031,
@@ -2072,7 +2072,7 @@
     "section": "DESCONOCIDO",
     "order": null,
     "sources": [],
-    "obtainable": null,
+    "obtainable": false,
     "note": ""
   },
   {
@@ -2085,7 +2085,7 @@
     "order": 28,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 1202047001,
@@ -2097,7 +2097,7 @@
     "order": 46,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 2211817413,
@@ -2109,7 +2109,7 @@
     "order": 30,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 2508872727,
@@ -2121,7 +2121,7 @@
     "order": 1,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido de forma aleatoria al finalizar asaltos en las listas de juego de la Vanguardia"
   },
   {
     "hash": 2508872726,
@@ -2133,7 +2133,7 @@
     "order": 5,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido de forma aleatoria al finalizar asaltos en las listas de juego de la Vanguardia"
   },
   {
     "hash": 1592588013,
@@ -2142,10 +2142,10 @@
     "header": "/common/destiny_content/icons/3b5a86afed5bc8a1b64810c83ce3a52f.jpg",
     "tier": "Peculiar",
     "section": "Promocional",
-    "order": 32,
+    "order": 16,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era otorgado como recompensa tras donar en la campaña benéfica \"The Gauntlet\" de Bungie (2017)"
   },
   {
     "hash": 1230443379,
@@ -2157,7 +2157,7 @@
     "order": 44,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 2211817414,
@@ -2169,7 +2169,7 @@
     "order": 38,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 2211817409,
@@ -2181,7 +2181,7 @@
     "order": 26,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 3441383073,
@@ -2193,7 +2193,7 @@
     "order": 3,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al alcanzar el nivel 3 de comerciante con Eris Morn"
   },
   {
     "hash": 2765416090,
@@ -2205,7 +2205,7 @@
     "order": 4,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido de forma aleatoria al abrir paquetes de subida de rango de la Secta Guerra Futura"
   },
   {
     "hash": 4136763188,
@@ -2217,7 +2217,7 @@
     "order": 1,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido de forma aleatoria al completar contratos semanales de Lord Shaxx"
   },
   {
     "hash": 2211817415,
@@ -2229,7 +2229,7 @@
     "order": 37,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 2765416091,
@@ -2241,7 +2241,7 @@
     "order": 5,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido de forma aleatoria al abrir paquetes de subida de rango de la Secta Guerra Futura"
   },
   {
     "hash": 2211817417,
@@ -2253,7 +2253,7 @@
     "order": 39,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 1592588002,
@@ -2264,8 +2264,8 @@
     "section": "Comunidad",
     "order": 1,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era obtenido al tener una cuenta registrada en bungie.net antes de 2013"
   },
   {
     "hash": 2211817410,
@@ -2277,7 +2277,7 @@
     "order": 29,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 3357380906,
@@ -2289,7 +2289,7 @@
     "order": 5,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al completar el paso 3 de la aventura \"Leyenda del hechicero\""
   },
   {
     "hash": 3357380907,
@@ -2301,7 +2301,7 @@
     "order": 6,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al completar el paso 7 de la aventura \"Leyenda del hechicero\""
   },
   {
     "hash": 974754715,
@@ -2313,7 +2313,7 @@
     "order": 3,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al completar la aventura \"Batalla infinita\""
   },
   {
     "hash": 1409854029,
@@ -2322,10 +2322,10 @@
     "header": "/common/destiny_content/icons/b39d4e53e4e2effec4554c9987fd4c49.jpg",
     "tier": "Peculiar",
     "section": "Promocional",
-    "order": 33,
+    "order": 21,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era otorgado como recompensa por comprar la banda sonora digital de Los Señores de Hierro en la Bungie Store"
   },
   {
     "hash": 2508872725,
@@ -2337,7 +2337,7 @@
     "order": 6,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido de forma aleatoria al finalizar asaltos en las listas de juego de la Vanguardia"
   },
   {
     "hash": 1426631719,
@@ -2346,10 +2346,10 @@
     "header": "/common/destiny_content/icons/c7c8a094c5ee54e3dbbd499f07a17c13.jpg",
     "tier": "Poco común",
     "section": "Promocional",
-    "order": 12,
+    "order": 4,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al canjear el código JDT-NLC-JKM en bungie.net/redeem"
   },
   {
     "hash": 668012630,
@@ -2361,7 +2361,7 @@
     "order": 17,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 2121165351,
@@ -2373,7 +2373,7 @@
     "order": 7,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 668012631,
@@ -2385,7 +2385,7 @@
     "order": 18,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 2267965732,
@@ -2397,7 +2397,7 @@
     "order": 13,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido de forma aleatoria al abrir paquetes de subida de rango de la Órbita Muerta"
   },
   {
     "hash": 2267965733,
@@ -2409,7 +2409,7 @@
     "order": 14,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido de forma aleatoria al abrir paquetes de subida de rango de la Órbita Muerta"
   },
   {
     "hash": 1426631712,
@@ -2420,7 +2420,7 @@
     "section": "DESCONOCIDO",
     "order": null,
     "sources": [],
-    "obtainable": null,
+    "obtainable": false,
     "note": ""
   },
   {
@@ -2433,7 +2433,7 @@
     "order": 8,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 668012632,
@@ -2445,7 +2445,7 @@
     "order": 19,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 1426631715,
@@ -2454,10 +2454,10 @@
     "header": "/common/destiny_content/icons/b0be962b9bb4e6672cd7bc062c32168d.jpg",
     "tier": "Poco común",
     "section": "Promocional",
-    "order": 34,
+    "order": 25,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era otorgado como recompensa tras donar en la campaña benéfica \"The Gauntlet\" de Bungie (2016)"
   },
   {
     "hash": 1443409300,
@@ -2466,10 +2466,10 @@
     "header": "/common/destiny_content/icons/3f89dc31bcfd8aebd3c964a0853a00df.jpg",
     "tier": "Poco común",
     "section": "Promocional",
-    "order": 2,
+    "order": 5,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al canjear el código JNX-DMH-XLA en bungie.net/redeem"
   },
   {
     "hash": 718345517,
@@ -2481,7 +2481,7 @@
     "order": 25,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 2121165353,
@@ -2493,7 +2493,7 @@
     "order": 9,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 668012633,
@@ -2505,7 +2505,7 @@
     "order": 20,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 3441383075,
@@ -2517,7 +2517,7 @@
     "order": 1,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al alcanzar el nivel 1 de comerciante con Eris Morn"
   },
   {
     "hash": 2121165352,
@@ -2529,7 +2529,7 @@
     "order": 10,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 718345513,
@@ -2541,7 +2541,7 @@
     "order": 21,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 718345519,
@@ -2553,7 +2553,7 @@
     "order": 33,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 718345516,
@@ -2565,7 +2565,7 @@
     "order": 32,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 1426631714,
@@ -2574,10 +2574,10 @@
     "header": "/common/destiny_content/icons/b00dec9d57eac0e35af7f25a7a00ca93.jpg",
     "tier": "Poco común",
     "section": "Promocional",
-    "order": 10,
+    "order": 28,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era otorgado como recompensa por suscribirse a las notificaciones por correo electrónico de bungie.net durante el Año 2"
   },
   {
     "hash": 974754714,
@@ -2589,7 +2589,7 @@
     "order": 2,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al completar la aventura \"Blancos de gran valor\""
   },
   {
     "hash": 2121165345,
@@ -2601,7 +2601,7 @@
     "order": 1,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 668012624,
@@ -2613,7 +2613,7 @@
     "order": 11,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 718345512,
@@ -2625,7 +2625,7 @@
     "order": 22,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 1426631717,
@@ -2634,10 +2634,10 @@
     "header": "/common/destiny_content/icons/3dc9989e0b9d7eb7226b4d768710d274.jpg",
     "tier": "Poco común",
     "section": "Promocional",
-    "order": 8,
+    "order": 2,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al canjear el código FJ9-LAM-67F en bungie.net/redeem"
   },
   {
     "hash": 1443409301,
@@ -2646,10 +2646,10 @@
     "header": "/common/destiny_content/icons/73fa760f89fa361be50c2a5c6000ef99.jpg",
     "tier": "Poco común",
     "section": "Promocional",
-    "order": 1,
+    "order": 6,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al canjear el código 7CP-94V-LFP en bungie.net/redeem"
   },
   {
     "hash": 1592588004,
@@ -2658,10 +2658,10 @@
     "header": "/common/destiny_content/icons/34749f9d37745b9708bda8aef6de8d7e.jpg",
     "tier": "Poco común",
     "section": "Comunidad",
-    "order": 6,
+    "order": 2,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era obtenido al alcanzar el rango Heroico en los foros de Bungie"
   },
   {
     "hash": 1409854022,
@@ -2672,7 +2672,7 @@
     "section": "DESCONOCIDO",
     "order": null,
     "sources": [],
-    "obtainable": null,
+    "obtainable": false,
     "note": ""
   },
   {
@@ -2685,7 +2685,7 @@
     "order": 5,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 668012629,
@@ -2697,7 +2697,7 @@
     "order": 16,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 718345515,
@@ -2709,7 +2709,7 @@
     "order": 23,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 1592588001,
@@ -2718,10 +2718,10 @@
     "header": "/common/destiny_content/icons/fb534fcbae8b229ab27cfba7c9195540.jpg",
     "tier": "Poco común",
     "section": "Promocional",
-    "order": 14,
+    "order": 13,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Desbloqueado automáticamente al crear un personaje"
   },
   {
     "hash": 1426631718,
@@ -2730,10 +2730,10 @@
     "header": "/common/destiny_content/icons/445dec7c65a4946768c1183cd4e34d42.jpg",
     "tier": "Poco común",
     "section": "Promocional",
-    "order": 6,
+    "order": 3,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al canjear el código JD7-4CM-HJG en bungie.net/redeem"
   },
   {
     "hash": 2259618121,
@@ -2745,7 +2745,7 @@
     "order": 7,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido de forma aleatoria al abrir paquetes de subida de rango de la Nueva Monarquía"
   },
   {
     "hash": 2259618120,
@@ -2757,7 +2757,7 @@
     "order": 8,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido de forma aleatoria al abrir paquetes de subida de rango de la Nueva Monarquía"
   },
   {
     "hash": 1443409302,
@@ -2766,10 +2766,10 @@
     "header": "/common/destiny_content/icons/8414b2e2e777af943da516f051c58972.jpg",
     "tier": "Poco común",
     "section": "Promocional",
-    "order": 22,
+    "order": 11,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al canjear el código 3VF-LGC-RLX en bungie.net/redeem"
   },
   {
     "hash": 668012625,
@@ -2781,7 +2781,7 @@
     "order": 12,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 1426631723,
@@ -2790,10 +2790,10 @@
     "header": "/common/destiny_content/icons/6e5d705a1ec5fbc0e4938eb91388498e.jpg",
     "tier": "Poco común",
     "section": "Promocional",
-    "order": 35,
+    "order": 8,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al canjear el código A7L-FYC-44X en bungie.net/redeem"
   },
   {
     "hash": 1426631713,
@@ -2802,10 +2802,10 @@
     "header": "/common/destiny_content/icons/b0d4d5b4d2e68afbc8f6983cf90cf809.jpg",
     "tier": "Poco común",
     "section": "Promocional",
-    "order": 11,
+    "order": 26,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era obtenido por completar cualquier actividad entre el 7 y el 10 de enero de 2016"
   },
   {
     "hash": 2121165344,
@@ -2817,7 +2817,7 @@
     "order": 2,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 668012626,
@@ -2829,7 +2829,7 @@
     "order": 13,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 2121165347,
@@ -2841,7 +2841,7 @@
     "order": 3,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 668012627,
@@ -2853,7 +2853,7 @@
     "order": 14,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 718345504,
@@ -2865,7 +2865,7 @@
     "order": 36,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 1426631716,
@@ -2877,7 +2877,7 @@
     "order": 7,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al canjear el código X4C-FGX-MX3 en bungie.net/redeem"
   },
   {
     "hash": 718345514,
@@ -2889,7 +2889,7 @@
     "order": 24,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 1443409303,
@@ -2898,10 +2898,10 @@
     "header": "/common/destiny_content/icons/6b22edb7cdc7fa03ba8aec3ad7dfa73a.jpg",
     "tier": "Poco común",
     "section": "Promocional",
-    "order": 36,
+    "order": 9,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al canjear el código X9F-GMA-H6D en bungie.net/redeem"
   },
   {
     "hash": 1426631722,
@@ -2910,10 +2910,10 @@
     "header": "/common/destiny_content/icons/f98937e062aa9e6ac4ea6e6c04ecb80c.jpg",
     "tier": "Poco común",
     "section": "Promocional",
-    "order": 37,
+    "order": 10,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al canjear el código N3L-XN6-PXF en bungie.net/redeem"
   },
   {
     "hash": 2121165348,
@@ -2925,7 +2925,7 @@
     "order": 6,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 2765416088,
@@ -2937,7 +2937,7 @@
     "order": 2,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido de forma aleatoria al abrir paquetes de subida de rango de la Secta Guerra Futura"
   },
   {
     "hash": 2765416089,
@@ -2949,7 +2949,7 @@
     "order": 3,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido de forma aleatoria al abrir paquetes de subida de rango de la Secta Guerra Futura"
   },
   {
     "hash": 1592588000,
@@ -2958,10 +2958,10 @@
     "header": "/common/destiny_content/icons/72da11d5918b6de9efe96957bb432457.jpg",
     "tier": "Poco común",
     "section": "Promocional",
-    "order": 13,
+    "order": 39,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era obtenido como recompensa por haber jugado la beta de Destiny"
   },
   {
     "hash": 3441383074,
@@ -2973,7 +2973,7 @@
     "order": 2,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al alcanzar el nivel 2 de comerciante con Eris Morn"
   },
   {
     "hash": 1443409297,
@@ -2982,10 +2982,10 @@
     "header": "/common/destiny_content/icons/0fc2957b437530a6fec4b241257089bd.jpg",
     "tier": "Poco común",
     "section": "Promocional",
-    "order": 38,
+    "order": 14,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era otorgado a los ganadores del Video de la semana en \"Esta semana en Bungie\""
   },
   {
     "hash": 1443409299,
@@ -2994,10 +2994,10 @@
     "header": "/common/destiny_content/icons/423019982db860a068cc3cce67ccc0f7.jpg",
     "tier": "Poco común",
     "section": "Promocional",
-    "order": 39,
+    "order": 32,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era otorgado como recompensa tras donar en la campaña benéfica \"The Gauntlet\" de Bungie (2015)"
   },
   {
     "hash": 1443409298,
@@ -3006,10 +3006,10 @@
     "header": "/common/destiny_content/icons/216247769d3c83d57ec6a93d2a3c9342.jpg",
     "tier": "Poco común",
     "section": "Promocional",
-    "order": 9,
+    "order": 1,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Obtenido al canjear el código 7F9-767-F74 en bungie.net/redeem"
   },
   {
     "hash": 1409854025,
@@ -3018,10 +3018,10 @@
     "header": "/common/destiny_content/icons/6bdf5e88cc08bb2d764f4eb5f00db719.jpg",
     "tier": "Poco común",
     "section": "Promocional",
-    "order": 5,
+    "order": 40,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era obtenido como recompensa por haber completado la misión \"La oscuridad exterior\" en la Luna durante la beta de Destiny"
   },
   {
     "hash": 1409854026,
@@ -3032,7 +3032,7 @@
     "section": "DESCONOCIDO",
     "order": null,
     "sources": [],
-    "obtainable": null,
+    "obtainable": false,
     "note": ""
   },
   {
@@ -3042,10 +3042,10 @@
     "header": "/common/destiny_content/icons/bf1505afb62469a81551e811806e48e5.jpg",
     "tier": "Poco común",
     "section": "Promocional",
-    "order": 40,
+    "order": 35,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era otorgado a todos los que habían jugado Destiny 1 durante su semana de lanzamiento"
   },
   {
     "hash": 1443409309,
@@ -3054,10 +3054,10 @@
     "header": "/common/destiny_content/icons/374aaa6c62867fe978debf33049b82f5.jpg",
     "tier": "Poco común",
     "section": "Promocional",
-    "order": 41,
+    "order": 34,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era otorgado como recompensa por suscribirse a las notificaciones por correo electrónico de bungie.net durante el Año 1"
   },
   {
     "hash": 1443409296,
@@ -3066,10 +3066,10 @@
     "header": "/common/destiny_content/icons/4e9ea94f75c34fd54989d60cd5a3f138.jpg",
     "tier": "Poco común",
     "section": "Promocional",
-    "order": 42,
+    "order": 15,
     "sources": [],
-    "obtainable": null,
-    "note": ""
+    "obtainable": false,
+    "note": "Era otorgado tras vencer en una partida de Crisol a los desarrolladores de Bungie durante un Bungie Bounty"
   },
   {
     "hash": 1409854027,
@@ -3080,7 +3080,7 @@
     "section": "DESCONOCIDO",
     "order": null,
     "sources": [],
-    "obtainable": null,
+    "obtainable": false,
     "note": ""
   },
   {
@@ -3093,7 +3093,7 @@
     "order": 34,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 718345505,
@@ -3105,7 +3105,7 @@
     "order": 35,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 2121165346,
@@ -3117,7 +3117,7 @@
     "order": 4,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 668012628,
@@ -3129,7 +3129,7 @@
     "order": 15,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Vendido ocasionalmente por Eva Levante"
   },
   {
     "hash": 855333070,
@@ -3141,7 +3141,7 @@
     "order": 5,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Desbloqueado automáticamente al crear un cazador"
   },
   {
     "hash": 855333071,
@@ -3165,7 +3165,7 @@
     "order": 6,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Desbloqueado automáticamente al crear un cazador"
   },
   {
     "hash": 1723894003,
@@ -3177,7 +3177,7 @@
     "order": 3,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Desbloqueado automáticamente al crear un titán"
   },
   {
     "hash": 1723894001,
@@ -3201,7 +3201,7 @@
     "order": 2,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Desbloqueado automáticamente al crear un titán"
   },
   {
     "hash": 776529033,
@@ -3213,7 +3213,7 @@
     "order": 8,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Desbloqueado automáticamente al crear un hechicero"
   },
   {
     "hash": 776529032,
@@ -3237,6 +3237,6 @@
     "order": 9,
     "sources": [],
     "obtainable": null,
-    "note": ""
+    "note": "Desbloqueado automáticamente al crear un hechicero"
   }
 ]
