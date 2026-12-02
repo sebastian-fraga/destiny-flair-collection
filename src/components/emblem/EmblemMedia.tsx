@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { useSetting } from "../../hooks/useSettings.ts";
 import type { Emblem } from "../../types/emblem.ts";
 import DestinyLightIcon from "../icons/DestinyLightIcon.tsx";
 
@@ -10,6 +11,10 @@ interface Props {
 }
 
 export default function EmblemMedia({ emblem, overlay }: Props) {
+    const username = useSetting("username");
+    const level = useSetting("level");
+    const lightLevel = useSetting("lightLevel");
+
     return (
         <div className="w-full p-4 pb-2">
             <div
@@ -38,20 +43,20 @@ export default function EmblemMedia({ emblem, overlay }: Props) {
                             className="size-full object-contain"
                         />
 
-                        <div className="absolute top-1 left-2">
-                            <span className="text-lg text-white/90 tracking-wide">
-                                Guardián
+                        <div className="absolute top-1 right-14 left-2">
+                            <span className="block truncate text-lg text-white/90 tracking-wide">
+                                {username}
                             </span>
                         </div>
 
                         <div className="absolute right-1.5 top-px">
                             <div className="flex flex-col items-end gap-0">
                                 <span className="text-[34px] tracking-tight font-light  leading-none">
-                                    40
+                                    {level}
                                 </span>
                                 <div className="flex items-center gap-0.5 text-[17px] leading-none text-[#DEC857] tracking-tight">
                                     <DestinyLightIcon className="size-2.5" />
-                                    <span>400</span>
+                                    <span>{lightLevel}</span>
                                 </div>
                             </div>
                         </div>
