@@ -5,15 +5,15 @@ export const tierStyles: Record<string, { text: string; header: string }> = {
     },
     Leyenda: {
         text: "text-[#FDF8FF]",
-        header: "bg-[#4F3663]/80",
+        header: "bg-[#4F3663]/70",
     },
     Peculiar: {
         text: "text-[#F2FFF5]",
-        header: "bg-[#567E9D]/80",
+        header: "bg-[#5D84A3]/70",
     },
     "Poco común": {
         text: "text-[#F2FFF5]",
-        header: "bg-[#366F42]/80",
+        header: "bg-[#366F42]/70",
     },
     Común: {
         text: "text-black",

@@ -101,7 +101,7 @@ export default function Tooltip({
                 ref={tipRef}
                 id={id}
                 role="tooltip"
-                className="pointer-events-none fixed z-10 flex w-95 flex-col bg-black/80 text-left transition-opacity duration-150"
+                className="pointer-events-none fixed z-10 flex w-95 flex-col bg-black/75 backdrop-blur-xs text-left transition-opacity duration-150"
                 style={{ ...style, opacity: visible ? 1 : 0 }}
             >
                 {children}
