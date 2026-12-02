@@ -4,13 +4,18 @@ body {
     overflow-x: hidden;
     min-height: 100dvh;
     color: white;
-    background: #8091A2;
+    background: hsl(210, 15%, 57%);
     font-family: var(--font-body);
     -webkit-text-size-adjust: 100%;
 }
 
 * {
     cursor: none;
+
+    &::selection {
+        background-color: hsl(210, 15%, 45%);
+        color: hsl(210, 15%, 90%);
+    }
 }
 
 @theme {
