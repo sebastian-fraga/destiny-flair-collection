@@ -4,6 +4,7 @@ import ItemTooltipContent from "../components/collectible/ItemTooltipContent.tsx
 import DestinyShaderIcon from "../components/icons/DestinyShaderIcon.tsx";
 import Footer from "../components/layout/Footer.tsx";
 import ItemSections from "../components/layout/ItemSections.tsx";
+import BackButton from "../components/ui/BackButton.tsx";
 import Pagination from "../components/ui/Pagination.tsx";
 import SectionFadeIn from "../components/ui/SectionFadeIn.tsx";
 import { MAX_PER_SECTION, SECTIONS_PER_PAGE } from "../constants/sections.ts";
@@ -46,13 +47,7 @@ export default function ShadersPage({ onNavigateHome }: Props) {
                             ariaLabel="Paginación de secciones"
                         />
                     </div>
-                    <button
-                        type="button"
-                        onClick={onNavigateHome}
-                        className="-mb-4 self-start text-sm uppercase tracking-wide text-white/70 transition-colors hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
-                    >
-                        Inicio
-                    </button>
+                    <BackButton onNavigateHome={onNavigateHome} />
                     <h1 className="text-3xl uppercase tracking-wide text-white font-medium sm:text-5xl lg:text-6xl">
                         Colección de shaders de Destiny
                     </h1>

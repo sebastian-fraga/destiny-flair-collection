@@ -5,6 +5,7 @@ import EmblemMedia from "../components/emblem/EmblemMedia.tsx";
 import DestinyEmblemIcon from "../components/icons/DestinyEmblemIcon.tsx";
 import Footer from "../components/layout/Footer.tsx";
 import ItemSections from "../components/layout/ItemSections.tsx";
+import BackButton from "../components/ui/BackButton.tsx";
 import Pagination from "../components/ui/Pagination.tsx";
 import SectionFadeIn from "../components/ui/SectionFadeIn.tsx";
 import { MAX_PER_SECTION, SECTIONS_PER_PAGE } from "../constants/sections.ts";
@@ -13,12 +14,9 @@ import { usePagination } from "../hooks/usePagination.ts";
 import "../styles/App.css";
 import type { TooltipContext } from "../types/collectible.ts";
 import type { Emblem } from "../types/emblem.ts";
-import {
-    compareEmblems,
-    EMBLEM_SECTION_ORDER,
-} from "../utils/sortEmblems.ts";
 import { groupSections } from "../utils/groupSections.ts";
 import { NO_SECTION } from "../utils/sections.ts";
+import { compareEmblems, EMBLEM_SECTION_ORDER } from "../utils/sortEmblems.ts";
 
 const emblems = emblemsData as unknown as Emblem[];
 const sections = groupSections(emblems, {
@@ -31,6 +29,7 @@ const sections = groupSections(emblems, {
 interface Props {
     onNavigateHome: () => void;
 }
+
 
 export default function EmblemsPage({ onNavigateHome }: Props) {
     const { page, direction, totalPages, pageItems, goToPage } = usePagination(
@@ -51,13 +50,7 @@ export default function EmblemsPage({ onNavigateHome }: Props) {
                             ariaLabel="Paginación de emblemas"
                         />
                     </div>
-                    <button
-                        type="button"
-                        onClick={onNavigateHome}
-                        className="-mb-4 self-start text-sm uppercase tracking-wide text-white/70 transition-colors hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
-                    >
-                        Inicio
-                    </button>
+                    <BackButton onNavigateHome={onNavigateHome} />
                     <h1 className="text-3xl uppercase tracking-wide text-white font-medium sm:text-5xl lg:text-6xl">
                         Colección de emblemas de Destiny
                     </h1>
