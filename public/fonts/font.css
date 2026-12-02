@@ -1,58 +1,58 @@
-/* @font-face {
+@font-face {
   font-family: 'Neue Haas Grotesk Display';
-  src: url('NHaasGroteskDSPro-15UltTh.woff2') format('woff2');
+  src: url('./NHaasGroteskDSPro-16UltThIt.woff2') format('woff2');
+  font-weight: 200;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Neue Haas Grotesk Display';
+  src: url('./NHaasGroteskDSPro-25Th.woff2') format('woff2');
+  font-weight: 200;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Neue Haas Grotesk Display';
+  src: url('./NHaasGroteskDSPro-26ThIt.woff2') format('woff2');
+  font-weight: 200;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Neue Haas Grotesk Display';
+  src: url('./NHaasGroteskDSPro-36XLtIt.woff2') format('woff2');
+  font-weight: 300;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Neue Haas Grotesk Display';
+  src: url('./NHaasGroteskDSPro-35XLt.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Neue Haas Grotesk Display';
+  src: url('./NHaasGroteskDSPro-45Lt.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Neue Haas Grotesk Display';
+  src: url('./NHaasGroteskDSPro-46LtIt.woff2') format('woff2');
+  font-weight: 300;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Neue Haas Grotesk Display";
+  src: url("./NHaasGroteskDSPro-15UltTh.woff2") format("woff2");
   font-weight: 100;
   font-style: normal;
 }
-
-@font-face {
-  font-family: 'Neue Haas Grotesk Display';
-  src: url('NHaasGroteskDSPro-16UltThIt.woff2') format('woff2');
-  font-weight: 200;
-  font-style: italic;
-}
-
-@font-face {
-  font-family: 'Neue Haas Grotesk Display';
-  src: url('NHaasGroteskDSPro-25Th.woff2') format('woff2');
-  font-weight: 200;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: 'Neue Haas Grotesk Display';
-  src: url('NHaasGroteskDSPro-26ThIt.woff2') format('woff2');
-  font-weight: 200;
-  font-style: italic;
-}
-
-@font-face {
-  font-family: 'Neue Haas Grotesk Display';
-  src: url('NHaasGroteskDSPro-36XLtIt.woff2') format('woff2');
-  font-weight: 300;
-  font-style: italic;
-}
-
-@font-face {
-  font-family: 'Neue Haas Grotesk Display';
-  src: url('NHaasGroteskDSPro-35XLt.woff2') format('woff2');
-  font-weight: 300;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: 'Neue Haas Grotesk Display';
-  src: url('NHaasGroteskDSPro-45Lt.woff2') format('woff2');
-  font-weight: 300;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: 'Neue Haas Grotesk Display';
-  src: url('NHaasGroteskDSPro-46LtIt.woff2') format('woff2');
-  font-weight: 300;
-  font-style: italic;
-} */
 
 @font-face {
   font-family: 'Neue Haas Grotesk Display';
