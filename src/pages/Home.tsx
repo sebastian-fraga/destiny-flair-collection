@@ -1,8 +1,6 @@
 import DestinyEmblemIcon from "../components/icons/DestinyEmblemIcon";
 import DestinyShaderIcon from "../components/icons/DestinyShaderIcon";
 import DestinyVaultIcon from "../components/icons/DestinyVaultIcon";
-import emblemsData from "../data/emblems.json";
-import shadersData from "../data/shaders.json";
 import "../styles/App.css";
 
 interface Props {
@@ -14,13 +12,11 @@ const catalogs = [
         key: "emblems" as const,
         label: "Emblemas",
         icon: DestinyEmblemIcon,
-        count: emblemsData.length,
     },
     {
         key: "shaders" as const,
         label: "Shaders",
         icon: DestinyShaderIcon,
-        count: shadersData.length,
     },
 ];
 
@@ -33,19 +29,16 @@ export default function Home({ onSelect }: Props) {
                 </h1>
 
                 <div className="mt-30 grid grid-cols-1 gap-4 sm:grid-cols-2">
-                    {catalogs.map(({ key, label, count, icon: Icon }) => (
+                    {catalogs.map(({ key, label, icon: Icon }) => (
                         <button
                             key={key}
                             type="button"
                             onClick={() => onSelect(key)}
-                            className="group flex flex-col items-center justify-center gap-2 border border-black/40 bg-linear-120 from-[#29549F]/70 to-[#002E89]/70 hover:from-[#183972]/70 hover:to-[#14336a]/70 px-6 py-8 uppercase tracking-wide text-white transition-colors duration-400 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white max-w-180 min-h-180 shadow-md"
+                            className="group flex flex-col items-center justify-center gap-2 border border-blue-900 bg-linear-120 from-[#29549F]/70 to-[#002E89]/30 hover:from-[#183972]/70 hover:to-[#14336a]/30 px-6 py-8 uppercase tracking-wide text-white transition-colors duration-400 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white max-w-180 min-h-180 shadow-md rounded-sm"
                         >
-                            <Icon className="size-40 sm:size-64 group-hover:brightness-80 group-focus-visible:brightness-80 transition-all" />
-                            <span className="text-3xl font-medium sm:text-4xl tracking-wider">
+                            <Icon className="size-40 sm:size-64 transition-all text-gray-200 group-hover:text-white" />
+                            <span className="text-3xl sm:text-4xl tracking-widest transition-all text-gray-200 group-hover:text-white">
                                 {label}
-                            </span>
-                            <span className="text-sm text-white/70">
-                                {count} {label.toLowerCase()}
                             </span>
                         </button>
                     ))}
