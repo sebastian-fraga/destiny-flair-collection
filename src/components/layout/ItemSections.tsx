@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import type { Sectioned } from "../../types/collectible.ts";
 import type { Section } from "../../utils/groupSections.ts";
 import PageTransition from "../collectible/PageTransition.tsx";
+import LeftDecoration from "../ui/LeftDecoration.tsx";
 
 interface Props<T extends Sectioned> {
     sections: Section<T>[];
@@ -24,7 +25,7 @@ export default function ItemSections<T extends Sectioned>({
         <PageTransition
             page={page}
             direction={direction}
-            className="mt-8 grid grid-cols-1 gap-y-8 lg:grid-cols-2 justify-items-start"
+            className="mt-4 grid grid-cols-1 gap-y-8 lg:grid-cols-2 justify-items-start relative"
         >
             {sections.map((section, sectionIndex) => {
                 const padded = [
@@ -59,6 +60,8 @@ export default function ItemSections<T extends Sectioned>({
                     </section>
                 );
             })}
+
+            <LeftDecoration />
         </PageTransition>
     );
 }
