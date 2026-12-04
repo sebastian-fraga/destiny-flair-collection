@@ -5,9 +5,9 @@ import {
     updateSetting,
     useSetting,
 } from "../../hooks/useSettings.ts";
+import { homeIconClasses } from "../../utils/homeIconClasses.ts";
 import SettingsIcon from "../icons/SettingsIcon.tsx";
 import SettingField from "./SettingField.tsx";
-
 
 export default function SettingsPanel() {
     const [open, setOpen] = useState(false);
@@ -41,7 +41,7 @@ export default function SettingsPanel() {
                 aria-label="Ajustes"
                 aria-expanded={open}
                 aria-controls="settings-panel"
-                className="fixed top-4 right-4 z-40 text-white/70 transition-colors hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                className={`${homeIconClasses} right-4`}
             >
                 <SettingsIcon className="size-8" />
             </button>
@@ -71,7 +71,7 @@ export default function SettingsPanel() {
                     />
 
                     <SettingField
-                        label="Nivel"
+                        label="Nivel de personaje"
                         hint={`${SETTING_LIMITS.level.min}–${SETTING_LIMITS.level.max}`}
                         type="number"
                         inputMode="numeric"
