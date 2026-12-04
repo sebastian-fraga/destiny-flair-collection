@@ -58,9 +58,10 @@ export default function ShadersPage({ onNavigateHome }: Props) {
                     page={page}
                     direction={direction}
                     maxPerSection={MAX_PER_SECTION}
-                    renderItem={(shader) => (
+                    renderItem={(shader, onLoad) => (
                         <ItemCard
                             item={shader}
+                            onLoad={onLoad}
                             renderTooltip={(item) => (
                                 <ItemTooltipContent
                                     item={item}

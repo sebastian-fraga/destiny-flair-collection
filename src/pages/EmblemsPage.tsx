@@ -61,9 +61,10 @@ export default function EmblemsPage({ onNavigateHome }: Props) {
                     page={page}
                     direction={direction}
                     maxPerSection={MAX_PER_SECTION}
-                    renderItem={(emblem) => (
+                    renderItem={(emblem, onLoad) => (
                         <ItemCard
                             item={emblem}
+                            onLoad={onLoad}
                             renderTooltip={(item, context: TooltipContext) => (
                                 <ItemTooltipContent
                                     item={item}
