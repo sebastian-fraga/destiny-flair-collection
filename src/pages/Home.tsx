@@ -1,8 +1,10 @@
 import DestinyEmblemIcon from "../components/icons/DestinyEmblemIcon";
 import DestinyShaderIcon from "../components/icons/DestinyShaderIcon";
 import DestinyVaultIcon from "../components/icons/DestinyVaultIcon";
+import GitHubIcon from "../components/icons/GitHubIcon.tsx";
 import SettingsPanel from "../components/settings/SettingsPanel";
 import "../styles/App.css";
+import { homeIconClasses } from "../utils/homeIconClasses";
 
 interface Props {
     onSelect: (next: "shaders" | "emblems") => void;
@@ -25,6 +27,12 @@ export default function Home({ onSelect }: Props) {
     return (
         <div className="relative">
             <SettingsPanel />
+            <a
+                href="https://github.com/sebastian-fraga"
+                className={`${homeIconClasses} left-4`}
+            >
+                <GitHubIcon />
+            </a>
             <main className="relative flex flex-col">
                 <h1 className="text-3xl uppercase tracking-wide text-white font-medium sm:text-5xl lg:text-6xl mt-30">
                     DESTINY FLAIR COLLECTION
