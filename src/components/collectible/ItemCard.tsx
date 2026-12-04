@@ -1,17 +1,22 @@
-import { useId, useState } from "react";
 import type { ReactNode } from "react";
+import { useId, useState } from "react";
 import { useCanHover } from "../../hooks/useMediaQuery.ts";
-import type { CollectibleItem, TooltipContext } from "../../types/collectible.ts";
+import type {
+    CollectibleItem,
+    TooltipContext,
+} from "../../types/collectible.ts";
 import ItemIcon from "./ItemIcon.tsx";
 import Tooltip from "./Tooltip.tsx";
 
 interface Props<T extends CollectibleItem> {
     item: T;
+    onLoad: () => void;
     renderTooltip: (item: T, context: TooltipContext) => ReactNode;
 }
 
 export default function ItemCard<T extends CollectibleItem>({
     item,
+    onLoad,
     renderTooltip,
 }: Props<T>) {
     const tooltipId = useId();
@@ -30,9 +35,7 @@ export default function ItemCard<T extends CollectibleItem>({
     const content = renderTooltip(item, { hasBeenShown });
 
     return (
-        <span
-            className="group relative flex flex-col justify-center"
-        >
+        <span className="group relative flex flex-col justify-center">
             <button
                 type="button"
                 onMouseMove={onMouseMove}
@@ -52,7 +55,7 @@ export default function ItemCard<T extends CollectibleItem>({
                 aria-haspopup={canHover ? undefined : "dialog"}
                 className="item-card block w-full cursor-pointer"
             >
-                <ItemIcon item={item} />
+                <ItemIcon item={item} onLoad={onLoad} />
             </button>
 
             {canHover ? (
