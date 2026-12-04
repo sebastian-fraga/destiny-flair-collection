@@ -1,6 +1,6 @@
 import { AnimatePresence, motion } from "framer-motion";
-import { useRef } from "react";
 import type { ReactNode } from "react";
+import { useRef } from "react";
 
 interface Props {
     page: number;
@@ -10,7 +10,7 @@ interface Props {
 }
 
 const TRANSITION = {
-    duration: 0.6,
+    duration: 0.5,
     ease: [0.42, 0, 0.58, 1] as [number, number, number, number],
 };
 
@@ -34,8 +34,8 @@ export default function PageTransition({
 
             const distance = rect
                 ? direction > 0
-                    ? window.innerWidth - rect.left
-                    : rect.right
+                    ? window.innerWidth - rect.left + 320
+                    : rect.right + 320
                 : window.innerWidth;
 
             return {
