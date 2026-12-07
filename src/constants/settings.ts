@@ -4,7 +4,7 @@ export const STORAGE_KEY = "destiny-flair-collection:settings";
 
 export const DEFAULT_SETTINGS: Settings = {
     language: "es",
-    hoverSound: false,
+    hoverSound: true,
     parallax: true,
     username: "Guardián",
     level: 40,
