@@ -1,5 +1,5 @@
 import { motion, useReducedMotion } from "framer-motion";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 const SCREEN_FADE = 0.3;
 const BG_DELAY = 0.5;
@@ -13,6 +13,12 @@ export default function SectionFadeIn({ onComplete }: Props) {
     const [done, setDone] = useState(false);
     const reduceMotion = useReducedMotion();
 
+    useEffect(() => {
+        if (reduceMotion) {
+            onComplete();
+        }
+    }, [reduceMotion, onComplete]);
+
     if (done || reduceMotion) return null;
 
     return (
@@ -22,7 +28,7 @@ export default function SectionFadeIn({ onComplete }: Props) {
                 className="pointer-events-none fixed inset-0 z-50 bg-black/80"
                 initial={{ opacity: 1 }}
                 animate={{ opacity: 0 }}
-                transition={{ duration: SCREEN_FADE, ease: "linear" }}
+                transition={{ duration: SCREEN_FADE, ease: "easeOut" }}
             />
 
             <motion.div
