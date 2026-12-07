@@ -1,3 +1,24 @@
+/**
+ * Emblem Color Utility
+ *
+ * Companion module for 03_build-emblems.mjs.
+ *
+ * Provides image processing utilities to calculate emblem colors by
+ * sampling the borders of their icons and banners.
+ *
+ * Features:
+ * - Downloads and caches emblem images from Bungie.
+ * - Samples RGB values from image borders.
+ * - Calculates representative colors using median values.
+ * - Detects color differences between icon and banner borders.
+ * - Supports concurrent image processing.
+ *
+ * Exports:
+ * - MISMATCH_THRESHOLD
+ * - sampleEmblemColor()
+ * - calculateEmblemColors()
+ */
+
 import jpeg from "jpeg-js";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 
@@ -5,11 +26,11 @@ const BUNGIE = "https://www.bungie.net";
 const CACHE_DIR = ".cache/emblem-images";
 
 const BORDER = 2;
-
 const DOWNLOAD_TIMEOUT_MS = 15_000;
 
 export const MISMATCH_THRESHOLD = 40;
 
+// Load an image from the local cache or download it from Bungie.
 async function loadImage(path) {
     const file = `${CACHE_DIR}/${path.split("/").pop()}`;
     let buffer;
@@ -17,20 +38,25 @@ async function loadImage(path) {
     try {
         buffer = await readFile(file);
     } catch {
-        const res = await fetch(`${BUNGIE}${path}`, {
+        const response = await fetch(`${BUNGIE}${path}`, {
             signal: AbortSignal.timeout(DOWNLOAD_TIMEOUT_MS),
         });
-        if (!res.ok) throw new Error(`HTTP ${res.status} en ${path}`);
 
-        buffer = Buffer.from(await res.arrayBuffer());
+        if (!response.ok) {
+            throw new Error(`HTTP ${response.status} for ${path}`);
+        }
+
+        buffer = Buffer.from(await response.arrayBuffer());
         await writeFile(file, buffer);
     }
 
     return jpeg.decode(buffer, { useTArray: true });
 }
 
-const newChannels = () => ({ r: [], g: [], b: [] });
+// Create independent RGB channel arrays.
+const createChannels = () => ({ r: [], g: [], b: [] });
 
+// Collect pixel values from the specified image borders.
 function collectEdge(image, sides, channels) {
     const { width, height, data } = image;
 
@@ -52,27 +78,31 @@ function collectEdge(image, sides, channels) {
     }
 }
 
+// Calculate the median value of a channel.
 function median(values) {
     const sorted = Uint8Array.from(values).sort();
     return sorted[Math.floor(sorted.length / 2)];
 }
 
+// Calculate the median RGB color.
 const medianColor = ({ r, g, b }) => [median(r), median(g), median(b)];
 
+// Convert an RGB array to a hexadecimal color.
 const toHex = (rgb) =>
     `#${rgb.map((value) => value.toString(16).padStart(2, "0")).join("")}`;
 
+// Sample the emblem icon and banner borders to calculate their shared color.
 export function sampleEmblemColor(icon, header) {
     if (icon.height !== header.height) {
         throw new Error(
-            `alturas distintas (ícono ${icon.height}, banner ${header.height})`,
+            `Different heights (icon: ${icon.height}, banner: ${header.height})`,
         );
     }
 
-    const iconEdge = newChannels();
+    const iconEdge = createChannels();
     collectEdge(icon, { left: true }, iconEdge);
 
-    const headerEdge = newChannels();
+    const headerEdge = createChannels();
     collectEdge(header, { right: true }, headerEdge);
 
     const all = {
@@ -94,6 +124,7 @@ export function sampleEmblemColor(icon, header) {
     };
 }
 
+// Process multiple items while limiting concurrent operations.
 async function mapLimit(items, limit, fn) {
     const results = new Array(items.length);
     let next = 0;
@@ -112,6 +143,7 @@ async function mapLimit(items, limit, fn) {
     return results;
 }
 
+// Calculate colors for multiple emblems with configurable concurrency.
 export async function calculateEmblemColors(emblems, { concurrency = 8 } = {}) {
     await mkdir(CACHE_DIR, { recursive: true });
 
@@ -121,14 +153,18 @@ export async function calculateEmblemColors(emblems, { concurrency = 8 } = {}) {
                 loadImage(emblem.icon),
                 loadImage(emblem.header),
             ]);
+
             return sampleEmblemColor(icon, header);
         } catch (error) {
             console.log(
-                `  (sin color) ${emblem.hash} | ${emblem.name}: ${error.message}`,
+                `  (no color) ${emblem.hash} | ${emblem.name}: ${error.message}`,
             );
+
             return null;
         }
     });
 
-    return new Map(emblems.map((emblem, i) => [emblem.hash, results[i]]));
+    return new Map(
+        emblems.map((emblem, index) => [emblem.hash, results[index]]),
+    );
 }
