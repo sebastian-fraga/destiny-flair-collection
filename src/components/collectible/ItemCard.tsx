@@ -1,3 +1,4 @@
+import { useIsPresent } from "framer-motion";
 import type { ReactNode } from "react";
 import { useId, useState } from "react";
 import { useCanHover } from "../../hooks/useMediaQuery.ts";
@@ -21,6 +22,8 @@ export default function ItemCard<T extends CollectibleItem>({
 }: Props<T>) {
     const tooltipId = useId();
     const canHover = useCanHover();
+
+    const isPresent = useIsPresent();
 
     const [isHovered, setIsHovered] = useState(false);
     const [isOpen, setIsOpen] = useState(false);
@@ -59,7 +62,11 @@ export default function ItemCard<T extends CollectibleItem>({
             </button>
 
             {canHover ? (
-                <Tooltip id={tooltipId} pos={tooltipPos} visible={isHovered}>
+                <Tooltip
+                    id={tooltipId}
+                    pos={tooltipPos}
+                    visible={isHovered && isPresent}
+                >
                     {content}
                 </Tooltip>
             ) : (
