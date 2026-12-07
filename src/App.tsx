@@ -1,3 +1,4 @@
+import { AnimatePresence, motion } from "framer-motion";
 import { useEffect, useState } from "react";
 import EmblemsPage from "./pages/EmblemsPage.tsx";
 import Home from "./pages/Home.tsx";
@@ -58,10 +59,23 @@ export default function App() {
         document.title = titles[page];
     }, [page]);
 
-    if (page === "home") return <Home onSelect={changePage} />;
-
-    if (page === "emblems")
-        return <EmblemsPage onNavigateHome={() => changePage("home")} />;
-
-    return <ShadersPage onNavigateHome={() => changePage("home")} />;
+    return (
+        <AnimatePresence mode="wait" initial={false}>
+            <motion.div
+                key={page}
+                initial={false}
+                animate={{ opacity: 1 }}
+                exit={{ opacity: 0 }}
+                transition={{ duration: 0.25, ease: "easeOut" }}
+            >
+                {page === "home" ? (
+                    <Home onSelect={changePage} />
+                ) : page === "emblems" ? (
+                    <EmblemsPage onNavigateHome={() => changePage("home")} />
+                ) : (
+                    <ShadersPage onNavigateHome={() => changePage("home")} />
+                )}
+            </motion.div>
+        </AnimatePresence>
+    );
 }
