@@ -16,6 +16,7 @@ export default function SettingsPanel() {
     const username = useSetting("username");
     const level = useSetting("level");
     const lightLevel = useSetting("lightLevel");
+    const parallax = useSetting("parallax");
 
     useEffect(() => {
         if (!open) return;
@@ -93,6 +94,18 @@ export default function SettingsPanel() {
                         value={lightLevel}
                         onChange={(raw) => updateSetting("lightLevel", raw)}
                     />
+
+                    <label className="flex cursor-pointer items-center justify-between gap-4 text-sm uppercase tracking-wide text-white/90">
+                        Efecto parallax
+                        <input
+                            type="checkbox"
+                            checked={parallax}
+                            onChange={(event) =>
+                                updateSetting("parallax", event.target.checked)
+                            }
+                            className="size-4 cursor-pointer accent-white"
+                        />
+                    </label>
 
                     <button
                         type="button"

@@ -33,6 +33,9 @@ const normalizers: Normalizers = {
     hoverSound: (value, fallback) =>
         typeof value === "boolean" ? value : fallback,
 
+    parallax: (value, fallback) =>
+        typeof value === "boolean" ? value : fallback,
+
     username: (value) => {
         if (typeof value !== "string") return DEFAULT_SETTINGS.username;
 
@@ -70,6 +73,10 @@ export function normalizeSettings(raw: unknown): Settings {
         hoverSound: normalizers.hoverSound(
             source.hoverSound,
             DEFAULT_SETTINGS.hoverSound,
+        ),
+        parallax: normalizers.parallax(
+            source.parallax,
+            DEFAULT_SETTINGS.parallax,
         ),
         username: normalizers.username(
             source.username,
