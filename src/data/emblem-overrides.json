@@ -1,7 +1,7 @@
 {
     "17215186": {
         "name": "Tiempo y cristal",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al completar el desafío de Atheon en la incursión \"Cámara de Cristal\" en su versión de 390 de luz",
         "section": "Incursiones II",
@@ -9,7 +9,7 @@
     },
     "17215187": {
         "name": "Colapso espacial",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al completar el desafío del Templario en la incursión \"Cámara de Cristal\" en su versión de 390 de luz",
         "section": "Incursiones II",
@@ -17,7 +17,7 @@
     },
     "70035233": {
         "name": "Orgullo de Nepal",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era obtenido como recompensa tras comprar una camiseta de caridad en apoyo a las víctimas del terremoto de Nepal en 2015",
         "section": "Promocional",
@@ -25,7 +25,7 @@
     },
     "165221410": {
         "name": "Orgullo de Hierro",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido por Lord Saladino",
         "section": "Crisol",
@@ -33,7 +33,7 @@
     },
     "165221411": {
         "name": "El árbol de madera de Hierro",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido por Lord Saladino",
         "section": "Crisol",
@@ -41,7 +41,7 @@
     },
     "185564345": {
         "name": "La solución SIVA",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al completar el puzzle de los monitores en la incursión \"La Furia de las Máquinas\"",
         "section": "Incursiones",
@@ -49,7 +49,7 @@
     },
     "185564348": {
         "name": "Demonio incompleto",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al derrotar a Aksis en la incursión \"La Furia de las Máquinas\" (modo difícil)",
         "section": "Incursiones",
@@ -57,7 +57,7 @@
     },
     "185564349": {
         "name": "Maldición del dios mecánico",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al derrotar a Aksis en la incursión \"La Furia de las Máquinas\"",
         "section": "Incursiones",
@@ -65,7 +65,7 @@
     },
     "185564350": {
         "name": "Máquina sacra",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al completar el desafío de Aksis en la incursión \"La Furia de las Máquinas\" (modo difícil)",
         "section": "Incursiones",
@@ -73,7 +73,7 @@
     },
     "185564351": {
         "name": "Veneno de Vosik",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al completar el desafío de Vosik en la incursión \"La Furia de las Máquinas\" (modo difícil)",
         "section": "Incursiones",
@@ -81,7 +81,7 @@
     },
     "407373286": {
         "name": "Blasón escarlata",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era obtenido al completar la aventura \"Parejas Escarlata\"",
         "section": "Evento",
@@ -89,7 +89,7 @@
     },
     "509454270": {
         "name": "Recuerdos de Hierro",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al alcanzar el nivel 12 del cuaderno de hazañas de Los Señores de Hierro",
         "section": "Los Señores de Hierro",
@@ -97,7 +97,7 @@
     },
     "509454271": {
         "name": "Escudo de la Ciudad",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era obtenido al completar el cuaderno de hazañas de Los Señores de Hierro",
         "section": "Los Señores de Hierro",
@@ -105,7 +105,7 @@
     },
     "566936480": {
         "name": "Flujo de conocimiento",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido de forma aleatoria al abrir paquetes de subida de rango del Criptarca",
         "section": "El Rey de los Poseídos",
@@ -113,7 +113,7 @@
     },
     "566936481": {
         "name": "Teoría del espectro",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido de forma aleatoria al abrir paquetes de subida de rango del Criptarca",
         "section": "El Rey de los Poseídos",
@@ -121,7 +121,7 @@
     },
     "638473393": {
         "name": "Berilo cometario",
-        "sources": [],
+
         "obtainable": false,
         "note": "",
         "section": "DESCONOCIDO",
@@ -129,7 +129,7 @@
     },
     "638473396": {
         "name": "Perdido y fundiciones",
-        "sources": [],
+
         "obtainable": false,
         "note": "",
         "section": "DESCONOCIDO",
@@ -137,7 +137,7 @@
     },
     "638473397": {
         "name": "Exoluna",
-        "sources": [],
+
         "obtainable": false,
         "note": "",
         "section": "DESCONOCIDO",
@@ -145,7 +145,7 @@
     },
     "638473398": {
         "name": "Marcos mentales",
-        "sources": [],
+
         "obtainable": false,
         "note": "",
         "section": "DESCONOCIDO",
@@ -153,7 +153,7 @@
     },
     "638473399": {
         "name": "Ciudad Atardecer",
-        "sources": [],
+
         "obtainable": false,
         "note": "",
         "section": "DESCONOCIDO",
@@ -161,7 +161,7 @@
     },
     "664737060": {
         "name": "Hic Jacet",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era obtenido al abrir el cofre del Faro tras completar un pase impecable durante la primera mitad del Año 2",
         "section": "Las Pruebas de Osiris",
@@ -169,7 +169,7 @@
     },
     "664737061": {
         "name": "Corazón de escarabajo",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido de forma aleatoria al completar contratos semanales de Lord Shaxx",
         "section": "Las Pruebas de Osiris",
@@ -177,7 +177,7 @@
     },
     "668012624": {
         "name": "El obelisco",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante",
@@ -185,7 +185,7 @@
     },
     "668012625": {
         "name": "La noche del levantamiento",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante",
@@ -193,7 +193,7 @@
     },
     "668012626": {
         "name": "Mamut II",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante",
@@ -201,7 +201,7 @@
     },
     "668012627": {
         "name": "Mente de cíclope II",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante",
@@ -209,7 +209,7 @@
     },
     "668012628": {
         "name": "Verdad protegida II",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante",
@@ -217,7 +217,7 @@
     },
     "668012629": {
         "name": "Gen Gólgota II",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante",
@@ -225,7 +225,7 @@
     },
     "668012630": {
         "name": "Abeja IV",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante",
@@ -233,7 +233,7 @@
     },
     "668012631": {
         "name": "Abraxas II",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante",
@@ -241,7 +241,7 @@
     },
     "668012632": {
         "name": "Bombarderos II",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante",
@@ -249,7 +249,7 @@
     },
     "668012633": {
         "name": "Comando II",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante",
@@ -257,7 +257,7 @@
     },
     "718345504": {
         "name": "Nadir",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante",
@@ -265,7 +265,7 @@
     },
     "718345505": {
         "name": "Tex Mechanica",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante",
@@ -273,7 +273,7 @@
     },
     "718345512": {
         "name": "El obelisco II",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante",
@@ -281,7 +281,7 @@
     },
     "718345513": {
         "name": "Criptocambio II",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante",
@@ -289,7 +289,7 @@
     },
     "718345514": {
         "name": "Omolon",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante",
@@ -297,7 +297,7 @@
     },
     "718345515": {
         "name": "Häkke",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante",
@@ -305,7 +305,7 @@
     },
     "718345516": {
         "name": "Daito",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante",
@@ -313,7 +313,7 @@
     },
     "718345517": {
         "name": "Cassoid",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante",
@@ -321,7 +321,7 @@
     },
     "718345518": {
         "name": "Suros",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante",
@@ -329,7 +329,7 @@
     },
     "718345519": {
         "name": "Crux/Lomar",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante",
@@ -337,7 +337,7 @@
     },
     "776529032": {
         "name": "Runa del discípulo",
-        "sources": [],
+
         "obtainable": null,
         "note": "",
         "section": "Inicio de clase",
@@ -345,7 +345,7 @@
     },
     "776529033": {
         "name": "Runa del adepto",
-        "sources": [],
+
         "obtainable": null,
         "note": "Desbloqueado automáticamente al crear un hechicero",
         "section": "Inicio de clase",
@@ -353,7 +353,7 @@
     },
     "776529034": {
         "name": "Runa del oráculo",
-        "sources": [],
+
         "obtainable": null,
         "note": "Desbloqueado automáticamente al crear un hechicero",
         "section": "Inicio de clase",
@@ -361,7 +361,7 @@
     },
     "855333069": {
         "name": "Aspecto de sombra",
-        "sources": [],
+
         "obtainable": null,
         "note": "Desbloqueado automáticamente al crear un cazador",
         "section": "Inicio de clase",
@@ -369,7 +369,7 @@
     },
     "855333070": {
         "name": "Aspecto de polvo",
-        "sources": [],
+
         "obtainable": null,
         "note": "Desbloqueado automáticamente al crear un cazador",
         "section": "Inicio de clase",
@@ -377,7 +377,7 @@
     },
     "855333071": {
         "name": "Aspecto de sangre",
-        "sources": [],
+
         "obtainable": null,
         "note": "",
         "section": "Inicio de clase",
@@ -385,7 +385,7 @@
     },
     "952225322": {
         "name": "Discípulo solaz",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido de forma aleatoria al completar contratos semanales de Lord Shaxx",
         "section": "Las Pruebas de Osiris",
@@ -393,7 +393,7 @@
     },
     "952225323": {
         "name": "Cometido solar",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era obtenido al abrir el cofre del Faro tras completar un pase impecable durante el Año 3",
         "section": "Las Pruebas de Osiris",
@@ -401,7 +401,7 @@
     },
     "974754712": {
         "name": "Canción de verano",
-        "sources": [],
+
         "obtainable": null,
         "note": "",
         "section": "",
@@ -410,7 +410,7 @@
     },
     "974754714": {
         "name": "Dragón",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al completar la aventura \"Blancos de gran valor\"",
         "section": "El Rey de los Poseídos",
@@ -418,7 +418,7 @@
     },
     "974754715": {
         "name": "Sonrisa de lobo",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al completar la aventura \"Batalla infinita\"",
         "section": "El Rey de los Poseídos",
@@ -426,7 +426,7 @@
     },
     "1202047000": {
         "name": "Grito silencioso",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al derrotar al Ultracaballero en el Acorazado",
         "section": "El Rey de los Poseídos",
@@ -434,7 +434,7 @@
     },
     "1202047001": {
         "name": "Lucecita",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante",
@@ -442,7 +442,7 @@
     },
     "1202047003": {
         "name": "A las carreras",
-        "sources": [],
+
         "obtainable": false,
         "note": "",
         "section": "DESCONOCIDO",
@@ -450,7 +450,7 @@
     },
     "1230443376": {
         "name": "Águila de victoria II",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante",
@@ -458,7 +458,7 @@
     },
     "1230443377": {
         "name": "Blasón del aedo del peligro",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante",
@@ -466,7 +466,7 @@
     },
     "1230443378": {
         "name": "Honor de las hojas",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante",
@@ -474,7 +474,7 @@
     },
     "1230443379": {
         "name": "Recuerdo de la Zona Muerta",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante",
@@ -482,7 +482,7 @@
     },
     "1230443380": {
         "name": "Eco de los soles fragmentados",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante",
@@ -490,7 +490,7 @@
     },
     "1325965968": {
         "name": "Señal del nacido para la batalla",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era otorgado como recompensa por realizar una compra en la Bungie Store entre el 28 de marzo y el 4 de abril de 2017",
         "section": "Promocional",
@@ -498,7 +498,7 @@
     },
     "1325965969": {
         "name": "Unión de Luz",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era otorgado mediante un código por haber asistido a la E3 de 2014",
         "section": "Promocional",
@@ -506,7 +506,7 @@
     },
     "1325965970": {
         "name": "Hambre",
-        "sources": [],
+
         "obtainable": null,
         "note": "",
         "section": "",
@@ -515,7 +515,7 @@
     },
     "1325965971": {
         "name": "Amanecer del destino",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era otorgado como recompensa por comprar el pin \"Tricornio\" en la Bungie Store",
         "section": "Promocional",
@@ -523,7 +523,7 @@
     },
     "1325965972": {
         "name": "7-7 ad infinitum",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era otorgado como recompensa por realizar una compra en la Bungie Store entre el 7 y el 13 de julio de 2016",
         "section": "Promocional",
@@ -531,7 +531,7 @@
     },
     "1325965973": {
         "name": "Corazón de la institución",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era otorgado como recompensa por comprar el pin \"Bungie Foundation\" en la Bungie Store",
         "section": "Promocional",
@@ -539,7 +539,7 @@
     },
     "1325965974": {
         "name": "Ojo de eternidad",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era otorgado como recompensa por realizar una compra en la Bungie Store entre el 25 y el 28 de noviembre de 2016",
         "section": "Promocional",
@@ -547,7 +547,7 @@
     },
     "1325965975": {
         "name": "Final del ancla",
-        "sources": [],
+
         "obtainable": false,
         "note": "",
         "section": "DESCONOCIDO",
@@ -555,7 +555,7 @@
     },
     "1325965976": {
         "name": "Hexacon 4",
-        "sources": [],
+
         "obtainable": false,
         "note": "",
         "section": "DESCONOCIDO",
@@ -563,7 +563,7 @@
     },
     "1325965977": {
         "name": "Terrícola",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era otorgado como recompensa por comprar la banda sonora digital de Destiny en la Bungie Store",
         "section": "Promocional",
@@ -571,7 +571,7 @@
     },
     "1342743553": {
         "name": "Resurreccionista",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era otorgado como recompensa por comprar un artículo de la Fiesta de las Almas Perdidas de 2016 en la Bungie Store",
         "section": "Promocional",
@@ -579,7 +579,7 @@
     },
     "1342743554": {
         "name": "Esperanza del arquero",
-        "sources": [],
+
         "obtainable": false,
         "note": "",
         "section": "DESCONOCIDO",
@@ -587,7 +587,7 @@
     },
     "1342743555": {
         "name": "El círculo interno",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era otorgado como recompensa por comprar las ediciones Limitada o Espectro de Destiny",
         "section": "Promocional",
@@ -595,7 +595,7 @@
     },
     "1409854022": {
         "name": "Fuerza de la Ciudad",
-        "sources": [],
+
         "obtainable": false,
         "note": "",
         "section": "DESCONOCIDO",
@@ -603,7 +603,7 @@
     },
     "1409854023": {
         "name": "Canción de las esferas",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era otorgado como recompensa por haber participado en el ARG de Alpha Lupi realizado previo a la revelación de Destiny",
         "section": "Promocional",
@@ -611,7 +611,7 @@
     },
     "1409854024": {
         "name": "Señal de los fundadores",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era otorgado a todos los que habían jugado Destiny 1 durante su semana de lanzamiento",
         "section": "Promocional",
@@ -619,7 +619,7 @@
     },
     "1409854025": {
         "name": "Señal de los ancianos",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era obtenido como recompensa por haber completado la misión \"La oscuridad exterior\" en la Luna durante la beta de Destiny",
         "section": "Promocional",
@@ -627,7 +627,7 @@
     },
     "1409854026": {
         "name": "Señal de los Antiguos",
-        "sources": [],
+
         "obtainable": false,
         "note": "",
         "section": "DESCONOCIDO",
@@ -635,7 +635,7 @@
     },
     "1409854027": {
         "name": "Señal del protectorado",
-        "sources": [],
+
         "obtainable": false,
         "note": "",
         "section": "DESCONOCIDO",
@@ -643,7 +643,7 @@
     },
     "1409854028": {
         "name": "Dominio mundial",
-        "sources": [],
+
         "obtainable": false,
         "note": "",
         "section": "DESCONOCIDO",
@@ -651,7 +651,7 @@
     },
     "1409854029": {
         "name": "Trascendencia",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era otorgado como recompensa por comprar la banda sonora digital de Los Señores de Hierro en la Bungie Store",
         "section": "Promocional",
@@ -659,7 +659,7 @@
     },
     "1409854030": {
         "name": "La Cámara interior",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era otorgado como recompensa por haber jugado al menos cuatro títulos de Bungie antes del lanzamiento de Destiny",
         "section": "Promocional",
@@ -667,7 +667,7 @@
     },
     "1409854031": {
         "name": "La Convergencia",
-        "sources": [],
+
         "obtainable": false,
         "note": "",
         "section": "DESCONOCIDO",
@@ -675,7 +675,7 @@
     },
     "1426631712": {
         "name": "Aventura del erudito",
-        "sources": [],
+
         "obtainable": false,
         "note": "",
         "section": "DESCONOCIDO",
@@ -683,7 +683,7 @@
     },
     "1426631713": {
         "name": "Luz creciente",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era obtenido por completar cualquier actividad entre el 7 y el 10 de enero de 2016",
         "section": "Promocional",
@@ -691,7 +691,7 @@
     },
     "1426631714": {
         "name": "Desde aquí, las estrellas",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era otorgado como recompensa por suscribirse a las notificaciones por correo electrónico de bungie.net durante el Año 2",
         "section": "Promocional",
@@ -699,7 +699,7 @@
     },
     "1426631715": {
         "name": "Camino sinuoso",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era otorgado como recompensa tras donar en la campaña benéfica \"The Gauntlet\" de Bungie (2016)",
         "section": "Promocional",
@@ -707,7 +707,7 @@
     },
     "1426631716": {
         "name": "Nota de conquista",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al canjear el código X4C-FGX-MX3 en bungie.net/redeem",
         "section": "Promocional",
@@ -715,7 +715,7 @@
     },
     "1426631717": {
         "name": "Enfoque cegador",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al canjear el código FJ9-LAM-67F en bungie.net/redeem",
         "section": "Promocional",
@@ -723,7 +723,7 @@
     },
     "1426631718": {
         "name": "Ilusión de Luz",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al canjear el código JD7-4CM-HJG en bungie.net/redeem",
         "section": "Promocional",
@@ -731,7 +731,7 @@
     },
     "1426631719": {
         "name": "Ab aeterno",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al canjear el código JDT-NLC-JKM en bungie.net/redeem",
         "section": "Promocional",
@@ -739,7 +739,7 @@
     },
     "1426631722": {
         "name": "Prueba reflectante",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al canjear el código N3L-XN6-PXF en bungie.net/redeem",
         "section": "Promocional",
@@ -747,7 +747,7 @@
     },
     "1426631723": {
         "name": "Llamas de verdad olvidada",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al canjear el código A7L-FYC-44X en bungie.net/redeem",
         "section": "Promocional",
@@ -755,7 +755,7 @@
     },
     "1429062180": {
         "name": "Presidio de los Ancianos II",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al completar el Presidio de los Ancianos (nivel 41)",
         "section": "El Rey de los Poseídos",
@@ -763,7 +763,7 @@
     },
     "1429062181": {
         "name": "Sueño de Bastet",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era obtenido al abrir el cofre del Faro tras completar un pase impecable durante la segunda mitad del Año 2",
         "section": "Las Pruebas de Osiris",
@@ -771,7 +771,7 @@
     },
     "1429062182": {
         "name": "Casa del Juicio",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido de forma aleatoria al abrir paquetes de subida de rango de La Casa del Juicio",
         "section": "El Rey de los Poseídos",
@@ -779,7 +779,7 @@
     },
     "1429062183": {
         "name": "Presidio de los Ancianos I",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al completar la aventura \"Vuelve al Presidio\"",
         "section": "El Rey de los Poseídos",
@@ -787,7 +787,7 @@
     },
     "1443409296": {
         "name": "Señal de voluntad opuesta",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era otorgado tras vencer en una partida de Crisol a los desarrolladores de Bungie durante un Bungie Bounty",
         "section": "Promocional",
@@ -795,7 +795,7 @@
     },
     "1443409297": {
         "name": "Señal de contención",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era otorgado a los ganadores del Video de la semana en \"Esta semana en Bungie\"",
         "section": "Promocional",
@@ -803,7 +803,7 @@
     },
     "1443409298": {
         "name": "Señal de lo finito",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al canjear el código 7F9-767-F74 en bungie.net/redeem",
         "section": "Promocional",
@@ -811,7 +811,7 @@
     },
     "1443409299": {
         "name": "Señal de dualidad",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era otorgado como recompensa tras donar en la campaña benéfica \"The Gauntlet\" de Bungie (2015)",
         "section": "Promocional",
@@ -819,7 +819,7 @@
     },
     "1443409300": {
         "name": "Campo de Luz",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al canjear el código JNX-DMH-XLA en bungie.net/redeem",
         "section": "Promocional",
@@ -827,7 +827,7 @@
     },
     "1443409301": {
         "name": "Enfoque solitario, filo dentado",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al canjear el código 7CP-94V-LFP en bungie.net/redeem",
         "section": "Promocional",
@@ -835,7 +835,7 @@
     },
     "1443409302": {
         "name": "Insula Thesauraria",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al canjear el código 3VF-LGC-RLX en bungie.net/redeem",
         "section": "Promocional",
@@ -843,7 +843,7 @@
     },
     "1443409303": {
         "name": "Plano inimaginable",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al canjear el código X9F-GMA-H6D en bungie.net/redeem",
         "section": "Promocional",
@@ -851,7 +851,7 @@
     },
     "1443409308": {
         "name": "La Luz imperecedera",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era otorgado como recompensa por comprar la banda sonora digital del R ey de los Poseídos en la Bungie Store",
         "section": "Promocional",
@@ -859,7 +859,7 @@
     },
     "1443409309": {
         "name": "Señal de unidad",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era otorgado como recompensa por suscribirse a las notificaciones por correo electrónico de bungie.net durante el Año 1",
         "section": "Promocional",
@@ -867,7 +867,7 @@
     },
     "1459499349": {
         "name": "Cazalobos",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era obtenido al completar los 6 contratos de buscados previo al lanzamiento de La Casa de los Lobos",
         "section": "La Casa de los Lobos",
@@ -875,7 +875,7 @@
     },
     "1527273552": {
         "name": "El animador",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al completar la aventura \"Relámpago enfundado\"",
         "section": "El Rey de los Poseídos II",
@@ -883,7 +883,7 @@
     },
     "1527273553": {
         "name": "El disparo perfecto",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al completar la aventura \"Solo un puñado de balas\"",
         "section": "El Rey de los Poseídos II",
@@ -891,7 +891,7 @@
     },
     "1527273554": {
         "name": "Hablar con acertijos",
-        "sources": [],
+
         "obtainable": false,
         "note": "",
         "section": "DESCONOCIDO",
@@ -899,7 +899,7 @@
     },
     "1527273555": {
         "name": "El trato implacable",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al completar la aventura \"Hambre que duele\"",
         "section": "El Rey de los Poseídos II",
@@ -907,7 +907,7 @@
     },
     "1527273556": {
         "name": "La muralla viviente",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al completar la aventura \"Vacío blindado\"",
         "section": "El Rey de los Poseídos II",
@@ -915,7 +915,7 @@
     },
     "1527273557": {
         "name": "El inexorable",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al completar la aventura \"Puño asaltante\"",
         "section": "El Rey de los Poseídos II",
@@ -923,7 +923,7 @@
     },
     "1527273558": {
         "name": "Fuerza de Vulcano",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al completar la aventura \"Forjado por la llama\"",
         "section": "El Rey de los Poseídos II",
@@ -931,7 +931,7 @@
     },
     "1527273559": {
         "name": "Al filo",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al completar la aventura \"Atraído por el vacío\"",
         "section": "El Rey de los Poseídos II",
@@ -939,7 +939,7 @@
     },
     "1527273562": {
         "name": "Ojo de la tormenta",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al completar la aventura \"Fulminador\"",
         "section": "El Rey de los Poseídos II",
@@ -947,7 +947,7 @@
     },
     "1527273563": {
         "name": "Alabanza de resplandor",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al completar la aventura \"Una canción por el sol\"",
         "section": "El Rey de los Poseídos II",
@@ -955,7 +955,7 @@
     },
     "1581640796": {
         "name": "Ardiente madera de Hierro",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era obtenido de forma aleatoria al completar partidas del Estandarte de Hierro durante el Año 3",
         "section": "Crisol",
@@ -963,7 +963,7 @@
     },
     "1581640797": {
         "name": "Nueva manada de lobos",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era obtenido de forma aleatoria al completar partidas del Estandarte de Hierro durante el Año 3",
         "section": "Crisol",
@@ -971,7 +971,7 @@
     },
     "1592588000": {
         "name": "Sello del fundador",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era obtenido como recompensa por haber jugado la beta de Destiny",
         "section": "Promocional",
@@ -979,7 +979,7 @@
     },
     "1592588001": {
         "name": "Honor de la Vanguardia",
-        "sources": [],
+
         "obtainable": null,
         "note": "Desbloqueado automáticamente al crear un personaje",
         "section": "Promocional",
@@ -987,7 +987,7 @@
     },
     "1592588002": {
         "name": "Signo del pionero",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era obtenido al tener una cuenta registrada en bungie.net antes de 2013",
         "section": "Comunidad",
@@ -995,7 +995,7 @@
     },
     "1592588003": {
         "name": "Estrella de moderación",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era otorgado a los Ninjas de los foros de Bungie",
         "section": "Comunidad",
@@ -1003,7 +1003,7 @@
     },
     "1592588004": {
         "name": "Escudo de héroes",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era obtenido al alcanzar el rango Heroico en los foros de Bungie",
         "section": "Comunidad",
@@ -1011,7 +1011,7 @@
     },
     "1592588005": {
         "name": "Escudo de leyendas",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era obtenido al alcanzar el rango Legendario en los foros de Bungie",
         "section": "Comunidad",
@@ -1019,7 +1019,7 @@
     },
     "1592588006": {
         "name": "Escudo mítico",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era obtenido al alcanzar el rango Mítico en los foros de Bungie",
         "section": "Comunidad",
@@ -1027,7 +1027,7 @@
     },
     "1592588007": {
         "name": "Insignia de la Vanguardia",
-        "sources": [],
+
         "obtainable": false,
         "note": "",
         "section": "DESCONOCIDO",
@@ -1035,7 +1035,7 @@
     },
     "1592588012": {
         "name": "Insignia del mentor",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era otorgado a los Mentores de los foros de Bungie",
         "section": "Comunidad",
@@ -1043,7 +1043,7 @@
     },
     "1592588013": {
         "name": "Punta de lanza",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era otorgado como recompensa tras donar en la campaña benéfica \"The Gauntlet\" de Bungie (2017)",
         "section": "Promocional",
@@ -1051,7 +1051,7 @@
     },
     "1600609906": {
         "name": "Escudo del señor de la guerra",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al completar el paso 3 de la aventura \"Leyenda del titán\"",
         "section": "Clase",
@@ -1059,7 +1059,7 @@
     },
     "1600609907": {
         "name": "Escudo del caballero",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al completar el paso 7 de la aventura \"Leyenda del titán\"",
         "section": "Clase",
@@ -1067,7 +1067,7 @@
     },
     "1681782009": {
         "name": "Canción de verano",
-        "sources": [],
+
         "obtainable": false,
         "note": "",
         "section": "DESCONOCIDO",
@@ -1075,7 +1075,7 @@
     },
     "1681782010": {
         "name": "Sonrisa de lobo",
-        "sources": [],
+
         "obtainable": null,
         "note": "",
         "section": "",
@@ -1084,7 +1084,7 @@
     },
     "1681782011": {
         "name": "Dragón",
-        "sources": [],
+
         "obtainable": null,
         "note": "",
         "section": "",
@@ -1093,7 +1093,7 @@
     },
     "1722936864": {
         "name": "Bendición del centinela",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante V",
@@ -1101,7 +1101,7 @@
     },
     "1722936865": {
         "name": "Bendición del escéptico",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante V",
@@ -1109,7 +1109,7 @@
     },
     "1722936866": {
         "name": "Bendición de los Antiguos",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante V",
@@ -1117,7 +1117,7 @@
     },
     "1722936867": {
         "name": "Bendición del observador",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante V",
@@ -1125,7 +1125,7 @@
     },
     "1722936868": {
         "name": "Bendición del no hecho",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante V",
@@ -1133,7 +1133,7 @@
     },
     "1722936869": {
         "name": "Bendición del Orador",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante V",
@@ -1141,7 +1141,7 @@
     },
     "1722936870": {
         "name": "Bendición de los IV",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante V",
@@ -1149,7 +1149,7 @@
     },
     "1722936871": {
         "name": "Bendición de los unidos",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante V",
@@ -1157,7 +1157,7 @@
     },
     "1722936874": {
         "name": "Bendición del fanático",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante V",
@@ -1165,7 +1165,7 @@
     },
     "1722936875": {
         "name": "Bendición de los dotados",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante V",
@@ -1173,7 +1173,7 @@
     },
     "1723894000": {
         "name": "Blasón de veterano",
-        "sources": [],
+
         "obtainable": null,
         "note": "Desbloqueado automáticamente al crear un titán",
         "section": "Inicio de clase",
@@ -1181,7 +1181,7 @@
     },
     "1723894001": {
         "name": "Blasón de oficial",
-        "sources": [],
+
         "obtainable": null,
         "note": "",
         "section": "Inicio de clase",
@@ -1189,7 +1189,7 @@
     },
     "1723894003": {
         "name": "Blasón de comandante",
-        "sources": [],
+
         "obtainable": null,
         "note": "Desbloqueado automáticamente al crear un titán",
         "section": "Inicio de clase",
@@ -1197,7 +1197,7 @@
     },
     "1777175504": {
         "name": "Martius Momentum",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido aleatoriamente al abrir Tesoros de las Eras o comprándolo por polvo de plata",
         "section": "SRL",
@@ -1205,7 +1205,7 @@
     },
     "1777175505": {
         "name": "Bendición de impulso",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido aleatoriamente al abrir Tesoros de las Eras o comprándolo por polvo de plata",
         "section": "SRL",
@@ -1213,7 +1213,7 @@
     },
     "1777175506": {
         "name": "Sello de la velocidad",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al alcanzar el nivel 2 del cuaderno de hazañas \"Espíritu competitivo\"",
         "section": "SRL",
@@ -1221,7 +1221,7 @@
     },
     "1777175507": {
         "name": "Señal del impulso",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era obtenido al completar el cuaderno de hazañas de la SRL",
         "section": "SRL",
@@ -1229,7 +1229,7 @@
     },
     "1777175508": {
         "name": "Círculo de los campeones",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era obtenido al completar la aventura \"Carreras de colibríes\"",
         "section": "SRL",
@@ -1237,7 +1237,7 @@
     },
     "1825970520": {
         "name": "Escudo del paladín",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al alcanzar el nivel 3 de comerciante con Petra Venj",
         "section": "La Casa de los Lobos",
@@ -1245,7 +1245,7 @@
     },
     "1825970522": {
         "name": "Insignia del corsario",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al completar el paso 6 de la aventura \"La Casa de los Lobos\"",
         "section": "La Casa de los Lobos",
@@ -1253,7 +1253,7 @@
     },
     "1825970523": {
         "name": "Blasón del centinela",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al completar la aventura \"El ladrón de sombras\"",
         "section": "La Casa de los Lobos",
@@ -1261,7 +1261,7 @@
     },
     "1845137792": {
         "name": "Lupi Reginae",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era obtenido al jugar entre el lanzamiento de La Casa de los Lobos y El Rey de los Poseídos",
         "section": "Era de Triunfo",
@@ -1269,7 +1269,7 @@
     },
     "1845137793": {
         "name": "Tenebrae Lunae",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era obtenido al jugar entre el lanzamiento de La Profunda Oscuridad y La Casa de los Lobos",
         "section": "Era de Triunfo",
@@ -1277,7 +1277,7 @@
     },
     "1845137794": {
         "name": "Ab Principio",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era obtenido al jugar entre el lanzamiento de Destiny y La Profunda Oscuridad",
         "section": "Era de Triunfo",
@@ -1285,7 +1285,7 @@
     },
     "1845137795": {
         "name": "A fin de cuentas",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al alcanzar el nivel 6 del cuaderno de hazañas de La Era de Triunfo",
         "section": "Era de Triunfo",
@@ -1293,7 +1293,7 @@
     },
     "1845137796": {
         "name": "Conclusión lógica",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al alcanzar el nivel 5 del cuaderno de hazañas de La Era de Triunfo",
         "section": "Era de Triunfo",
@@ -1301,7 +1301,7 @@
     },
     "1845137797": {
         "name": "Corazón del cometa",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al alcanzar el nivel 4 del cuaderno de hazañas de La Era de Triunfo",
         "section": "Era de Triunfo",
@@ -1309,7 +1309,7 @@
     },
     "1845137798": {
         "name": "Baluarte de la Ciudad",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al alcanzar el nivel 3 del cuaderno de hazañas de La Era de Triunfo",
         "section": "Era de Triunfo",
@@ -1317,7 +1317,7 @@
     },
     "1845137799": {
         "name": "Eclipse del Viajero",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al alcanzar el nivel 2 del cuaderno de hazañas de La Era de Triunfo",
         "section": "Era de Triunfo",
@@ -1325,7 +1325,7 @@
     },
     "1845137806": {
         "name": "Clades Orygis",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era obtenido al jugar entre el lanzamiento de El Rey de los Poseídos y Los Señores de Hierro",
         "section": "Era de Triunfo",
@@ -1333,7 +1333,7 @@
     },
     "1845137807": {
         "name": "Anillo de triunfos",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era obtenido al jugar durante los Momentos de Triunfo del Año 1",
         "section": "Era de Triunfo",
@@ -1341,7 +1341,7 @@
     },
     "1893886834": {
         "name": "Piedad del movimiento",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido aleatoriamente al abrir Tesoros de las Eras o comprándolo por polvo de plata",
         "section": "SRL",
@@ -1349,7 +1349,7 @@
     },
     "1893886835": {
         "name": "Insignia de la velocidad",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido aleatoriamente al abrir Tesoros de las Eras o comprándolo por polvo de plata",
         "section": "SRL",
@@ -1357,7 +1357,7 @@
     },
     "2121165344": {
         "name": "Mamut",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante",
@@ -1365,7 +1365,7 @@
     },
     "2121165345": {
         "name": "El levantamiento",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante",
@@ -1373,7 +1373,7 @@
     },
     "2121165346": {
         "name": "Verdad protegida",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante",
@@ -1381,7 +1381,7 @@
     },
     "2121165347": {
         "name": "Mente de cíclope",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante",
@@ -1389,7 +1389,7 @@
     },
     "2121165348": {
         "name": "Revólver",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante",
@@ -1397,7 +1397,7 @@
     },
     "2121165349": {
         "name": "Gen Gólgota",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante",
@@ -1405,7 +1405,7 @@
     },
     "2121165350": {
         "name": "Bombarderos",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante",
@@ -1413,7 +1413,7 @@
     },
     "2121165351": {
         "name": "Abraxas",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante",
@@ -1421,7 +1421,7 @@
     },
     "2121165352": {
         "name": "Criptocambio",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante",
@@ -1429,7 +1429,7 @@
     },
     "2121165353": {
         "name": "Comando",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante",
@@ -1437,7 +1437,7 @@
     },
     "2211817408": {
         "name": "Distintivo de nacido del Invierno",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante",
@@ -1445,7 +1445,7 @@
     },
     "2211817409": {
         "name": "Runa de la máquina",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante",
@@ -1453,7 +1453,7 @@
     },
     "2211817410": {
         "name": "Símbolo de los Lobos",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante",
@@ -1461,7 +1461,7 @@
     },
     "2211817411": {
         "name": "Lanzamiento de alquimista",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante",
@@ -1469,7 +1469,7 @@
     },
     "2211817412": {
         "name": "Insignia de Conejo de Jade",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante u obtenido al abrir cofres dorados en la Luna",
         "section": "Comerciante",
@@ -1477,7 +1477,7 @@
     },
     "2211817413": {
         "name": "Nacido del fuego",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante",
@@ -1485,7 +1485,7 @@
     },
     "2211817414": {
         "name": "Rook esmeralda",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante",
@@ -1493,7 +1493,7 @@
     },
     "2211817415": {
         "name": "Sello de Siete",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante",
@@ -1501,7 +1501,7 @@
     },
     "2211817416": {
         "name": "Hoja de torio",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante",
@@ -1509,7 +1509,7 @@
     },
     "2211817417": {
         "name": "Sello del archivero",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante",
@@ -1517,7 +1517,7 @@
     },
     "2259618120": {
         "name": "Insignia de la Monarquía II",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido de forma aleatoria al abrir paquetes de subida de rango de la Nueva Monarquía",
         "section": "Facciones",
@@ -1525,7 +1525,7 @@
     },
     "2259618121": {
         "name": "Insignia de la Monarquía",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido de forma aleatoria al abrir paquetes de subida de rango de la Nueva Monarquía",
         "section": "Facciones",
@@ -1533,7 +1533,7 @@
     },
     "2259618122": {
         "name": "Insignia del patrón II",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido de forma aleatoria al abrir paquetes de subida de rango de la Nueva Monarquía",
         "section": "Facciones",
@@ -1541,7 +1541,7 @@
     },
     "2259618123": {
         "name": "Insignia del patrón",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido de forma aleatoria al abrir paquetes de subida de rango de la Nueva Monarquía",
         "section": "Facciones",
@@ -1549,7 +1549,7 @@
     },
     "2259618124": {
         "name": "Corona de la Nueva Monarquía",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido de forma aleatoria al abrir paquetes de subida de rango de la Nueva Monarquía",
         "section": "Facciones",
@@ -1557,7 +1557,7 @@
     },
     "2259618125": {
         "name": "Marca roja del ejecutor",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido de forma aleatoria al abrir paquetes de subida de rango de la Nueva Monarquía",
         "section": "Facciones",
@@ -1565,7 +1565,7 @@
     },
     "2267965728": {
         "name": "Augurio del éxodo",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido de forma aleatoria al abrir paquetes de subida de rango de la Órbita Muerta",
         "section": "Facciones",
@@ -1573,7 +1573,7 @@
     },
     "2267965729": {
         "name": "Augurio de declive",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido de forma aleatoria al abrir paquetes de subida de rango de la Órbita Muerta",
         "section": "Facciones",
@@ -1581,7 +1581,7 @@
     },
     "2267965732": {
         "name": "Augurio de los muertos",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido de forma aleatoria al abrir paquetes de subida de rango de la Órbita Muerta",
         "section": "Facciones",
@@ -1589,7 +1589,7 @@
     },
     "2267965733": {
         "name": "Augurio de los muertos II",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido de forma aleatoria al abrir paquetes de subida de rango de la Órbita Muerta",
         "section": "Facciones",
@@ -1597,7 +1597,7 @@
     },
     "2267965734": {
         "name": "Augurio de caos",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido de forma aleatoria al abrir paquetes de subida de rango de la Órbita Muerta",
         "section": "Facciones",
@@ -1605,7 +1605,7 @@
     },
     "2267965735": {
         "name": "Augurio de caos II",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido de forma aleatoria al abrir paquetes de subida de rango de la Órbita Muerta",
         "section": "Facciones",
@@ -1613,7 +1613,7 @@
     },
     "2326927634": {
         "name": "Sello de los Señores de Hierro",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido por Lord Saladino",
         "section": "Crisol",
@@ -1621,7 +1621,7 @@
     },
     "2326927635": {
         "name": "Cicatriz de Radegast",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido por Lord Saladino",
         "section": "Crisol",
@@ -1629,7 +1629,7 @@
     },
     "2372257456": {
         "name": "Sirviente de los Dioses Gusano",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al completar el desafío del Sacerdote de guerra en la incursión \"La Caída del Rey\"",
         "section": "Incursiones",
@@ -1637,7 +1637,7 @@
     },
     "2372257457": {
         "name": "El Ascendente",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al derrotar a Oryx en la incursión \"La Caída del Rey\" (modo difícil)",
         "section": "Incursiones",
@@ -1645,7 +1645,7 @@
     },
     "2372257458": {
         "name": "Azote de reyes",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al derrotar a Oryx en la incursión \"La Caída del Rey\"",
         "section": "Incursiones",
@@ -1653,7 +1653,7 @@
     },
     "2372257459": {
         "name": "Devorador de Luz",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al completar el desafío de Golgoroth en la incursión \"La Caída del Rey\"",
         "section": "Incursiones",
@@ -1661,7 +1661,7 @@
     },
     "2372257463": {
         "name": "De luz y hambre",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al completar el desafío de Oryx en la incursión \"La Caída del Rey\"",
         "section": "Incursiones",
@@ -1669,7 +1669,7 @@
     },
     "2508872725": {
         "name": "Verosimilitud",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido de forma aleatoria al finalizar asaltos en las listas de juego de la Vanguardia",
         "section": "El Rey de los Poseídos",
@@ -1677,7 +1677,7 @@
     },
     "2508872726": {
         "name": "Nuestro reino",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido de forma aleatoria al finalizar asaltos en las listas de juego de la Vanguardia",
         "section": "El Rey de los Poseídos",
@@ -1685,7 +1685,7 @@
     },
     "2508872727": {
         "name": "No soy un títere",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido de forma aleatoria al finalizar asaltos en las listas de juego de la Vanguardia",
         "section": "El Rey de los Poseídos",
@@ -1693,7 +1693,7 @@
     },
     "2596665930": {
         "name": "Escudo del Viajero",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era obtenido al alcanzar el nivel 3 del cuaderno de Momentos de Triunfo del Año 2",
         "section": "El Rey de los Poseídos II",
@@ -1701,7 +1701,7 @@
     },
     "2596665931": {
         "name": "Escucha la llamada",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era obtenido al alcanzar el nivel 5 del cuaderno de Momentos de Triunfo del Año 2",
         "section": "El Rey de los Poseídos II",
@@ -1709,7 +1709,7 @@
     },
     "2686650662": {
         "name": "Infinitesimal",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al completar la aventura \"Maestro del vacío\"",
         "section": "El Rey de los Poseídos II",
@@ -1717,7 +1717,7 @@
     },
     "2686650663": {
         "name": "Laurea Prima",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era obtenido al completar los 10 triunfos de los Momentos de Triunfo del Año 1",
         "section": "Promocional",
@@ -1725,7 +1725,7 @@
     },
     "2727182628": {
         "name": "Silencio postcanto",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al completar el desafío de Ir Yût, Cantora de Muerte en la incursión \"El Fin de Crota\" en su versión de 390 de luz",
         "section": "Incursiones II",
@@ -1733,7 +1733,7 @@
     },
     "2727182629": {
         "name": "Alma extraída",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al completar el desafío de Crota en la incursión \"El Fin de Crota\" en su versión de 390 de luz",
         "section": "Incursiones II",
@@ -1741,7 +1741,7 @@
     },
     "2765416088": {
         "name": "Sello de la Guerra Futura",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido de forma aleatoria al abrir paquetes de subida de rango de la Secta Guerra Futura",
         "section": "Facciones",
@@ -1749,7 +1749,7 @@
     },
     "2765416089": {
         "name": "Sello de la Guerra Futura II",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido de forma aleatoria al abrir paquetes de subida de rango de la Secta Guerra Futura",
         "section": "Facciones",
@@ -1757,7 +1757,7 @@
     },
     "2765416090": {
         "name": "Sello de la Noche eterna",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido de forma aleatoria al abrir paquetes de subida de rango de la Secta Guerra Futura",
         "section": "Facciones",
@@ -1765,7 +1765,7 @@
     },
     "2765416091": {
         "name": "Sello del Amanecer ardiente",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido de forma aleatoria al abrir paquetes de subida de rango de la Secta Guerra Futura",
         "section": "Facciones",
@@ -1773,7 +1773,7 @@
     },
     "2765416092": {
         "name": "Sello de La guerra que se avecina",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido de forma aleatoria al abrir paquetes de subida de rango de la Secta Guerra Futura",
         "section": "Facciones",
@@ -1781,7 +1781,7 @@
     },
     "2765416093": {
         "name": "Sello de la Irregularidad",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido de forma aleatoria al abrir paquetes de subida de rango de la Secta Guerra Futura",
         "section": "Facciones",
@@ -1789,7 +1789,7 @@
     },
     "2792559718": {
         "name": "Sangre monárquica",
-        "sources": [],
+
         "obtainable": null,
         "note": "Reclamable desde el cuaderno de hazañas de La Era de Triunfo al alcanzar el nivel 25 con la Nueva Monarquía",
         "section": "Era de Triunfo",
@@ -1797,7 +1797,7 @@
     },
     "2792559719": {
         "name": "Secta arcana",
-        "sources": [],
+
         "obtainable": null,
         "note": "Reclamable desde el cuaderno de hazañas de La Era de Triunfo al alcanzar el nivel 25 con la Secta Guerra Futura",
         "section": "Era de Triunfo",
@@ -1805,7 +1805,7 @@
     },
     "2792559720": {
         "name": "Arac y ruina",
-        "sources": [],
+
         "obtainable": null,
         "note": "Reclamable desde el cuaderno de hazañas de La Era de Triunfo al alcanzar el nivel 25 con la Órbita Muerta",
         "section": "Era de Triunfo",
@@ -1813,7 +1813,7 @@
     },
     "2792559721": {
         "name": "Sello del Crisol",
-        "sources": [],
+
         "obtainable": null,
         "note": "Reclamable desde el cuaderno de hazañas de La Era de Triunfo al alcanzar el nivel 25 con el Crisol",
         "section": "Era de Triunfo",
@@ -1821,7 +1821,7 @@
     },
     "2792559722": {
         "name": "Sello de la Vanguardia",
-        "sources": [],
+
         "obtainable": null,
         "note": "Reclamable desde el cuaderno de hazañas de La Era de Triunfo al alcanzar el nivel 25 con la Vanguardia",
         "section": "Era de Triunfo",
@@ -1829,7 +1829,7 @@
     },
     "2792559724": {
         "name": "Al fuego",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era obtenido al completar todas las hazañas de las Pruebas de Osiris del cuaderno de la Era del Triunfo",
         "section": "Era de Triunfo",
@@ -1837,7 +1837,7 @@
     },
     "2792559725": {
         "name": "Confianza y honor",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al completar todas las hazañas de lealtad del cuaderno de la Era del Triunfo",
         "section": "Era de Triunfo",
@@ -1845,7 +1845,7 @@
     },
     "2792559726": {
         "name": "Abrecaminos",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al completar todas las hazañas de vagabundo del cuaderno de la Era del Triunfo",
         "section": "Era de Triunfo",
@@ -1853,7 +1853,7 @@
     },
     "2792559727": {
         "name": "Todo y más",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al completar todas las hazañas de colecciones del cuaderno de la Era del Triunfo",
         "section": "Era de Triunfo",
@@ -1861,7 +1861,7 @@
     },
     "2809337280": {
         "name": "Insignia de los triunfos",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era obtenido al jugar durante los Momentos de Triunfo del Año 2",
         "section": "Era de Triunfo",
@@ -1869,7 +1869,7 @@
     },
     "2809337281": {
         "name": "Fuerza de una Era",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al completar todas las hazañas para titanes del cuaderno de la Era del Triunfo",
         "section": "Era de Triunfo",
@@ -1877,7 +1877,7 @@
     },
     "2809337282": {
         "name": "Umbra Veris",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era obtenido al jugar durante la actualización de abril",
         "section": "Era de Triunfo",
@@ -1885,7 +1885,7 @@
     },
     "2809337283": {
         "name": "Memoria Ferri",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era obtenido al jugar entre el lanzamiento de Los Señores de Hierro y Era de Triunfo",
         "section": "Era de Triunfo",
@@ -1893,7 +1893,7 @@
     },
     "2809337284": {
         "name": "Cicatrices veteranas",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al completar todas las hazañas del Crisol del cuaderno de la Era del Triunfo",
         "section": "Era de Triunfo",
@@ -1901,7 +1901,7 @@
     },
     "2809337285": {
         "name": "Valentía en la Oscuridad",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al completar todas las hazañas de incursiones del cuaderno de la Era del Triunfo",
         "section": "Era de Triunfo",
@@ -1909,7 +1909,7 @@
     },
     "2809337286": {
         "name": "Elegancia de una Era",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al completar todas las hazañas para cazadores del cuaderno de la Era del Triunfo",
         "section": "Era de Triunfo",
@@ -1917,7 +1917,7 @@
     },
     "2809337287": {
         "name": "Sabiduría de una Era",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al completar todas las hazañas para hechiceros del cuaderno de la Era del Triunfo",
         "section": "Era de Triunfo",
@@ -1925,7 +1925,7 @@
     },
     "2809337290": {
         "name": "Filo de la Vanguardia",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al completar todas las hazañas de Asaltos del cuaderno de la Era del Triunfo",
         "section": "Era de Triunfo",
@@ -1933,7 +1933,7 @@
     },
     "2809337291": {
         "name": "Historia narrada",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al completar todas las hazañas de Historia del cuaderno de la Era del Triunfo",
         "section": "Era de Triunfo",
@@ -1941,7 +1941,7 @@
     },
     "2840347248": {
         "name": "Elemento del sol muerto",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al completar el paso 7 de la aventura \"Leyenda del cazador\"",
         "section": "Clase",
@@ -1949,7 +1949,7 @@
     },
     "2840347249": {
         "name": "Elemento del cambiador",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al completar el paso 3 de la aventura \"Leyenda del cazador\"",
         "section": "Clase",
@@ -1957,7 +1957,7 @@
     },
     "2979651848": {
         "name": "Gloria de la élite",
-        "sources": [],
+
         "obtainable": false,
         "note": "",
         "section": "DESCONOCIDO",
@@ -1965,7 +1965,7 @@
     },
     "2979651850": {
         "name": "Lucero de la Aurora",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al completar el cuaderno de hazañas \"Espíritu competitivo\"",
         "section": "Evento",
@@ -1973,7 +1973,7 @@
     },
     "2979651851": {
         "name": "Espadas de la Aurora",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era obtenido de forma aleatoria al finalizar partidas del Crisol durante la Aurora",
         "section": "Evento",
@@ -1981,7 +1981,7 @@
     },
     "3017621392": {
         "name": "Sol de Osiris",
-        "sources": [],
+
         "obtainable": null,
         "note": "",
         "section": "",
@@ -1990,7 +1990,7 @@
     },
     "3017621393": {
         "name": "Luna de Osiris",
-        "sources": [],
+
         "obtainable": null,
         "note": "",
         "section": "",
@@ -1999,7 +1999,7 @@
     },
     "3017621394": {
         "name": "Sello de emperador",
-        "sources": [],
+
         "obtainable": null,
         "note": "",
         "section": "",
@@ -2008,7 +2008,7 @@
     },
     "3017621395": {
         "name": "Sello de príncipe",
-        "sources": [],
+
         "obtainable": null,
         "note": "",
         "section": "",
@@ -2017,7 +2017,7 @@
     },
     "3017621399": {
         "name": "Ojo de Osiris",
-        "sources": [],
+
         "obtainable": null,
         "note": "",
         "section": "",
@@ -2026,7 +2026,7 @@
     },
     "3253299356": {
         "name": "Fuego de SUROS",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al abrir el Paquete especial SUROS en la Administración de la Torre",
         "section": "Promocional",
@@ -2034,7 +2034,7 @@
     },
     "3253299357": {
         "name": "Sé valiente",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era obtenido al alcanzar el nivel 30 o al poseer La Profunda Oscuridad y La Casa de los Lobos durante el Año 1",
         "section": "Promocional",
@@ -2042,7 +2042,7 @@
     },
     "3253299358": {
         "name": "Insula Thesauraria",
-        "sources": [],
+
         "obtainable": null,
         "note": "",
         "section": "",
@@ -2051,7 +2051,7 @@
     },
     "3269301481": {
         "name": "El fin de Crota",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al derrotar a Crota en la incursión \"El fin de Crota\"",
         "section": "Incursiones",
@@ -2059,7 +2059,7 @@
     },
     "3300361770": {
         "name": "Corona del soberano",
-        "sources": [],
+
         "obtainable": null,
         "note": "Desbloqueado al alcanzar el nivel 1 de comerciante con Petra Venj",
         "section": "La Casa de los Lobos",
@@ -2067,7 +2067,7 @@
     },
     "3300361771": {
         "name": "Blasón de la guardia de la Reina",
-        "sources": [],
+
         "obtainable": null,
         "note": "Desbloqueado al alcanzar el nivel 1 de comerciante con Petra Venj",
         "section": "La Casa de los Lobos",
@@ -2075,7 +2075,7 @@
     },
     "3347001814": {
         "name": "Honor de androide",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era obtenido al completar la aventura \"Lobo viejo, trucos nuevos\"",
         "section": "Evento",
@@ -2083,7 +2083,7 @@
     },
     "3347001815": {
         "name": "Cacería de Medianoche",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era obtenido al ganar 5 partidas en un pase de las Pruebas de Osiris durante la Fiesta de Almas Perdidas del Año 3",
         "section": "Evento",
@@ -2091,7 +2091,7 @@
     },
     "3357380906": {
         "name": "Símbolo del hechicero",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al completar el paso 3 de la aventura \"Leyenda del hechicero\"",
         "section": "Clase",
@@ -2099,7 +2099,7 @@
     },
     "3357380907": {
         "name": "Símbolo del magistrado",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al completar el paso 7 de la aventura \"Leyenda del hechicero\"",
         "section": "Clase",
@@ -2107,7 +2107,7 @@
     },
     "3424247734": {
         "name": "Bendición del caballero",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante V",
@@ -2115,7 +2115,7 @@
     },
     "3424247735": {
         "name": "Bendición de los mundos",
-        "sources": [],
+
         "obtainable": null,
         "note": "Vendido ocasionalmente por Eva Levante",
         "section": "Comerciante V",
@@ -2123,7 +2123,7 @@
     },
     "3441383072": {
         "name": "Eris Morn",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al alcanzar el nivel 4 de comerciante con Eris Morn",
         "section": "La Profunda Oscuridad",
@@ -2131,7 +2131,7 @@
     },
     "3441383073": {
         "name": "Sable de Crota",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al alcanzar el nivel 3 de comerciante con Eris Morn",
         "section": "La Profunda Oscuridad",
@@ -2139,7 +2139,7 @@
     },
     "3441383074": {
         "name": "Sello nocturno",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al alcanzar el nivel 2 de comerciante con Eris Morn",
         "section": "La Profunda Oscuridad",
@@ -2147,7 +2147,7 @@
     },
     "3441383075": {
         "name": "Cosecha oscura",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al alcanzar el nivel 1 de comerciante con Eris Morn",
         "section": "La Profunda Oscuridad",
@@ -2155,7 +2155,7 @@
     },
     "3580794342": {
         "name": "Señal del infinito",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era obtenido al completar el paso 3 de la aventura \"Historia de dos guardianes\" de la promoción \"Trae un amigo\"",
         "section": "Promocional",
@@ -2163,7 +2163,7 @@
     },
     "3656150980": {
         "name": "Triturador de kells",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido como recompensa por completar la actividad \"La venganza de Skolas\" en El Presidio de los Ancianos",
         "section": "La Casa de los Lobos",
@@ -2171,7 +2171,7 @@
     },
     "3656150982": {
         "name": "Decreto firme",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al completar el paso 18 de la aventura \"La Casa de los Lobos\"",
         "section": "La Casa de los Lobos",
@@ -2179,7 +2179,7 @@
     },
     "3656150983": {
         "name": "La mano diestra del Juicio",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al completar el paso 14 de la aventura \"La Casa de los Lobos\"",
         "section": "La Casa de los Lobos",
@@ -2187,7 +2187,7 @@
     },
     "3659569693": {
         "name": "Vigilamus Noctu",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era obtenido al participar del evento Contagio previo al lanzamiento de Los Señores de Hierro",
         "section": "Los Señores de Hierro",
@@ -2195,7 +2195,7 @@
     },
     "3983828200": {
         "name": "Sello de la Cría de Lobo",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido al conseguir los 8 artefactos de Los Señores de Hierro",
         "section": "Los Señores de Hierro",
@@ -2203,7 +2203,7 @@
     },
     "3983828201": {
         "name": "Laberintos de retransmisión",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era otorgado como recompensa por retransmitir Destiny 1 en Twitch durante un total de 77 horas",
         "section": "Promocional",
@@ -2211,7 +2211,7 @@
     },
     "4136763184": {
         "name": "Ojo de Osiris",
-        "sources": [],
+
         "obtainable": false,
         "note": "Era obtenido al abrir el cofre del Faro tras completar un pase impecable durante el Año 1",
         "section": "Las Pruebas de Osiris",
@@ -2219,7 +2219,7 @@
     },
     "4136763188": {
         "name": "Sello de príncipe",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido de forma aleatoria al completar contratos semanales de Lord Shaxx",
         "section": "Las Pruebas de Osiris",
@@ -2227,7 +2227,7 @@
     },
     "4136763189": {
         "name": "Sello de emperador",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido de forma aleatoria al completar contratos semanales de Lord Shaxx",
         "section": "Las Pruebas de Osiris",
@@ -2235,7 +2235,7 @@
     },
     "4136763190": {
         "name": "Luna de Osiris",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido de forma aleatoria al completar contratos semanales de Lord Shaxx",
         "section": "Las Pruebas de Osiris",
@@ -2243,7 +2243,7 @@
     },
     "4136763191": {
         "name": "Sol de Osiris",
-        "sources": [],
+
         "obtainable": null,
         "note": "Obtenido de forma aleatoria al completar contratos semanales de Lord Shaxx",
         "section": "Las Pruebas de Osiris",
