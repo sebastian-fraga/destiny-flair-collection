@@ -58,8 +58,9 @@ Destiny Flair Collection is a web app for browsing every shader and emblem in De
 
 ### Prerequisites
 
-- [Node.js](https://nodejs.org/) **22.5 or newer** (required by the `engines` field in `package.json`)
+- [Node.js](https://nodejs.org/) **22.5 or newer**
 - [pnpm](https://pnpm.io/)
+- A [Bungie API key](https://www.bungie.net/en/Application) (required for data scripts)
 
 ### Installation
 
@@ -69,6 +70,16 @@ cd destiny-flair-collection
 pnpm install
 ```
 
+### Environment variables
+
+Create a `.env` file in the project root and add your Bungie API key:
+
+```env
+BUNGIE_API_KEY=your_api_key
+```
+
+The API key is required by scripts that interact with the Bungie API. It is not needed to run the application.
+
 ### Development
 
 ```bash
@@ -77,29 +88,116 @@ pnpm dev
 
 Vite prints the local URL in the terminal, usually `http://localhost:5173`.
 
-### Available scripts
+## Data Generation
 
-| Command        | Description                                              |
-| -------------- | -------------------------------------------------------- |
-| `pnpm dev`     | Start the Vite development server                        |
-| `pnpm build`   | Type-check with `tsc -b`, then create a production build |
-| `pnpm preview` | Serve the production build locally                       |
-| `pnpm lint`    | Run ESLint across the project                            |
+The catalog data is generated from the Destiny 1 manifest provided by Bungie. The scripts in `scripts/` are numbered to indicate the intended execution order.
+
+Run the following steps whenever you need to update the catalog data.
+
+### 00 — Get Manifest
+
+Check the current Destiny manifest using the Bungie API.
+
+```bash
+pnpm get:manifest
+```
+
+This step is optional and can be used to check the latest manifest information.
+
+### 01 — Download Database
+
+Download and extract the manifest database for the selected language.
+
+```bash
+pnpm download:database
+```
+
+The default language is Spanish (`es`). To download another language:
+
+```bash
+pnpm download:database -- --en
+pnpm download:database -- --pt-br
+```
+
+Databases are stored in `.cache/`.
+
+### 02 — Generate Overrides
+
+Generate or update the manual overrides for emblems and shaders.
+
+```bash
+pnpm generate:overrides -- --emblems --write
+pnpm generate:overrides -- --shaders --write
+```
+
+Without `--write`, the script runs in dry-run mode and does not modify the override files.
+
+To generate overrides for another language:
+
+```bash
+pnpm generate:overrides -- --emblems --en --write
+pnpm generate:overrides -- --shaders --en --write
+```
+
+### 03 — Build Catalog Data
+
+Generate the JSON files consumed by the application.
+
+```bash
+pnpm build:emblems
+pnpm build:shaders
+```
+
+To build data for another language:
+
+```bash
+pnpm build:emblems -- --en
+pnpm build:shaders -- --en
+```
+
+### 04 — Check Duplicated Order
+
+Check for duplicated `order` values within each catalog section.
+
+```bash
+pnpm check:order -- --emblems
+pnpm check:order -- --shaders
+```
+
+The script also supports language selection:
+
+```bash
+pnpm check:order -- --emblems --en
+pnpm check:order -- --shaders --en
+```
+
+## Available Scripts
+
+| Command                   | Description                              |
+| ------------------------- | ---------------------------------------- |
+| `pnpm dev`                | Start the Vite development server        |
+| `pnpm build`              | Type-check and create a production build |
+| `pnpm preview`            | Serve the production build locally       |
+| `pnpm lint`               | Run ESLint across the project            |
+| `pnpm get:manifest`       | Check the latest Destiny manifest        |
+| `pnpm download:database`  | Download the manifest database           |
+| `pnpm generate:overrides` | Generate or update manual overrides      |
+| `pnpm build:emblems`      | Generate emblem catalog data             |
+| `pnpm build:shaders`      | Generate shader catalog data             |
+| `pnpm check:order`        | Check for duplicated item order values   |
 
 ## Project Structure
 
 ```text
 .
 ├── public/             Static assets served as-is
-├── scripts/            Node scripts that generate catalog data from the Destiny 1 manifest
+├── scripts/            Numbered data generation scripts and utilities
 ├── src/                Application source (React + TypeScript)
+├── .cache/             Downloaded manifest databases and cached images
+├── .env                Bungie API key
 ├── index.html          App entry point
 ├── vite.config.ts      Vite configuration
 ├── eslint.config.js    ESLint configuration
 ├── tsconfig*.json      TypeScript configuration
 └── package.json        Scripts and dependencies
 ```
-
-## Acknowledgements
-
-Item data and icons are provided through the [Bungie API](https://github.com/Bungie-net/api). Destiny and all related content are property of Bungie.
