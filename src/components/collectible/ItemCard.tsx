@@ -13,12 +13,14 @@ import Tooltip from "./Tooltip.tsx";
 interface Props<T extends CollectibleItem> {
     item: T;
     onLoad: () => void;
+    canShowTooltip: boolean;
     renderTooltip: (item: T, context: TooltipContext) => ReactNode;
 }
 
 export default function ItemCard<T extends CollectibleItem>({
     item,
     onLoad,
+    canShowTooltip,
     renderTooltip,
 }: Props<T>) {
     const tooltipId = useId();
@@ -69,7 +71,7 @@ export default function ItemCard<T extends CollectibleItem>({
                 <Tooltip
                     id={tooltipId}
                     pos={tooltipPos}
-                    visible={isHovered && isPresent}
+                    visible={isHovered && isPresent && canShowTooltip}
                 >
                     {content}
                 </Tooltip>
@@ -77,7 +79,7 @@ export default function ItemCard<T extends CollectibleItem>({
                 <Tooltip
                     id={tooltipId}
                     pos={tooltipPos}
-                    visible={isOpen}
+                    visible={isOpen && isPresent && canShowTooltip}
                     variant="modal"
                     onClose={() => setIsOpen(false)}
                 >

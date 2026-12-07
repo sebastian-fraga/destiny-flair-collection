@@ -5,7 +5,11 @@ const SCREEN_FADE = 0.3;
 const BG_DELAY = 0.5;
 const BG_FADE = 0.9;
 
-export default function SectionFadeIn() {
+interface Props {
+    onComplete: () => void;
+}
+
+export default function SectionFadeIn({ onComplete }: Props) {
     const [done, setDone] = useState(false);
     const reduceMotion = useReducedMotion();
 
@@ -31,7 +35,10 @@ export default function SectionFadeIn() {
                     duration: BG_FADE,
                     ease: "easeInOut",
                 }}
-                onAnimationComplete={() => setDone(true)}
+                onAnimationComplete={() => {
+                    setDone(true);
+                    onComplete();
+                }}
             />
         </>
     );

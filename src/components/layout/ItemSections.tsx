@@ -9,7 +9,12 @@ interface Props<T extends Sectioned> {
     page: number;
     direction: 1 | -1;
     maxPerSection: number;
-    renderItem: (item: T, onLoad: () => void) => ReactNode;
+    renderItem: (
+        item: T,
+        onLoad: () => void,
+        canShowTooltip: boolean,
+    ) => ReactNode;
+    canShowTooltip: boolean;
     renderPlaceholder: () => ReactNode;
 }
 
@@ -19,6 +24,7 @@ export default function ItemSections<T extends Sectioned>({
     direction,
     maxPerSection,
     renderItem,
+    canShowTooltip,
     renderPlaceholder,
 }: Props<T>) {
     const [loadingState, setLoadingState] = useState({
@@ -81,8 +87,11 @@ export default function ItemSections<T extends Sectioned>({
                                         }
                                     >
                                         {item
-                                            ? renderItem(item, () =>
-                                                  handleItemLoad(item.hash),
+                                            ? renderItem(
+                                                  item,
+                                                  () =>
+                                                      handleItemLoad(item.hash),
+                                                  canShowTooltip,
                                               )
                                             : renderPlaceholder()}
                                     </li>

@@ -33,10 +33,11 @@ export default function EmblemsPage({ onNavigateHome }: Props) {
             ariaLabel="Paginación de emblemas"
             onNavigateHome={onNavigateHome}
             backgroundIcon={<DestinyEmblemIcon className="size-350" />}
-            renderItem={(emblem, onLoad) => (
+            renderItem={(emblem, onLoad, canShowTooltip) => (
                 <ItemCard
                     item={emblem}
                     onLoad={onLoad}
+                    canShowTooltip={canShowTooltip}
                     renderTooltip={(item, context: TooltipContext) => (
                         <ItemTooltipContent
                             item={item}

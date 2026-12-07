@@ -1,24 +1,28 @@
-import type { ReactNode } from "react";
-import type { Sectioned } from "../../types/collectible.ts";
-import type { Section } from "../../utils/groupSections.ts";
+import { useState, type ReactNode } from "react";
 import {
     MAX_PER_SECTION,
     SECTIONS_PER_PAGE,
 } from "../../constants/sections.ts";
 import { usePagination } from "../../hooks/usePagination.ts";
-import ItemSections from "./ItemSections.tsx";
-import Footer from "./Footer.tsx";
+import type { Sectioned } from "../../types/collectible.ts";
+import type { Section } from "../../utils/groupSections.ts";
 import BackButton from "../ui/BackButton.tsx";
 import Pagination from "../ui/Pagination.tsx";
 import Parallax from "../ui/Parallax.tsx";
 import SectionFadeIn from "../ui/SectionFadeIn.tsx";
+import Footer from "./Footer.tsx";
+import ItemSections from "./ItemSections.tsx";
 
 interface CollectionPageProps<T extends Sectioned> {
     items: Section<T>[];
     title: string;
     ariaLabel: string;
     onNavigateHome: () => void;
-    renderItem: (item: T, onLoad: () => void) => ReactNode;
+    renderItem: (
+        item: T,
+        onLoad: () => void,
+        canShowTooltip: boolean,
+    ) => ReactNode;
     renderPlaceholder: () => ReactNode;
     backgroundIcon: ReactNode;
 }
@@ -37,9 +41,11 @@ export default function CollectionPage<T extends Sectioned>({
         SECTIONS_PER_PAGE,
     );
 
+    const [fadeInComplete, setFadeInComplete] = useState(false);
+
     return (
         <div className="relative">
-            <SectionFadeIn />
+            <SectionFadeIn onComplete={() => setFadeInComplete(true)} />
 
             <main className="relative flex flex-col">
                 <div className="mx-auto w-full -mt-2 mb-6 sm:mb-12">
@@ -64,6 +70,7 @@ export default function CollectionPage<T extends Sectioned>({
                         sections={pageItems}
                         page={page}
                         direction={direction}
+                        canShowTooltip={fadeInComplete}
                         maxPerSection={MAX_PER_SECTION}
                         renderItem={renderItem}
                         renderPlaceholder={renderPlaceholder}

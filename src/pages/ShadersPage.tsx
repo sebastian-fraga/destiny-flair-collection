@@ -31,10 +31,11 @@ export default function ShadersPage({ onNavigateHome }: Props) {
             ariaLabel="Paginación de shaders"
             onNavigateHome={onNavigateHome}
             backgroundIcon={<DestinyShaderIcon className="size-350" />}
-            renderItem={(shader, onLoad) => (
+            renderItem={(shader, onLoad, canShowTooltip) => (
                 <ItemCard
                     item={shader}
                     onLoad={onLoad}
+                    canShowTooltip={canShowTooltip}
                     renderTooltip={(item) => (
                         <ItemTooltipContent item={item} typeLabel="Shader" />
                     )}
