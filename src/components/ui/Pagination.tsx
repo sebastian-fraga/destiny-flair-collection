@@ -1,4 +1,5 @@
 import Key from "./Key";
+import LeftDecoration from "./LeftDecoration";
 
 interface Props {
     page: number;
@@ -63,6 +64,8 @@ export default function Pagination({
                     />
                 </div>
             </nav>
+
+            <LeftDecoration />
         </div>
     );
 }

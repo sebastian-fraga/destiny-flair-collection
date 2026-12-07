@@ -3,7 +3,6 @@ import { useState } from "react";
 import type { Sectioned } from "../../types/collectible.ts";
 import type { Section } from "../../utils/groupSections.ts";
 import PageTransition from "../collectible/PageTransition.tsx";
-import LeftDecoration from "../ui/LeftDecoration.tsx";
 
 interface Props<T extends Sectioned> {
     sections: Section<T>[];
@@ -93,7 +92,6 @@ export default function ItemSections<T extends Sectioned>({
                     );
                 })}
             </PageTransition>
-            <LeftDecoration />
         </div>
     );
 }
