@@ -4,7 +4,12 @@ import DestinyVaultIcon from "../components/icons/DestinyVaultIcon";
 import GitHubIcon from "../components/icons/GitHubIcon.tsx";
 import SettingsPanel from "../components/settings/SettingsPanel";
 import "../styles/App.css";
-import { homeIconClasses } from "../utils/homeIconClasses";
+import {
+    catalogButtonClasses,
+    catalogIconClasses,
+    catalogLabelClasses,
+    homeIconClasses,
+} from "../utils/homeClasses";
 
 interface Props {
     onSelect: (next: "shaders" | "emblems") => void;
@@ -12,55 +17,85 @@ interface Props {
 
 const catalogs = [
     {
-        key: "emblems" as const,
+        key: "emblems",
         label: "Emblemas",
         icon: DestinyEmblemIcon,
     },
     {
-        key: "shaders" as const,
+        key: "shaders",
         label: "Shaders",
         icon: DestinyShaderIcon,
     },
-];
+] as const;
 
 export default function Home({ onSelect }: Props) {
     return (
-        <div className="relative">
+        <div className="relative isolate min-h-screen overflow-hidden bg-(--background-color)">
             <SettingsPanel />
+
             <a
-                href="https://github.com/sebastian-fraga"
+                href="https://github.com/sebastian-fraga/destiny-flair-collection"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub"
                 className={`${homeIconClasses} left-4`}
             >
                 <GitHubIcon />
             </a>
-            <main className="relative flex flex-col">
-                <h1 className="text-3xl uppercase tracking-wide text-white font-medium sm:text-5xl lg:text-6xl mt-30">
-                    DESTINY FLAIR COLLECTION
-                </h1>
 
-                <div className="mt-30 grid grid-cols-1 gap-4 sm:grid-cols-2">
+            <main className="relative mx-auto flex min-h-screen w-full max-w-6xl flex-col items-center justify-center px-6 py-16 sm:px-10">
+                <header className="flex w-full flex-col items-center text-center">
+                    <h1 className="text-4xl font-medium uppercase leading-tight tracking-wider text-white sm:text-6xl lg:text-7xl">
+                        Destiny Flair Collection
+                    </h1>
+
+                    <p className="mt-5 max-w-lg text-center text-sm leading-relaxed tracking-wide text-white/90 sm:text-base">
+                        Cómo conseguir todos los emblemas y shaders de Destiny 1
+                    </p>
+                </header>
+
+                <section
+                    aria-label="Colecciones"
+                    className="mt-12 grid w-full max-w-4xl grid-cols-1 justify-items-center gap-5 sm:mt-16 sm:grid-cols-2 sm:gap-6"
+                >
                     {catalogs.map(({ key, label, icon: Icon }) => (
                         <button
                             key={key}
                             type="button"
                             onClick={() => onSelect(key)}
-                            className="group flex flex-col items-center justify-center gap-2 border border-blue-900 bg-linear-120 from-[#29549F]/70 to-[#002E89]/30 hover:from-[#183972]/70 hover:to-[#14336a]/30 px-6 py-8 uppercase tracking-wide text-white transition-colors duration-400 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white max-w-180 min-h-180 shadow-md rounded-sm"
+                            className={`${catalogButtonClasses} active:scale-[0.99]`}
                         >
-                            <Icon className="size-40 sm:size-64 transition-all text-gray-200 group-hover:text-white" />
-                            <span className="text-3xl sm:text-4xl tracking-widest transition-all text-gray-200 group-hover:text-white">
-                                {label}
+                            <span
+                                aria-hidden="true"
+                                className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,hsla(205,75%,82%,0.18),transparent_70%)] opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+                            />
+
+                            <Icon
+                                aria-hidden="true"
+                                className={catalogIconClasses}
+                            />
+
+                            <span className="relative flex flex-col items-center gap-2">
+                                <span className={catalogLabelClasses}>
+                                    {label}
+                                </span>
                             </span>
                         </button>
                     ))}
-                </div>
+                </section>
             </main>
+
             <div
                 aria-hidden="true"
-                className="pointer-events-none fixed inset-0 -z-10 overflow-clip w-full"
+                className="pointer-events-none fixed inset-0 -z-10 overflow-hidden"
             >
-                <div className="absolute left-0 bottom-90 size-full opacity-4">
+                <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_35%,hsla(205,75%,82%,0.20),transparent_65%)]" />
+
+                <div className="absolute -bottom-20 -left-24 opacity-[0.035]">
                     <DestinyVaultIcon className="size-350" />
                 </div>
+
+                <div className="absolute inset-0 bg-[linear-gradient(to_bottom,transparent_60%,hsl(210,15%,52%)_100%)]" />
             </div>
         </div>
     );
