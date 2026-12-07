@@ -9,14 +9,16 @@ import { homeIconClasses } from "../../utils/homeIconClasses.ts";
 import SettingsIcon from "../icons/SettingsIcon.tsx";
 import SettingField from "./SettingField.tsx";
 
+
 export default function SettingsPanel() {
     const [open, setOpen] = useState(false);
     const triggerRef = useRef<HTMLButtonElement>(null);
-
+    
     const username = useSetting("username");
     const level = useSetting("level");
     const lightLevel = useSetting("lightLevel");
     const parallax = useSetting("parallax");
+    const hoverSound = useSetting("hoverSound");
 
     useEffect(() => {
         if (!open) return;
@@ -102,6 +104,21 @@ export default function SettingsPanel() {
                             checked={parallax}
                             onChange={(event) =>
                                 updateSetting("parallax", event.target.checked)
+                            }
+                            className="size-4 cursor-pointer accent-white"
+                        />
+                    </label>
+
+                    <label className="flex cursor-pointer items-center justify-between gap-4 text-sm uppercase tracking-wide text-white/90">
+                        Sonido al pasar el cursor
+                        <input
+                            type="checkbox"
+                            checked={hoverSound}
+                            onChange={(event) =>
+                                updateSetting(
+                                    "hoverSound",
+                                    event.target.checked,
+                                )
                             }
                             className="size-4 cursor-pointer accent-white"
                         />

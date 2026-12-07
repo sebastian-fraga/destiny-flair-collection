@@ -1,6 +1,7 @@
 import { useIsPresent } from "framer-motion";
 import type { ReactNode } from "react";
 import { useId, useState } from "react";
+import { useHoverSound } from "../../hooks/useHoverSound.ts";
 import { useCanHover } from "../../hooks/useMediaQuery.ts";
 import type {
     CollectibleItem,
@@ -25,6 +26,8 @@ export default function ItemCard<T extends CollectibleItem>({
 
     const isPresent = useIsPresent();
 
+    const playHoverSound = useHoverSound();
+
     const [isHovered, setIsHovered] = useState(false);
     const [isOpen, setIsOpen] = useState(false);
     const [hasBeenShown, setHasBeenShown] = useState(false);
@@ -46,6 +49,7 @@ export default function ItemCard<T extends CollectibleItem>({
                     if (!canHover) return;
                     setIsHovered(true);
                     setHasBeenShown(true);
+                    playHoverSound();
                 }}
                 onMouseLeave={() => canHover && setIsHovered(false)}
                 onClick={() => {
