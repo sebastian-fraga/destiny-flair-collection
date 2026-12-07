@@ -6,6 +6,7 @@ import Footer from "../components/layout/Footer.tsx";
 import ItemSections from "../components/layout/ItemSections.tsx";
 import BackButton from "../components/ui/BackButton.tsx";
 import Pagination from "../components/ui/Pagination.tsx";
+import Parallax from "../components/ui/Parallax.tsx";
 import SectionFadeIn from "../components/ui/SectionFadeIn.tsx";
 import { MAX_PER_SECTION, SECTIONS_PER_PAGE } from "../constants/sections.ts";
 import shadersData from "../data/shaders.json";
@@ -38,49 +39,56 @@ export default function ShadersPage({ onNavigateHome }: Props) {
         <div className="relative">
             <SectionFadeIn />
             <main className="relative flex flex-col">
-                <header className="flex flex-col items-start gap-6 sm:gap-12 mb-2 -mt-2 relative">
-                    <div className="mx-auto w-full">
-                        <Pagination
-                            page={page}
-                            totalPages={totalPages}
-                            onChange={goToPage}
-                            ariaLabel="Paginación de secciones"
-                        />
-                    </div>
-                    <BackButton onNavigateHome={onNavigateHome} />
-                    <h1 className="text-3xl uppercase tracking-wide text-white font-medium sm:text-5xl lg:text-6xl">
-                        Colección de shaders de Destiny
-                    </h1>
-                </header>
+                <div className="mx-auto w-full -mt-2 mb-6 sm:mb-12">
+                    <Pagination
+                        page={page}
+                        totalPages={totalPages}
+                        onChange={goToPage}
+                        ariaLabel="Paginación de secciones"
+                    />
+                </div>
 
-                <ItemSections
-                    sections={pageItems}
-                    page={page}
-                    direction={direction}
-                    maxPerSection={MAX_PER_SECTION}
-                    renderItem={(shader, onLoad) => (
-                        <ItemCard
-                            item={shader}
-                            onLoad={onLoad}
-                            renderTooltip={(item) => (
-                                <ItemTooltipContent
-                                    item={item}
-                                    typeLabel="Shader"
-                                />
-                            )}
-                        />
-                    )}
-                    renderPlaceholder={() => <ItemPlaceholder />}
-                />
+                <Parallax>
+                    <header className="flex flex-col items-start gap-6 sm:gap-12 mb-2 relative">
+                        <BackButton onNavigateHome={onNavigateHome} />
+                        <h1 className="text-3xl uppercase tracking-wide text-white font-medium sm:text-5xl lg:text-6xl">
+                            Colección de shaders de Destiny
+                        </h1>
+                    </header>
+
+                    <ItemSections
+                        sections={pageItems}
+                        page={page}
+                        direction={direction}
+                        maxPerSection={MAX_PER_SECTION}
+                        renderItem={(shader, onLoad) => (
+                            <ItemCard
+                                item={shader}
+                                onLoad={onLoad}
+                                renderTooltip={(item) => (
+                                    <ItemTooltipContent
+                                        item={item}
+                                        typeLabel="Shader"
+                                    />
+                                )}
+                            />
+                        )}
+                        renderPlaceholder={() => <ItemPlaceholder />}
+                    />
+                </Parallax>
             </main>
+
             <Footer onNavigateHome={onNavigateHome} />
+
             <div
                 aria-hidden="true"
                 className="pointer-events-none fixed inset-0 -z-10 overflow-clip w-full"
             >
-                <div className="absolute left-0 bottom-90 size-full opacity-4">
-                    <DestinyShaderIcon className="size-350" />
-                </div>
+                <Parallax strength={8} className="absolute inset-0">
+                    <div className="absolute left-0 bottom-90 size-full opacity-4">
+                        <DestinyShaderIcon className="size-350" />
+                    </div>
+                </Parallax>
             </div>
         </div>
     );

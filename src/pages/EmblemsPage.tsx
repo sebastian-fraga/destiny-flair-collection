@@ -7,6 +7,7 @@ import Footer from "../components/layout/Footer.tsx";
 import ItemSections from "../components/layout/ItemSections.tsx";
 import BackButton from "../components/ui/BackButton.tsx";
 import Pagination from "../components/ui/Pagination.tsx";
+import Parallax from "../components/ui/Parallax.tsx";
 import SectionFadeIn from "../components/ui/SectionFadeIn.tsx";
 import { MAX_PER_SECTION, SECTIONS_PER_PAGE } from "../constants/sections.ts";
 import emblemsData from "../data/emblems.json";
@@ -30,7 +31,6 @@ interface Props {
     onNavigateHome: () => void;
 }
 
-
 export default function EmblemsPage({ onNavigateHome }: Props) {
     const { page, direction, totalPages, pageItems, goToPage } = usePagination(
         sections,
@@ -41,55 +41,64 @@ export default function EmblemsPage({ onNavigateHome }: Props) {
         <div className="relative">
             <SectionFadeIn />
             <main className="relative flex flex-col">
-                <header className="flex flex-col items-start gap-6 sm:gap-12 mb-2 -mt-2 relative">
-                    <div className="mx-auto w-full">
-                        <Pagination
-                            page={page}
-                            totalPages={totalPages}
-                            onChange={goToPage}
-                            ariaLabel="Paginación de emblemas"
-                        />
-                    </div>
-                    <BackButton onNavigateHome={onNavigateHome} />
-                    <h1 className="text-3xl uppercase tracking-wide text-white font-medium sm:text-5xl lg:text-6xl">
-                        Colección de emblemas de Destiny
-                    </h1>
-                </header>
+                <div className="mx-auto w-full -mt-2 mb-6 sm:mb-12">
+                    <Pagination
+                        page={page}
+                        totalPages={totalPages}
+                        onChange={goToPage}
+                        ariaLabel="Paginación de emblemas"
+                    />
+                </div>
 
-                <ItemSections
-                    sections={pageItems}
-                    page={page}
-                    direction={direction}
-                    maxPerSection={MAX_PER_SECTION}
-                    renderItem={(emblem, onLoad) => (
-                        <ItemCard
-                            item={emblem}
-                            onLoad={onLoad}
-                            renderTooltip={(item, context: TooltipContext) => (
-                                <ItemTooltipContent
-                                    item={item}
-                                    typeLabel="Emblema"
-                                    media={
-                                        context.hasBeenShown ? (
-                                            <EmblemMedia emblem={item} />
-                                        ) : null
-                                    }
-                                />
-                            )}
-                        />
-                    )}
-                    renderPlaceholder={() => <ItemPlaceholder />}
-                />
+                <Parallax>
+                    <header className="flex flex-col items-start gap-6 sm:gap-12 mb-2 relative">
+                        <BackButton onNavigateHome={onNavigateHome} />
+                        <h1 className="text-3xl uppercase tracking-wide text-white font-medium sm:text-5xl lg:text-6xl">
+                            Colección de emblemas de Destiny
+                        </h1>
+                    </header>
+
+                    <ItemSections
+                        sections={pageItems}
+                        page={page}
+                        direction={direction}
+                        maxPerSection={MAX_PER_SECTION}
+                        renderItem={(emblem, onLoad) => (
+                            <ItemCard
+                                item={emblem}
+                                onLoad={onLoad}
+                                renderTooltip={(
+                                    item,
+                                    context: TooltipContext,
+                                ) => (
+                                    <ItemTooltipContent
+                                        item={item}
+                                        typeLabel="Emblema"
+                                        media={
+                                            context.hasBeenShown ? (
+                                                <EmblemMedia emblem={item} />
+                                            ) : null
+                                        }
+                                    />
+                                )}
+                            />
+                        )}
+                        renderPlaceholder={() => <ItemPlaceholder />}
+                    />
+                </Parallax>
             </main>
 
             <Footer onNavigateHome={onNavigateHome} />
+
             <div
                 aria-hidden="true"
                 className="pointer-events-none fixed inset-0 -z-10 overflow-clip w-full"
             >
-                <div className="absolute left-0 bottom-90 size-full opacity-4">
-                    <DestinyEmblemIcon className="size-350" />
-                </div>
+                <Parallax strength={8} className="absolute inset-0">
+                    <div className="absolute left-0 bottom-90 size-full opacity-4">
+                        <DestinyEmblemIcon className="size-350" />
+                    </div>
+                </Parallax>
             </div>
         </div>
     );
