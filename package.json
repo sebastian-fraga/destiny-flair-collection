@@ -11,7 +11,12 @@
         "build": "tsc -b && vite build",
         "lint": "eslint .",
         "preview": "vite preview",
-        "get:manifest": "node scripts/00_get-manifest.mjs"
+        "get:manifest": "node --env-file=.env scripts/00_get-manifest.mjs",
+        "download:database": "node --env-file=.env scripts/01_download-database.mjs",
+        "generate:overrides": "node --env-file=.env scripts/02_generate-overrides.mjs",
+        "build:emblems": "node scripts/03_build-emblems.mjs",
+        "build:shaders": "node scripts/03_build-shaders.mjs",
+        "check:order": "node scripts/04_check-duplicated-order.mjs"
     },
     "dependencies": {
         "@tailwindcss/vite": "^4.3.5",
