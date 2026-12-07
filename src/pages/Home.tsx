@@ -1,3 +1,4 @@
+import { motion } from "framer-motion";
 import DestinyEmblemIcon from "../components/icons/DestinyEmblemIcon";
 import DestinyShaderIcon from "../components/icons/DestinyShaderIcon";
 import DestinyVaultIcon from "../components/icons/DestinyVaultIcon";
@@ -28,12 +29,40 @@ const catalogs = [
     },
 ] as const;
 
+const destinyEase = [0.22, 1, 0.36, 1] as const;
+
+const mainVariants = {
+    hidden: { opacity: 0 },
+    visible: {
+        opacity: 1,
+        transition: {
+            delayChildren: 0.25,
+            staggerChildren: 0.14,
+        },
+    },
+};
+
+const itemVariants = {
+    hidden: { opacity: 0, y: 12 },
+    visible: {
+        opacity: 1,
+        y: 0,
+        transition: {
+            duration: 0.7,
+            ease: destinyEase,
+        },
+    },
+};
+
 export default function Home({ onSelect }: Props) {
     return (
         <div className="relative isolate min-h-screen overflow-hidden bg-(--background-color)">
             <SettingsPanel />
 
-            <a
+            <motion.a
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
+                transition={{ duration: 0.6, delay: 0.45, ease: destinyEase }}
                 href="https://github.com/sebastian-fraga/destiny-flair-collection"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -41,29 +70,45 @@ export default function Home({ onSelect }: Props) {
                 className={`${homeIconClasses} left-4`}
             >
                 <GitHubIcon />
-            </a>
+            </motion.a>
 
-            <main className="relative mx-auto flex min-h-screen w-full max-w-6xl flex-col items-center justify-center px-6 py-16 sm:px-10">
-                <header className="flex w-full flex-col items-center text-center">
-                    <h1 className="text-4xl font-medium uppercase leading-tight tracking-wider text-white sm:text-6xl lg:text-7xl">
+            <motion.main
+                variants={mainVariants}
+                initial="hidden"
+                animate="visible"
+                className="relative mx-auto flex min-h-screen w-full max-w-6xl flex-col items-center justify-center px-6 py-16 sm:px-10"
+            >
+                <header className="flex w-full flex-col items-start text-center">
+                    <motion.h1
+                        variants={itemVariants}
+                        className="text-4xl font-medium uppercase leading-tight tracking-wider text-white sm:text-6xl lg:text-7xl"
+                    >
                         Destiny Flair Collection
-                    </h1>
+                    </motion.h1>
 
-                    <p className="mt-5 max-w-lg text-center text-sm leading-relaxed tracking-wide text-white/90 sm:text-base">
-                        Cómo conseguir todos los emblemas y shaders de Destiny 1
-                    </p>
+                    <motion.p
+                        variants={itemVariants}
+                        className="mt-5 max-w-2lg text-center text-sm leading-relaxed tracking-wide text-white/90 sm:text-lg"
+                    >
+                        Lista de todos los emblemas y shaders de Destiny 1 y
+                        cómo conseguirlos.
+                    </motion.p>
                 </header>
 
-                <section
+                <motion.section
+                    variants={itemVariants}
                     aria-label="Colecciones"
-                    className="mt-12 grid w-full max-w-4xl grid-cols-1 justify-items-center gap-5 sm:mt-16 sm:grid-cols-2 sm:gap-6"
+                    className="mt-6 grid w-full max-w-auto grid-cols-1 justify-items-center gap-5 sm:mt-10 sm:grid-cols-2 sm:gap-6"
                 >
                     {catalogs.map(({ key, label, icon: Icon }) => (
-                        <button
+                        <motion.button
                             key={key}
                             type="button"
                             onClick={() => onSelect(key)}
-                            className={`${catalogButtonClasses} active:scale-[0.99]`}
+                            whileHover={{ y: -2 }}
+                            whileTap={{ scale: 0.99 }}
+                            transition={{ duration: 0.2, ease: destinyEase }}
+                            className={`${catalogButtonClasses} active:scale-[0.995]`}
                         >
                             <span
                                 aria-hidden="true"
@@ -80,20 +125,52 @@ export default function Home({ onSelect }: Props) {
                                     {label}
                                 </span>
                             </span>
-                        </button>
+                        </motion.button>
                     ))}
-                </section>
-            </main>
+                </motion.section>
+            </motion.main>
+
+            <motion.div
+                aria-hidden="true"
+                initial={{ opacity: 1 }}
+                animate={{ opacity: 0 }}
+                transition={{ duration: 0.85, delay: 0.15, ease: destinyEase }}
+                className="pointer-events-none fixed inset-0 z-30 flex items-center justify-center bg-(--background-color)"
+            >
+                <motion.div
+                    initial={{ scale: 0.92, opacity: 0.4 }}
+                    animate={{ scale: 1.08, opacity: 0 }}
+                    transition={{
+                        duration: 0.85,
+                        delay: 0.1,
+                        ease: destinyEase,
+                    }}
+                    className="size-40 rounded-full bg-[radial-gradient(circle,hsla(205,75%,82%,0.22),transparent_70%)]"
+                />
+            </motion.div>
 
             <div
                 aria-hidden="true"
                 className="pointer-events-none fixed inset-0 -z-10 overflow-hidden"
             >
-                <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_35%,hsla(205,75%,82%,0.20),transparent_65%)]" />
+                <motion.div
+                    initial={{ opacity: 0 }}
+                    animate={{ opacity: 1 }}
+                    transition={{ duration: 1.1, ease: destinyEase }}
+                    className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_35%,hsla(205,75%,82%,0.20),transparent_65%)]"
+                />
 
-                <div className="absolute -bottom-20 -left-24 opacity-[0.035]">
+                <motion.div
+                    initial={{ opacity: 0, scale: 0.96 }}
+                    animate={{ opacity: 0.035, scale: 1, rotate: 360 }}
+                    transition={{
+                        opacity: { duration: 1.2, ease: destinyEase },
+                        scale: { duration: 1.4, ease: destinyEase },
+                    }}
+                    className="absolute -bottom-20 -left-24"
+                >
                     <DestinyVaultIcon className="size-350" />
-                </div>
+                </motion.div>
 
                 <div className="absolute inset-0 bg-[linear-gradient(to_bottom,transparent_60%,hsl(210,15%,52%)_100%)]" />
             </div>
