@@ -1,7 +1,28 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import EmblemsPage from "./pages/EmblemsPage.tsx";
 import Home from "./pages/Home.tsx";
 import ShadersPage from "./pages/ShadersPage.tsx";
+
+const favicons = {
+    home: {
+        light: "/icons/favicons/home-black.svg",
+        dark: "/icons/favicons/home-white.svg",
+    },
+    emblems: {
+        light: "/icons/favicons/emblem-black.svg",
+        dark: "/icons/favicons/emblem-white.svg",
+    },
+    shaders: {
+        light: "/icons/favicons/shader-black.svg",
+        dark: "/icons/favicons/shader-white.svg",
+    },
+};
+
+const titles = {
+    home: "Destiny Flair Collection | Cómo conseguir todos los emblemas y shaders de Destiny 1",
+    emblems: "Emblemas | Destiny Flair Collection",
+    shaders: "Shaders | Destiny Flair Collection",
+};
 
 export default function App() {
     const [page, setPage] = useState<"home" | "emblems" | "shaders">("home");
@@ -10,6 +31,32 @@ export default function App() {
         setPage(next);
         window.scrollTo({ top: 0 });
     };
+
+    useEffect(() => {
+        const mediaQuery = window.matchMedia("(prefers-color-scheme: dark)");
+
+        const updateFavicon = () => {
+            const favicon =
+                document.querySelector<HTMLLinkElement>('link[rel="icon"]');
+
+            if (favicon) {
+                const theme = mediaQuery.matches ? "dark" : "light";
+                favicon.href = favicons[page][theme];
+            }
+        };
+
+        updateFavicon();
+
+        mediaQuery.addEventListener("change", updateFavicon);
+
+        return () => {
+            mediaQuery.removeEventListener("change", updateFavicon);
+        };
+    }, [page]);
+
+    useEffect(() => {
+        document.title = titles[page];
+    }, [page]);
 
     if (page === "home") return <Home onSelect={changePage} />;
 
