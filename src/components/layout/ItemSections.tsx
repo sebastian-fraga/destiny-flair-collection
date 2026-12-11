@@ -47,11 +47,11 @@ export default function ItemSections<T extends Sectioned>({
             : new Set<number>();
 
     return (
-        <div className="relative">
+        <div className="relative pb-12 lg:pb-0">
             <PageTransition
                 page={page}
                 direction={direction}
-                className="mt-4 z-10 grid grid-cols-1 gap-y-8 lg:grid-cols-2 justify-items-start relative"
+                className="mt-4 z-10 grid grid-cols-1 gap-y-8 lg:grid-cols-2 lg:gap-x-8 relative"
             >
                 {sections.map((section, sectionIndex) => {
                     const padded = [
@@ -68,11 +68,11 @@ export default function ItemSections<T extends Sectioned>({
                     return (
                         <section
                             key={`${section.title}-${sectionIndex}`}
-                            className="max-w-200 group"
+                            className="w-full max-w-200 min-w-0 group"
                         >
-                            <h2 className="text-xl font-medium uppercase tracking-wide text-slate-200/90 group-hover:text-white/90 transition-colors duration-300 relative">
+                            <h2 className="lg:text-xl text-base font-medium uppercase tracking-wide text-slate-200/90 group-hover:text-white/90 transition-colors duration-300 relative flex lg:block items-center gap-2">
                                 {isSectionLoading && (
-                                    <span className="absolute -left-6 top-1.5 size-4 rounded-full border-[3px] border-transparent border-y-slate-200/90 border-l-slate-200/90 animate-[spin_2s_linear_infinite]" />
+                                    <span className="lg:absolute block -left-6 top-1.5 size-4 rounded-full border-[3px] border-transparent border-y-slate-200/90 border-l-slate-200/90 animate-[spin_2s_linear_infinite]" />
                                 )}
                                 {section.title}
                             </h2>
