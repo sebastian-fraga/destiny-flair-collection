@@ -16,7 +16,7 @@ export default function EmblemMedia({ emblem, overlay }: Props) {
     const lightLevel = useSetting("lightLevel");
 
     return (
-        <div className="w-full p-4 pb-2">
+        <div className="w-full lg:p-4 p-2.5 pb-2">
             <div
                 className="p-0.5 pb-0.75"
                 style={{ backgroundColor: emblem.color }}
