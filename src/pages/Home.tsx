@@ -67,9 +67,9 @@ export default function Home({ onSelect }: Props) {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="GitHub"
-                className={`${homeIconClasses} left-4`}
+                className={`${homeIconClasses} left-2 xl:left-4`}
             >
-                <GitHubIcon />
+                <GitHubIcon className="xl:size-8 size-6" />
             </motion.a>
 
             <motion.main
@@ -78,7 +78,7 @@ export default function Home({ onSelect }: Props) {
                 animate="visible"
                 className="relative mx-auto flex min-h-screen w-full max-w-6xl flex-col items-center justify-center px-6 py-16 sm:px-10"
             >
-                <header className="flex w-full flex-col items-start text-center">
+                <header className="flex w-full flex-col items-center xl:items-start text-center">
                     <motion.h1
                         variants={itemVariants}
                         className="text-4xl font-medium uppercase leading-tight tracking-wider text-white sm:text-6xl lg:text-7xl"
@@ -88,7 +88,7 @@ export default function Home({ onSelect }: Props) {
 
                     <motion.p
                         variants={itemVariants}
-                        className="mt-5 max-w-2lg text-center text-sm leading-relaxed tracking-wide text-white/90 sm:text-lg"
+                        className="mt-5 max-w-2lg text-center text-sm leading-relaxed tracking-wide text-white/90 sm:text-lg max-w-70 sm:max-w-full"
                     >
                         Lista de todos los emblemas y shaders de Destiny 1 y
                         cómo conseguirlos.
