@@ -30,7 +30,9 @@ export default function ShadersPage({ onNavigateHome }: Props) {
             title="Colección de shaders de Destiny"
             ariaLabel="Paginación de shaders"
             onNavigateHome={onNavigateHome}
-            backgroundIcon={<DestinyShaderIcon className="size-350" />}
+            backgroundIcon={
+                <DestinyShaderIcon className="lg:size-350 size-200" />
+            }
             renderItem={(shader, onLoad, canShowTooltip) => (
                 <ItemCard
                     item={shader}
