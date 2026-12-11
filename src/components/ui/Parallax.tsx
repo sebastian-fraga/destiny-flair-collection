@@ -1,7 +1,7 @@
 import { motion, useMotionValue, useSpring } from "framer-motion";
 import type { ReactNode } from "react";
 import { useEffect } from "react";
-import { useCanHover } from "../../hooks/useMediaQuery.ts";
+import { useCanHover, useIsMobile } from "../../hooks/useMediaQuery.ts";
 import { useSetting } from "../../hooks/useSettings.ts";
 
 interface Props {
@@ -22,6 +22,7 @@ export default function Parallax({
     children,
 }: Props) {
     const canHover = useCanHover();
+    const isMobile = useIsMobile();
     const enabled = useSetting("parallax");
 
     const x = useMotionValue(0);
@@ -57,7 +58,10 @@ export default function Parallax({
     }, [canHover, enabled, strength, x, y]);
 
     return (
-        <motion.div style={{ x: smoothX, y: smoothY }} className={className}>
+        <motion.div
+            style={isMobile ? undefined : { x: smoothX, y: smoothY }}
+            className={className}
+        >
             {children}
         </motion.div>
     );
