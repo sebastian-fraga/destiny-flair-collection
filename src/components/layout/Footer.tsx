@@ -6,7 +6,7 @@ interface Props {
 
 export default function Footer({ onNavigateHome }: Props) {
     return (
-        <footer className="fixed bottom-0 bg-black w-full pt-4 px-22 pb-8 flex justify-end items-center">
+        <footer className="hidden lg:flex z-20 fixed bottom-0 bg-black w-full pt-6 px-22 pb-8 justify-end items-center">
             <div className="flex items-center gap-2.5">
                 <Key
                     label="Esc"
