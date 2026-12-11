@@ -58,10 +58,10 @@ export default function CollectionPage<T extends Sectioned>({
                 </div>
 
                 <Parallax>
-                    <header className="flex flex-col items-start gap-6 sm:gap-12 mb-2 relative">
+                    <header className="flex flex-col items-start gap-8 sm:gap-12 mb-2 relative">
                         <BackButton onNavigateHome={onNavigateHome} />
 
-                        <h1 className="text-3xl uppercase tracking-wide text-white font-medium sm:text-5xl lg:text-6xl">
+                        <h1 className="text-2xl uppercase tracking-wide text-white font-medium sm:text-5xl lg:text-6xl">
                             {title}
                         </h1>
                     </header>
@@ -85,7 +85,7 @@ export default function CollectionPage<T extends Sectioned>({
                 className="pointer-events-none fixed inset-0 -z-10 overflow-clip w-full"
             >
                 <Parallax strength={8} className="absolute inset-0">
-                    <div className="absolute left-0 bottom-90 size-full opacity-4">
+                    <div className="absolute lg:left-0 right-30 lg:bottom-90 bottom-0 size-full opacity-4">
                         {backgroundIcon}
                     </div>
                 </Parallax>
