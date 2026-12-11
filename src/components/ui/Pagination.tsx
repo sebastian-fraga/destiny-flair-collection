@@ -27,9 +27,9 @@ export default function Pagination({
 
             <nav
                 aria-label={ariaLabel}
-                className="mt-2 flex flex-1 flex-wrap items-center justify-center gap-x-4 gap-y-2 pb-5 pt-14 sm:gap-x-12"
+                className="mt-2 flex overflow-x-scroll lg:overflow-x-hidden items-center justify-start lg:justify-center gap-x-8 gap-y-2 pb-5 lg:pt-10 pt-8 sm:gap-x-12"
             >
-                <div className="opacity-60">
+                <div className="opacity-60 hidden md:block">
                     <Key
                         label="q"
                         disabled={page <= 1}
@@ -46,7 +46,7 @@ export default function Pagination({
                             n === page
                                 ? "text-white"
                                 : "text-white/40 cursor-pointer hover:text-white/80"
-                        } transition-colors duration-300 text-base sm:text-xl relative`}
+                        } transition-colors duration-300 text-base sm:text-xl relative shrink-0`}
                         onClick={() => onChange(n)}
                     >
                         {`${label} ${n}`}
