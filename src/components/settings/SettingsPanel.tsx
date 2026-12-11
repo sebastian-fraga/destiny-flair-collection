@@ -1,3 +1,4 @@
+import { motion } from "framer-motion";
 import { useEffect, useRef, useState } from "react";
 import { SETTING_LIMITS } from "../../constants/settings.ts";
 import {
@@ -5,15 +6,15 @@ import {
     updateSetting,
     useSetting,
 } from "../../hooks/useSettings.ts";
-import { homeIconClasses } from "../../utils/homeIconClasses.ts";
+import { homeIconClasses } from "../../utils/homeClasses.ts";
 import SettingsIcon from "../icons/SettingsIcon.tsx";
 import SettingField from "./SettingField.tsx";
 
-
 export default function SettingsPanel() {
+    const destinyEase = [0.22, 1, 0.36, 1] as const;
     const [open, setOpen] = useState(false);
     const triggerRef = useRef<HTMLButtonElement>(null);
-    
+
     const username = useSetting("username");
     const level = useSetting("level");
     const lightLevel = useSetting("lightLevel");
@@ -36,7 +37,11 @@ export default function SettingsPanel() {
     }, [open]);
 
     return (
-        <>
+        <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{ duration: 0.6, delay: 0.45, ease: destinyEase }}
+        >
             <button
                 ref={triggerRef}
                 type="button"
@@ -44,9 +49,9 @@ export default function SettingsPanel() {
                 aria-label="Ajustes"
                 aria-expanded={open}
                 aria-controls="settings-panel"
-                className={`${homeIconClasses} right-4`}
+                className={`${homeIconClasses} right-2 xl:right-4`}
             >
-                <SettingsIcon className="size-8" />
+                <SettingsIcon className="xl:size-8 size-6" />
             </button>
 
             {open && (
@@ -133,6 +138,6 @@ export default function SettingsPanel() {
                     </button>
                 </section>
             )}
-        </>
+        </motion.div>
     );
 }
