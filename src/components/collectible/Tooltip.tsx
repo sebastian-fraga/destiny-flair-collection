@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
+import CloseIcon from "../icons/CloseIcon";
 
 interface Props {
     id: string;
@@ -65,9 +66,19 @@ export default function Tooltip({
 
         if (visible && !dialog.open) {
             dialog.showModal();
+            document.body.style.overflow = "hidden";
         } else if (!visible && dialog.open) {
             dialog.close();
+            document.body.style.overflow = "";
         }
+
+        return () => {
+            document.body.style.overflow = "";
+
+            if (dialog.open) {
+                dialog.close();
+            }
+        };
     }, [visible, variant]);
 
     return createPortal(
@@ -81,18 +92,16 @@ export default function Tooltip({
                         dialogRef.current?.close();
                     }
                 }}
-                className="fixed inset-0 m-auto w-[calc(100%-2rem)] max-w-120 flex-col bg-black/90 p-0 text-left text-white backdrop:bg-black/70"
+                className="fixed inset-0 m-auto w-[calc(100%-0.5rem)] max-w-120 bg-black/90 p-0 text-left text-white backdrop:bg-black/70"
             >
-                <div className="flex items-center justify-end px-2 pt-2">
-                    <button
-                        type="button"
-                        onClick={() => dialogRef.current?.close()}
-                        aria-label="Cerrar"
-                        className="cursor-pointer px-2 py-1 text-white/60 hover:text-white"
-                    >
-                        ✕
-                    </button>
-                </div>
+                <button
+                    type="button"
+                    onClick={() => dialogRef.current?.close()}
+                    aria-label="Cerrar"
+                    className="fixed right-6 text-2xl top-14 z-50 cursor-pointer text-white/60 hover:text-white"
+                >
+                    <CloseIcon className="size-10"/>
+                </button>
 
                 {children}
             </dialog>

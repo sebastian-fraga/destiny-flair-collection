@@ -44,7 +44,7 @@ export default function ItemTooltipContent({ item, typeLabel, media }: Props) {
 
             {item.note && (
                 <p
-                    className={`text-[14px]/5 text-pretty max-w-90 italic text-zinc-300/90 pb-2 ${!media ? "pt-2 px-4" : "px-5"}`}
+                    className={`text-[14px]/5 text-pretty lg:max-w-90 italic text-zinc-300/90 lg:pb-2 pb-3 ${!media ? "pt-2 px-4" : "lg:px-5 lg:-mt-1 px-3.5"}`}
                 >
                     {item.note}
                 </p>
