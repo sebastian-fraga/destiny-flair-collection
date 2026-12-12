@@ -5,6 +5,7 @@ import DestinyShaderIcon from "../components/icons/DestinyShaderIcon.tsx";
 import CollectionPage from "../components/layout/CollectionPage.tsx";
 import { MAX_PER_SECTION } from "../constants/sections.ts";
 import shadersData from "../data/shaders.json";
+import { useTranslation } from "../i18n/index.ts";
 import type { Shader } from "../types/shader.ts";
 import { groupSections } from "../utils/groupSections.ts";
 import { NO_SECTION, SECTION_ORDER } from "../utils/sections.ts";
@@ -24,11 +25,12 @@ interface Props {
 }
 
 export default function ShadersPage({ onNavigateHome }: Props) {
+    const { t } = useTranslation();
     return (
         <CollectionPage
             items={sections}
-            title="Colección de shaders de Destiny"
-            ariaLabel="Paginación de shaders"
+            title={t.shaders.title}
+            ariaLabel={t.shaders.title}
             onNavigateHome={onNavigateHome}
             backgroundIcon={
                 <DestinyShaderIcon className="lg:size-350 size-200" />
@@ -39,7 +41,10 @@ export default function ShadersPage({ onNavigateHome }: Props) {
                     onLoad={onLoad}
                     canShowTooltip={canShowTooltip}
                     renderTooltip={(item) => (
-                        <ItemTooltipContent item={item} typeLabel="Shader" />
+                        <ItemTooltipContent
+                            item={item}
+                            typeLabel={t.common.items.shader}
+                        />
                     )}
                 />
             )}
