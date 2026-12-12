@@ -38,11 +38,12 @@ export const ES = {
             unobtainable: "Ya no se puede obtener",
         },
         ui: {
-            pagination: { subtitle: "Colección" },
+            pagination: { subtitle: "Colección", ariaLabel: "Paginación" },
             back: "Atrás",
             home: "Inicio",
         },
         sections: {
+            0: "Otros",
             1: "Era de Triunfo",
             2: "Los Señores de Hierro",
             3: "El Rey de los Poseídos",
