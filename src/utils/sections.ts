@@ -24,4 +24,9 @@ export const SECTION_ORDER = [
     "Desconocido",
 ];
 
+export const SECTION_ID_BY_NAME: Record<string, number> = Object.fromEntries(
+    SECTION_ORDER.map((name, index) => [name, index + 1]),
+);
+
 export const NO_SECTION = "Otros";
+export const NO_SECTION_ID = 0;
