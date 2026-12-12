@@ -2,6 +2,7 @@
 
 :root {
     --background-color: hsl(210, 15%, 57%);
+    --selected-option: hsl(201, 100%, 68%);
 }
 
 body {
