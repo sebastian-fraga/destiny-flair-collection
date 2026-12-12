@@ -9,3 +9,8 @@ export const catalogLabelClasses =
 
 export const homeIconClasses =
     "fixed xl:top-8 top-4 pt-2 xl:pt-0 px-4 z-40 text-white/70 transition-colors hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white";
+
+export const settingSectionClasses = "flex flex-col gap-4";
+
+export const settingInputClasses =
+    "w-full rounded-none border border-white/50 bg-white/5 px-3.5 py-2 text-base tracking-normal text-white transition-colors hover:border-white focus-visible:border-white focus-visible:outline-none";
