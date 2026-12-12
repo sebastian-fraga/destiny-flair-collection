@@ -1,12 +1,20 @@
 import type { Settings } from "../types/settings";
+import { detectLanguage } from "./languages";
 
 export const STORAGE_KEY = "destiny-flair-collection:settings";
 
+export const DEFAULT_USERNAMES: Record<Settings["language"], string> = {
+    es: "Guardián",
+    en: "Guardian",
+};
+
+const initialLanguage = detectLanguage();
+
 export const DEFAULT_SETTINGS: Settings = {
-    language: "es",
+    language: initialLanguage,
     hoverSound: true,
     parallax: true,
-    username: "Guardián",
+    username: DEFAULT_USERNAMES[initialLanguage],
     level: 40,
     lightLevel: 400,
 };
