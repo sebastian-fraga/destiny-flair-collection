@@ -1,4 +1,5 @@
 import { useState, type ComponentProps } from "react";
+import { settingInputClasses } from "../../utils/homeClasses";
 
 interface FieldProps extends Omit<
     ComponentProps<"input">,
@@ -33,7 +34,7 @@ export default function SettingField({
                     onChange(event.target.value);
                 }}
                 onBlur={() => setDraft(null)}
-                className="w-full border border-white/50 bg-white/5 px-3 py-2 text-base tracking-normal text-white transition-colors hover:border-white/40 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                className={settingInputClasses}
             />
         </label>
     );
