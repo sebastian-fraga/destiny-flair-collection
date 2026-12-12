@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { useTranslation } from "../../i18n/index.ts";
 import type { CollectibleItem } from "../../types/collectible.ts";
 import { defaultTier, tierStyles } from "../../utils/tierStyles.ts";
 
@@ -9,7 +10,13 @@ interface Props {
 }
 
 export default function ItemTooltipContent({ item, typeLabel, media }: Props) {
+    const { t } = useTranslation();
     const tier = tierStyles[item.tier] ?? defaultTier;
+
+    const tierLabel =
+        tier.id !== null
+            ? t.common.rarity[tier.id as keyof typeof t.common.rarity]
+            : item.tier;
 
     return (
         <>
@@ -28,7 +35,7 @@ export default function ItemTooltipContent({ item, typeLabel, media }: Props) {
                     </span>
                     {item.tier !== "Común" && (
                         <span className="opacity-20 tracking-wide">
-                            {item.tier}
+                            {tierLabel}
                         </span>
                     )}
                 </div>
@@ -36,7 +43,7 @@ export default function ItemTooltipContent({ item, typeLabel, media }: Props) {
 
             {item.obtainable === false && (
                 <div className="bg-red-400/60 px-3 text-[17px] tracking-wide backdrop-blur-xs">
-                    Ya no se puede obtener
+                    {t.common.items.unobtainable}
                 </div>
             )}
 
