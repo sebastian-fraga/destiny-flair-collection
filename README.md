@@ -29,16 +29,24 @@ Destiny Flair Collection is a web app for browsing every shader and emblem in De
 
 ## Screenshots
 
-<!--
-
-<p align="center">
-  <img src="public/assets/screenshots/1.webp" alt="Shader catalog" width="48%" />
-
-  <img src="public/assets/screenshots/2.webp" alt="Emblem catalog" width="48%" />
-</p>
--->
-
--TODO
+<table>
+  <tr>
+    <td width="50%">
+      <img src="public/assets/screenshots/1.png" alt="Home page" width="100%" />
+    </td>
+    <td width="50%">
+      <img src="public/assets/screenshots/2.png" alt="Emblem catalog" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src="public/assets/screenshots/3.png" alt="Emblem tooltip" width="100%" />
+    </td>
+    <td width="50%">
+      <img src="public/assets/screenshots/4.png" alt="Shader catalog" width="100%" />
+    </td>
+  </tr>
+</table>
 
 ## Technologies
 
