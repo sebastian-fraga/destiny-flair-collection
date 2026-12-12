@@ -4,6 +4,7 @@ import DestinyShaderIcon from "../components/icons/DestinyShaderIcon";
 import DestinyVaultIcon from "../components/icons/DestinyVaultIcon";
 import GitHubIcon from "../components/icons/GitHubIcon.tsx";
 import SettingsPanel from "../components/settings/SettingsPanel";
+import { useTranslation } from "../i18n/index.ts";
 import "../styles/App.css";
 import {
     catalogButtonClasses,
@@ -19,12 +20,10 @@ interface Props {
 const catalogs = [
     {
         key: "emblems",
-        label: "Emblemas",
         icon: DestinyEmblemIcon,
     },
     {
         key: "shaders",
-        label: "Shaders",
         icon: DestinyShaderIcon,
     },
 ] as const;
@@ -55,6 +54,7 @@ const itemVariants = {
 };
 
 export default function Home({ onSelect }: Props) {
+    const { t } = useTranslation();
     return (
         <div className="relative isolate min-h-screen overflow-hidden bg-(--background-color)">
             <SettingsPanel />
@@ -90,8 +90,7 @@ export default function Home({ onSelect }: Props) {
                         variants={itemVariants}
                         className="mt-5 max-w-2lg text-center text-sm leading-relaxed tracking-wide text-white/90 sm:text-lg max-w-70 sm:max-w-full"
                     >
-                        Lista de todos los emblemas y shaders de Destiny 1 y
-                        cómo conseguirlos.
+                        {t.home.subtitle}
                     </motion.p>
                 </header>
 
@@ -100,7 +99,7 @@ export default function Home({ onSelect }: Props) {
                     aria-label="Colecciones"
                     className="mt-6 grid w-full max-w-auto grid-cols-1 justify-items-center gap-5 sm:mt-10 sm:grid-cols-2 sm:gap-6"
                 >
-                    {catalogs.map(({ key, label, icon: Icon }) => (
+                    {catalogs.map(({ key, icon: Icon }) => (
                         <motion.button
                             key={key}
                             type="button"
@@ -122,7 +121,7 @@ export default function Home({ onSelect }: Props) {
 
                             <span className="relative flex flex-col items-center gap-2">
                                 <span className={catalogLabelClasses}>
-                                    {label}
+                                    {t.common.items[key]}
                                 </span>
                             </span>
                         </motion.button>
